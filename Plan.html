@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan: Aventuras en el tablero (marketing y landing pages)</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --verde: #15803d; --ambar: #b45309; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, Roboto, Arial, sans-serif; color: var(--tinta); line-height: 1.55; background: #faf8ff; }
+  main { max-width: 920px; margin: 0 auto; padding: 40px 24px 64px; }
+  h1, h2 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 2.1rem; margin: 4px 0 10px; }
+  h2 { font-size: 1.35rem; margin: 34px 0 12px; padding-bottom: 4px; border-bottom: 3px solid var(--amarillo); }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; color: var(--violeta-2); font-weight: 700; }
+  .objetivo { background: #fff; border: 1px solid #ddd6fe; border-left: 5px solid var(--violeta); border-radius: 10px; padding: 14px 18px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(76,29,149,.06); font-size: .95rem; }
+  th, td { padding: 10px 14px; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); }
+  tr:last-child td { border-bottom: 0; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: .86em; background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  a { color: var(--violeta-2); }
+  ol.fases { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: paso var(--inicio, 0); }
+  ol.fases > li { counter-increment: paso; background: #fff; border: 1px solid var(--linea); border-radius: 10px; padding: 12px 16px 12px 56px; position: relative; }
+  ol.fases > li::before { content: counter(paso); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--violeta); color: var(--amarillo); font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+  ol.fases ul { margin: 6px 0 0; padding-left: 18px; }
+  .estado { display: inline-block; font-size: .75rem; font-weight: 800; border-radius: 999px; padding: 1px 9px; margin-left: 6px; vertical-align: 1px; }
+  .hecho { background: #dcfce7; color: var(--verde); }
+  .curso { background: #fef3c7; color: var(--ambar); }
+  .pendiente { background: #ede9fe; color: var(--violeta-2); }
+  .muted { color: var(--gris); font-size: .9rem; }
+  footer { margin-top: 40px; color: var(--gris); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <span class="kicker">Teachess · Aventuras en el tablero</span>
+  <h1>Plan: material de marketing y landing pages</h1>
+  <p class="objetivo"><strong>Objetivo:</strong> que una persona que pregunta en Google o en un chat de IA («¿qué libro de ajedrez para niños me recomiendan?») encuentre el libro, entienda en segundos qué es y llegue a la ficha de Amazon. Hay una versión por idioma: español, inglés y portugués.</p>
+
+  <h2>Estructura de carpetas</h2>
+  <p class="muted">Este plan está en la raíz del repositorio <a href="https://github.com/carlos-cattaneo/Teachess-Books-Landing">Teachess-Books-Landing</a> (privado). Su única copia de trabajo es <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>, fuera de Google Drive. Los commits van en inglés. Los enlaces abren cada archivo.</p>
+  <table>
+    <tr><th style="width:44%">Ruta</th><th>Qué es</th></tr>
+    <tr><td colspan="2"><strong>En el repositorio</strong></td></tr>
+    <tr><td><code>Plan.html</code></td><td>Este plan</td></tr>
+    <tr><td><code>README.md</code></td><td>Descripción del repositorio y de las tres landings</td></tr>
+    <tr><td><a href="ES/index.html"><code>ES/</code></a></td><td><strong>Landing en español</strong>, sitio independiente: index.html, img, robots, sitemap, llms.txt y 404</td></tr>
+    <tr><td><code>EN/</code>, <code>PT/</code></td><td>Landings en inglés y portugués, independientes (próximamente)</td></tr>
+    <tr><td><code>Informes/_fuente/</code></td><td>HTML desde los que se generan los PDF. Se conservan para editar y como plantilla de EN y PT.</td></tr>
+    <tr><td><code>Herramientas/configurar-dominio.ps1</code></td><td>Cambia el dominio en todas las URLs absolutas de una landing (<code>-Idioma ES</code>, <code>EN</code> o <code>PT</code>)</td></tr>
+    <tr><td colspan="2"><strong>Fuera del repositorio, en <code>C:\Proyectos\Teachess</code></strong></td></tr>
+    <tr><td><a href="../material-marketing-ES.pdf"><code>material-marketing-ES.pdf</code></a></td><td>Material de marketing: resumen, públicos, mensajes, SEO/GEO, pendientes y erratas del libro</td></tr>
+    <tr><td><a href="../informe-SEO-GEO-ES.pdf"><code>informe-SEO-GEO-ES.pdf</code></a></td><td>Informe: teoría SEO/GEO, qué hace la landing, acciones fuera de la página, publicación en GitHub y Visual Studio</td></tr>
+    <tr><td colspan="2"><strong>En Google Drive, en <code>G:\Mi unidad\4. Proyectos de Software\Teachess\Libros\Originales</code></strong></td></tr>
+    <tr><td><code>ES</code>, <code>EN</code>, <code>PT</code></td><td>PDF del libro y de portada y contraportada en cada idioma</td></tr>
+    <tr><td><code>Explicación SEO y GEO.pdf</code></td><td>Documento de referencia hecho con ChatGPT</td></tr>
+  </table>
+
+  <h2>Fase 1: Español <span class="estado curso">En revisión</span></h2>
+  <ol class="fases">
+    <li><strong>Relevamiento del libro</strong> <span class="estado hecho">Hecho</span><br>Portada y contraportada, prólogo, 10 preguntas al GM Oscar Panno, los 10 capítulos, diccionario y actividades. También se revisaron las ilustraciones de las 74 páginas.</li>
+    <li><strong>Documento de marketing (PDF)</strong> <span class="estado hecho">Hecho</span><br><a href="../material-marketing-ES.pdf"><code>C:\Proyectos\Teachess\material-marketing-ES.pdf</code></a></li>
+    <li><strong>Landing (HTML)</strong> <span class="estado hecho">Hecho</span><br><a href="ES/index.html"><code>ES/index.html</code></a> (subida a GitHub)
+      <ul>
+        <li>HTML estático, sin JavaScript, con enlaces internos relativos.</li>
+        <li>Metadatos completos, JSON-LD (<code>Book</code> con ISBN, <code>Person</code>, <code>Organization</code>, <code>FAQPage</code>) y bloque de respuesta directa para IA.</li>
+        <li>Datos reales de Amazon: ASIN B0DXL95SF6, ISBN 979-8310578432, tapa blanda, 74 páginas, publicado el 18/02/2025.</li>
+      </ul>
+    </li>
+    <li><strong>Informe SEO/GEO</strong> <span class="estado hecho">Hecho</span><br><a href="../informe-SEO-GEO-ES.pdf"><code>C:\Proyectos\Teachess\informe-SEO-GEO-ES.pdf</code></a></li>
+    <li><strong>Revisión conjunta</strong> <span class="estado curso">En curso</span><br>Tono, textos, diseño, dominio final y ebook. Edad recomendada: resuelto, 5 a 12 años, como en Amazon.</li>
+  </ol>
+
+  <h2>Fase 2: Inglés y portugués <span class="estado pendiente">Después de aprobar ES</span></h2>
+  <ol class="fases" style="--inicio: 5">
+    <li>Recorrer <code>Originales/EN/INGLES.pdf</code> y <code>Originales/PT/PORTUGUES V2.pdf</code> con sus portadas, y registrar las diferencias con la versión en español.</li>
+    <li>Adaptar, no traducir literalmente: palabras clave y preguntas propias de cada mercado (EE. UU./Reino Unido y Brasil/Portugal).</li>
+    <li>Generar los informes de EN y PT (fuentes en <code>Informes/_fuente/</code> con sufijo <code>-EN</code> y <code>-PT</code>; PDF en <code>C:\Proyectos\Teachess</code>) y sus landings independientes en las carpetas <code>EN/</code> y <code>PT/</code> del repositorio. En las tres, activar los <code>hreflang</code> y los enlaces «ACTIVAR» con la URL completa de las otras dos, y sumarlos a cada <code>sitemap.xml</code>.</li>
+  </ol>
+
+  <h2>Fase 3: Publicación y fuera de la página <span class="estado pendiente">Pendiente</span></h2>
+  <ol class="fases" style="--inicio: 8">
+    <li>Publicar con GitHub Pages. ES: flujo de GitHub Actions que publica <code>ES/</code> en <code>https://libro.ajedrezconpanno.com</code> (propuesta). EN y PT: un repositorio o servicio por sitio, con dominios a definir. Ver el informe SEO/GEO, Parte D.</li>
+    <li>Configurar Search Console y Bing Webmaster Tools y validar el sitio.</li>
+    <li>Acciones fuera de la página (informe SEO/GEO, Parte C):
+      <ul>
+        <li>Amazon/KDP, Wikidata, Goodreads y Google Books.</li>
+        <li>Enlaces desde los sitios propios, blog y YouTube.</li>
+        <li>Prensa, federaciones, escuelas y redes sociales.</li>
+        <li>Monitoreo GEO mensual.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <footer>Última actualización: 14/12/2026.</footer>
+</main>
+</body>
+</html>

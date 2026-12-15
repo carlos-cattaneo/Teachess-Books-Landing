@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Informe SEO y GEO: Aventuras en el tablero (ES)</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root { --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --verde: #15803d; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, Roboto, Arial, sans-serif; color: var(--tinta); font-size: 10.3pt; line-height: 1.48; margin: 0; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 26pt; margin: 0 0 4pt; }
+  h2 { font-size: 15pt; margin: 16pt 0 8pt; padding-bottom: 3pt; border-bottom: 3px solid var(--amarillo); break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 11pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 17pt; }
+  li { margin-bottom: 2.5pt; }
+  .parte { break-before: page; }
+  .parte > .kicker { display: block; margin-bottom: 2pt; }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 10pt; font-size: 8.9pt; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--linea); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.4pt; background: #f3f4f6; padding: 0 3pt; border-radius: 3pt; word-break: break-word; }
+  pre { font-family: Consolas, monospace; font-size: 8pt; background: #1f1b2e; color: #e9e5ff; padding: 7pt 10pt; border-radius: 6pt; white-space: pre-wrap; break-inside: avoid; margin: 4pt 0 10pt; }
+  .box { border: 1px solid var(--linea); border-radius: 8pt; padding: 8pt 12pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .violeta { background: #f5f3ff; border-color: #ddd6fe; }
+  .crema { background: #fffbeb; border-color: #fde68a; }
+  .alerta { background: #fff7ed; border-color: #fdba74; }
+  .muted { color: var(--gris); }
+  .small { font-size: 9pt; }
+  .ok { color: var(--verde); font-weight: 700; }
+  .pend { color: #b45309; font-weight: 700; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--violeta-2); font-weight: 700; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .portada { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
+  .portada h1 { font-size: 34pt; }
+  .portada .sub { font-family: Georgia, serif; font-size: 14pt; margin-bottom: 18pt; }
+  .indice { columns: 2; column-gap: 20pt; font-size: 10pt; }
+  .indice li { break-inside: avoid; }
+  .paso { counter-increment: paso; }
+  ol.pasos li { margin-bottom: 4pt; }
+</style>
+</head>
+<body>
+
+<!-- ================= PORTADA ================= -->
+<div class="portada">
+  <div class="kicker">Teachess · Aventuras en el tablero · Versión en español</div>
+  <h1>Informe SEO y GEO</h1>
+  <div class="sub">Teoría, implementación en la landing, acciones fuera de la página y publicación en GitHub</div>
+  <div class="box crema">
+    <strong>En resumen.</strong> El <strong>SEO</strong> sirve para que Google y Bing encuentren, entiendan y posicionen la página. El <strong>GEO</strong> sirve para que ChatGPT, Gemini, Perplexity, Copilot o los <em>AI Overviews</em> de Google la usen como fuente y recomienden el libro. Ambos piden lo mismo de base: <strong>una página rápida y bien estructurada, que diga con claridad qué es el libro, para quién es y quién lo hizo, con datos verificables y consistentes en todos lados</strong>.<br><br>
+    La landing ya resuelve lo que depende de la página: técnica, contenido y datos estructurados. Lo que más va a pesar de ahora en adelante pasa <strong>fuera</strong> de ella: la ficha de Amazon, catálogos como Goodreads y Wikidata, menciones en otros sitios, video y comunidades.
+  </div>
+  <h3>Contenido</h3>
+  <ol class="indice">
+    <li><strong>Parte A: Teoría</strong></li>
+    <li>Cómo funciona un buscador (SEO)</li>
+    <li>Cómo funciona un motor generativo (GEO)</li>
+    <li>Qué dice la investigación sobre GEO</li>
+    <li>SEO y GEO comparados</li>
+    <li><strong>Parte B: La landing</strong></li>
+    <li>Auditoría de links y URLs</li>
+    <li>Qué se hizo para SEO, en detalle</li>
+    <li>Datos estructurados (JSON-LD)</li>
+    <li>Qué se hizo para GEO, en detalle</li>
+    <li>Archivos del sitio y verificación</li>
+    <li><strong>Parte C: Fuera de la página</strong></li>
+    <li>Amazon, catálogos, ecosistema propio, contenido, menciones, medición y plan de 90 días</li>
+    <li><strong>Parte D: Publicación</strong></li>
+    <li>Publicar con GitHub Pages</li>
+    <li>Trabajar con Visual Studio</li>
+    <li>Pendientes y decisiones</li>
+  </ol>
+  <p class="small muted">Borrador 2 · 14/12/2026. Landing: <code>ES/index.html</code> del repositorio <code>Teachess-Books-Landing</code> (copia de trabajo en <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>).</p>
+</div>
+
+<!-- ================= PARTE A ================= -->
+<section class="parte">
+  <span class="kicker">Parte A</span>
+  <h2>1. Teoría SEO: cómo funciona un buscador</h2>
+  <p>Google y Bing trabajan en cuatro etapas. Cada técnica de SEO apunta a una de ellas:</p>
+  <table>
+    <tr><th style="width:17%">Etapa</th><th>Qué hace el buscador</th><th style="width:36%">Qué necesita la página</th></tr>
+    <tr><td><strong>1. Rastreo</strong></td><td>Un robot (Googlebot, Bingbot) descubre URLs siguiendo enlaces y sitemaps, y descarga el HTML.</td><td>Que la encuentren: enlaces desde otros sitios, <code>sitemap.xml</code>, un <code>robots.txt</code> que no la bloquee y alta en Search Console.</td></tr>
+    <tr><td><strong>2. Renderizado</strong></td><td>Ejecuta la página como un navegador. Si el contenido depende de JavaScript, este paso se demora o falla.</td><td>HTML con el contenido ya escrito, sin depender de JavaScript.</td></tr>
+    <tr><td><strong>3. Indexación</strong></td><td>Entiende de qué trata la página, elige la URL «canónica» entre duplicados y la guarda en el índice con sus entidades y su idioma.</td><td><code>canonical</code>, <code>hreflang</code>, encabezados claros, datos estructurados e idioma declarado.</td></tr>
+    <tr><td><strong>4. Ranking</strong></td><td>Ante cada búsqueda, ordena las páginas candidatas con cientos de señales.</td><td>Relevancia para la intención, calidad y confianza, enlaces, experiencia de página.</td></tr>
+  </table>
+
+  <h3>Las señales que más pesan</h3>
+  <ul>
+    <li><strong>Relevancia e intención.</strong> La página debe responder lo que la persona quiere: informarse, comparar o comprar. Pesan el <code>&lt;title&gt;</code>, el H1, los encabezados y el texto, escritos con naturalidad. La repetición de palabras clave ya no suma y puede restar.</li>
+    <li><strong>Contenido útil y E-E-A-T</strong> (experiencia, pericia, autoridad y confiabilidad). Google premia el contenido hecho para personas, original y respaldado por alguien identificable. Para un libro, eso es una autora real, un prologuista reconocido, datos verificables y fragmentos propios.</li>
+    <li><strong>Enlaces y menciones.</strong> Cada enlace desde un sitio relevante y confiable (medios, federaciones, escuelas, blogs de ajedrez) funciona como un voto de confianza.</li>
+    <li><strong>Experiencia de página.</strong> Las <em>Core Web Vitals</em>: LCP (el elemento principal carga en menos de 2,5 s), INP (la página responde en menos de 200 ms) y CLS (nada «salta» al cargar; menos de 0,1). También cuentan HTTPS, diseño para celular (Google indexa primero la versión móvil) y la ausencia de pop-ups invasivos.</li>
+    <li><strong>Datos estructurados (Schema.org).</strong> No suben el ranking por sí solos, pero ayudan a entender las entidades y habilitan resultados enriquecidos.</li>
+    <li><strong>Internacionalización.</strong> <code>hreflang</code> indica qué versión mostrar a cada idioma o país y evita que las traducciones compitan entre sí.</li>
+  </ul>
+
+  <h2>2. Teoría GEO: cómo funciona un motor generativo</h2>
+  <p>Un motor de respuestas con IA no devuelve una lista de enlaces: <strong>redacta una respuesta</strong> y cita algunas fuentes. Casi todos siguen el esquema RAG (<em>Retrieval-Augmented Generation</em>, generación aumentada por recuperación):</p>
+  <ol>
+    <li><strong>Reformulación y «abanico» de consultas.</strong> La pregunta del usuario («¿qué libro de ajedrez le regalo a mi hijo de 9 años?») se descompone en varias búsquedas internas: libros de ajedrez para niños, ajedrez para 9 años, regalos educativos… Google llama a esto <em>query fan-out</em> en su AI Mode.</li>
+    <li><strong>Recuperación.</strong> Hace esas búsquedas en un índice web y trae fragmentos de las páginas mejor posicionadas para cada una.</li>
+    <li><strong>Selección.</strong> Se queda con los fragmentos más claros, directos y confiables, y prefiere los que coinciden con otras fuentes.</li>
+    <li><strong>Síntesis y cita.</strong> Redacta la respuesta y enlaza las fuentes usadas.</li>
+  </ol>
+  <table>
+    <tr><th style="width:24%">Motor</th><th>De dónde saca las fuentes (simplificado)</th></tr>
+    <tr><td>Google AI Overviews / AI Mode, Gemini</td><td>Índice de Google. Si la página no posiciona en Google, difícilmente aparezca.</td></tr>
+    <tr><td>ChatGPT (búsqueda)</td><td>Resultados de búsqueda de terceros (en buena medida Bing) y su rastreador <code>OAI-SearchBot</code>.</td></tr>
+    <tr><td>Microsoft Copilot</td><td>Índice de Bing.</td></tr>
+    <tr><td>Perplexity</td><td>Índice propio (<code>PerplexityBot</code>) más búsquedas en tiempo real.</td></tr>
+    <tr><td>Claude</td><td>Búsqueda web en tiempo real y sus rastreadores (<code>ClaudeBot</code>, <code>Claude-SearchBot</code>).</td></tr>
+  </table>
+  <div class="box violeta small"><strong>Dos vías para que una IA «conozca» el libro.</strong> (1) <strong>Recuperación en tiempo real</strong>: la página aparece en las búsquedas que hace el motor. Es la vía rápida, y se trabaja con SEO, GEO y Bing. (2) <strong>Entrenamiento</strong>: el libro aparece en muchas fuentes públicas que el modelo leyó al entrenarse. Es la vía lenta: requiere menciones en muchos sitios durante meses o años. Bloquear los rastreadores de entrenamiento (GPTBot, Google-Extended) no afecta la vía 1.</div>
+
+  <h2>3. Qué dice la investigación sobre GEO</h2>
+  <p>El término viene del trabajo académico <em>«GEO: Generative Engine Optimization»</em> (Aggarwal y otros, Princeton / Georgia Tech / Allen Institute / IIT Delhi, presentado en KDD 2024). Allí probaron qué cambios en un texto aumentan su visibilidad dentro de las respuestas generadas. Las conclusiones principales:</p>
+  <ul>
+    <li>Lo que más ayudó fue <strong>agregar citas textuales</strong> de fuentes reconocidas, <strong>datos y estadísticas concretas</strong> y <strong>referencias a fuentes</strong>, con mejoras de visibilidad de hasta alrededor de 40 % en sus pruebas.</li>
+    <li>También sumó <strong>mejorar la fluidez y la claridad</strong> del texto.</li>
+    <li>El <strong>relleno de palabras clave</strong>, la técnica clásica de SEO de baja calidad, no mejoró e incluso empeoró los resultados.</li>
+    <li>El efecto fue mayor en sitios que <strong>no estaban</strong> en los primeros puestos. GEO es una oportunidad para fuentes pequeñas con buen contenido.</li>
+  </ul>
+  <p>A eso se suman principios que coinciden con cómo funcionan estos sistemas:</p>
+  <ul>
+    <li><strong>Respuestas autocontenidas.</strong> La IA cita fragmentos, no páginas. Cada párrafo clave debe entenderse solo.</li>
+    <li><strong>Entidades inequívocas.</strong> Siempre el mismo nombre del libro, de la autora y del prologuista, enlazados a identificadores públicos (Wikipedia, Wikidata, ISBN).</li>
+    <li><strong>Consistencia entre fuentes.</strong> Si la landing dijera «7 a 13 años» y Amazon «5 a 12», la IA dudaría o elegiría otra fuente. Por eso se unificó en 5 a 12.</li>
+    <li><strong>Autoridad externa (<em>earned media</em>).</strong> Los motores generativos citan con mucha frecuencia fuentes de terceros: medios, foros, reseñas, video. Lo que otros dicen del libro pesa más que lo que dice la propia página.</li>
+    <li><strong>Accesibilidad técnica.</strong> HTML legible sin JavaScript y rastreadores de IA permitidos en <code>robots.txt</code>.</li>
+    <li><strong>Frescura.</strong> Las fechas y los datos actualizados ayudan en preguntas sensibles al tiempo.</li>
+  </ul>
+  <div class="box alerta small"><strong>Expectativas realistas.</strong> Ninguna técnica garantiza que una IA cite la página. El GEO aumenta las probabilidades, y los resultados se ven en semanas o meses, a medida que la página se indexa y aparecen menciones externas. Hoy el libro casi no figura en la web: una búsqueda de su título solo devuelve la ficha de Amazon. Ese es el punto de partida.</div>
+
+  <h2>4. SEO y GEO comparados</h2>
+  <table>
+    <tr><th style="width:18%">Aspecto</th><th>SEO</th><th>GEO</th></tr>
+    <tr><td>Objetivo</td><td>Aparecer arriba en Google o Bing</td><td>Ser citado o recomendado en la respuesta de una IA</td></tr>
+    <tr><td>Unidad que compite</td><td>La página completa</td><td>El fragmento: un párrafo, una fila de tabla, una respuesta</td></tr>
+    <tr><td>Señales clave</td><td>Relevancia, enlaces, rendimiento, E-E-A-T</td><td>Claridad, entidades, datos verificables, consistencia, menciones de terceros</td></tr>
+    <tr><td>Resultado</td><td>Clic a la página</td><td>Mención o cita, a veces con clic (tráfico desde chatgpt.com, perplexity.ai, etc.)</td></tr>
+    <tr><td>Dependencia</td><td>—</td><td>Depende del SEO: si no estás indexado, la IA no te recupera</td></tr>
+    <tr><td>Herramientas</td><td>Search Console, Bing Webmaster Tools, PageSpeed Insights</td><td>Las mismas, más preguntas periódicas a los asistentes y análisis del tráfico que llega desde IA</td></tr>
+  </table>
+
+  <h3>Qué tomamos del documento de ChatGPT y qué agregamos</h3>
+  <div class="grid2">
+    <div class="box violeta small">
+      <strong>Del documento «Explicación SEO y GEO»</strong>
+      <ul>
+        <li>Una sola página y una única fuente de verdad, sin versiones distintas para Google y para la IA.</li>
+        <li>Tres capas: HTML semántico, JSON-LD de Schema.org y contenido textual verificable.</li>
+        <li>Identidad clara: quién hace el producto, qué ofrece y a quién va dirigido.</li>
+        <li>URLs propias y estables para cada entidad.</li>
+      </ul>
+    </div>
+    <div class="box crema small">
+      <strong>Agregado</strong>
+      <ul>
+        <li>Párrafo de respuesta directa, más citas textuales y datos concretos, como sugiere la investigación GEO.</li>
+        <li>Entidades enlazadas (<code>sameAs</code>, ISBN, Wikidata) y ediciones relacionadas.</li>
+        <li><code>hreflang</code>, Core Web Vitals y una página sin JavaScript.</li>
+        <li><code>robots.txt</code> para rastreadores de IA, <code>llms.txt</code>, sitemap, Bing Webmaster e IndexNow.</li>
+        <li>Toda la estrategia fuera de la página (Parte C), que es la que más pesa en GEO.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARTE B ================= -->
+<section class="parte">
+  <span class="kicker">Parte B</span>
+  <h2>5. Auditoría de links y URLs</h2>
+  <p>Cada idioma tiene su <strong>landing independiente</strong> dentro del repositorio <code>Teachess-Books-Landing</code> (copia de trabajo: <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>): <code>ES/</code> (hecha), <code>EN/</code> y <code>PT/</code> (próximamente). Cada una se publica sola, con su <code>index.html</code> en la raíz de su propio sitio. Revisamos <strong>todas</strong> las URLs de la landing en español. La regla aplicada:</p>
+  <ul>
+    <li><strong>Internas</strong> (navegación dentro del sitio e imágenes): siempre <strong>relativas</strong>. Así el sitio funciona igual en un dominio propio, en <code>usuario.github.io/repositorio/</code> o abierto desde la carpeta.</li>
+    <li><strong>Metadatos</strong> (canonical, hreflang, Open Graph, JSON-LD, sitemap, robots y llms.txt): <strong>absolutas por obligación</strong>. Google y Open Graph exigen URLs completas. Usan un único dominio (<code>https://libro.ajedrezconpanno.com</code>) que se cambia en todos los archivos con <code>Herramientas/configurar-dominio.ps1</code> (en el repositorio).</li>
+    <li><strong>Externas</strong> (otros sitios): absolutas, como corresponde.</li>
+  </ul>
+  <table>
+    <tr><th style="width:30%">URL</th><th style="width:16%">Tipo</th><th>Estado</th></tr>
+    <tr><td><code>#que-es</code>, <code>#aprende</code>, <code>#contenido-libro</code>, <code>#fragmento</code>, <code>#preguntas</code>, <code>#contenido</code></td><td>Interna, relativa</td><td><span class="ok">OK</span> Anclas del menú y del enlace «Saltar al contenido». Todas existen.</td></tr>
+    <tr><td><code>img/…</code> (6 imágenes y precarga de la portada)</td><td>Interna, relativa</td><td><span class="ok">OK</span> Cargan las 6.</td></tr>
+    <tr><td><code>https://libro.ajedrezconpanno.com/</code> (×3, en el encabezado)</td><td>Metadato</td><td><span class="ok">OK</span> Son el canonical y los <code>hreflang</code> <code>es</code> y <code>x-default</code>. Deben ser absolutos y no son enlaces de navegación.</td></tr>
+    <tr><td><code>https://www.amazon.com/dp/B0DXL95SF6</code> (×6, más JSON-LD)</td><td>Externa</td><td><span class="ok">Corregido</span> Antes era una búsqueda provisoria. Ahora apunta a la ficha del libro: tapa blanda, ISBN 979-8310578432. El ASIN se confirmó a través del índice del buscador; Amazon bloquea el acceso automatizado, así que conviene hacer clic una vez para verificarlo.</td></tr>
+    <tr><td><code>https://www.ajedrezconpanno.com/</code></td><td>Externa</td><td><span class="ok">OK</span> Responde (curso del GM Panno), verificado el 14/12/2026.</td></tr>
+    <tr><td><code>https://aprender.ajedrezconpanno.com/</code></td><td>Externa</td><td><span class="ok">OK</span> Responde (plataforma escolar).</td></tr>
+    <tr><td>Wikipedia (Oscar Panno), Planeta (Enriqueta Muñiz), Wikidata Q718 (ajedrez)</td><td>Externa (en JSON-LD)</td><td><span class="ok">OK</span> Responden. Con Wikipedia se verificaron los datos de Panno: GM desde 1955, Campeón Mundial Juvenil en Copenhague, 1953.</td></tr>
+    <tr><td>Enlaces a las ediciones EN y PT</td><td>—</td><td><span class="ok">Corregido</span> Apuntaban a páginas que no existen (teachess.com/books/…, xadrezcompanno.com/livros/…). Quedaron <strong>comentados</strong> para activarlos cuando esas landings estén publicadas, igual que sus <code>hreflang</code>. Como serán sitios independientes, esos enlaces llevarán su URL completa (<code>https://URL-DE-LA-LANDING-EN/</code>): son enlaces a otro sitio, no internos.</td></tr>
+    <tr><td>Migas de pan (JSON-LD)</td><td>—</td><td><span class="ok">Corregido</span> Incluían una página «Libros» que no existe. Se eliminaron.</td></tr>
+    <tr><td>Selector de idioma</td><td>—</td><td><span class="ok">Eliminado</span> Por ahora no hace falta una página que apunte a las tres landings. También se quitó el enlace «Todas las ediciones» (<code>../</code>) del pie.</td></tr>
+    <tr><td><code>/</code> en <code>404.html</code></td><td>Interna, relativa a la raíz</td><td>Única excepción: GitHub Pages muestra el 404 desde cualquier ruta, así que un enlace relativo a la carpeta no sabría volver. Con dominio propio, <code>/</code> lleva siempre a la landing. Sin dominio propio (en <code>usuario.github.io/repo/</code>) llevaría a la raíz de github.io.</td></tr>
+  </table>
+  <div class="box alerta small"><strong>Dos datos corregidos al verificar Amazon.</strong> (1) La landing decía «disponible en ebook». No encontramos edición Kindle: la mención «ebook o print on demand» de la contraportada corresponde al curso <em>Panno Magistral</em>, no a este libro. Ahora dice «tapa blanda, 74 páginas a color». (2) La ficha de Amazon recomienda el libro para <strong>5 a 12 años</strong>, y la landing decía 7 a 13. <span class="ok">Se unificó en 5 a 12</span> en la landing, el JSON-LD, el <code>llms.txt</code>, la imagen para redes y el material de marketing.</div>
+
+  <h2>6. Qué se hizo para SEO, en detalle</h2>
+  <p class="small muted">Los números de línea son de <code>ES/index.html</code> en el repositorio.</p>
+  <table>
+    <tr><th style="width:22%">Técnica</th><th>Implementación</th><th style="width:11%">Dónde</th></tr>
+    <tr><td>Title</td><td>«Aventuras en el tablero: cuento para aprender ajedrez»: 53 caracteres, entra sin cortarse en los resultados. Une el nombre del libro (búsquedas de marca) con la intención (búsquedas genéricas).</td><td>l. 6</td></tr>
+    <tr><td>Meta description</td><td>144 caracteres: qué es, para qué edad, el aval de Panno y dónde comprarlo. No posiciona, pero es el texto que «vende» el clic.</td><td>l. 7</td></tr>
+    <tr><td>Robots</td><td><code>index, follow, max-image-preview:large</code>: permite mostrar la portada grande en resultados y en Discover.</td><td>l. 8</td></tr>
+    <tr><td>Canonical</td><td>Una URL oficial (la raíz del sitio), para que las variantes con parámetros (por ejemplo, UTM) no se tomen como páginas duplicadas.</td><td>l. 19</td></tr>
+    <tr><td>hreflang</td><td><code>es</code> y <code>x-default</code> (la misma landing). <code>en</code> y <code>pt</code> quedan listos, comentados, para apuntar a las otras landings cuando estén publicadas.</td><td>l. 20–25</td></tr>
+    <tr><td>Idioma</td><td><code>&lt;html lang="es"&gt;</code>; los títulos en inglés y portugués llevan su propio <code>lang</code>.</td><td>l. 2</td></tr>
+    <tr><td>Encabezados</td><td>Un único H1 con el título completo del libro y 11 H2 temáticos que responden preguntas: qué es, para quién, la historia, qué aprende, contenido, fragmento, Panno, autores, ficha, preguntas, compra.</td><td>l. 380 en adelante</td></tr>
+    <tr><td>HTML semántico</td><td><code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code> con <code>aria-labelledby</code>, <code>article</code>, <code>figure</code>/<code>figcaption</code>, <code>blockquote</code>/<code>cite</code>, <code>table</code> con <code>th scope</code>, <code>details</code>/<code>summary</code> y <code>footer</code>.</td><td>Todo</td></tr>
+    <tr><td>Palabras clave</td><td>Principal: «cuento / libro de ajedrez para niños». Secundarias: aprender ajedrez, iniciación, escuela, regalo, familia. Entidades: título, Muñiz, Panno, Prato, Mate del Pastor, Lucena, Philidor… Usadas con naturalidad en title, H1, bajada, H2 y respuestas.</td><td>Todo</td></tr>
+    <tr><td>Imágenes</td><td>Archivos con nombre descriptivo (<code>portada-aventuras-en-el-tablero.jpg</code>), <code>alt</code> que describe la escena, <code>width</code>/<code>height</code> (evitan saltos de diseño, CLS) y <code>loading="lazy"</code> debajo del primer pantallazo.</td><td>Todas las <code>img</code></td></tr>
+    <tr><td>LCP</td><td>La portada (elemento más grande del primer pantallazo) se precarga con <code>rel="preload"</code> y <code>fetchpriority="high"</code>.</td><td>l. 46 y hero</td></tr>
+    <tr><td>Rendimiento</td><td>Un único HTML de 47 KB con CSS en línea, <strong>sin JavaScript</strong>, sin fuentes externas y sin librerías. Cero pedidos a otros servidores. Las imágenes visibles suman ≈ 0,7 MB.</td><td>—</td></tr>
+    <tr><td>Mobile first</td><td>Diseño responsive (<code>clamp()</code>, grillas que se apilan, encabezado compacto). Probado a 375 px, sin desbordes.</td><td>CSS</td></tr>
+    <tr><td>Accesibilidad</td><td>Enlace «Saltar al contenido», contraste alto, foco visible, <code>prefers-reduced-motion</code>, emojis decorativos con <code>aria-hidden</code>. También es una señal de calidad.</td><td>CSS / HTML</td></tr>
+    <tr><td>Redes sociales</td><td>Open Graph y Twitter Card con imagen propia de 1200×630 (título, edad y aval de Panno). Así se ve al compartir en WhatsApp, Facebook, LinkedIn o X.</td><td>l. 27–44</td></tr>
+    <tr><td>Enlaces salientes</td><td>CTA a Amazon en 5 lugares (header, hero, historia, cierre y respuesta «¿Dónde comprar?»), más la ficha técnica. Enlaces al curso y a la plataforma escolar: refuerzan el ecosistema de marca.</td><td>Varios</td></tr>
+  </table>
+
+  <h2>7. Datos estructurados (JSON-LD)</h2>
+  <p>Un único bloque <code>@graph</code> (l. 50 en adelante) describe las entidades y cómo se relacionan. Es la «ficha» que leen las máquinas:</p>
+  <table>
+    <tr><th style="width:19%">Entidad</th><th>Qué declara</th></tr>
+    <tr><td><code>Book</code> (la obra)</td><td>Título y título alternativo, descripción, idioma, géneros, palabras clave, tema (<code>about</code>: Ajedrez → Wikidata Q718), público (<code>suggestedMinAge</code> 5 / <code>suggestedMaxAge</code> 12), uso educativo, los 10 capítulos (<code>hasPart</code>), autora, ilustrador, colaboradores con su rol (prólogo y entrevista, dirección editorial, diseño) y editorial.</td></tr>
+    <tr><td><code>Book</code> (la edición, en <code>workExample</code>)</td><td>Tapa blanda: <code>isbn</code> 9798310578432, <code>numberOfPages</code> 74, <code>datePublished</code> 2025-02-18, <code>sameAs</code> y <code>offers</code> apuntando a Amazon. El ISBN es el identificador más fuerte para que Google y las IA unan esta página con la ficha de Amazon y con los catálogos.</td></tr>
+    <tr><td><code>workTranslation</code></td><td>Las ediciones en inglés y en portugués (con su traductora). Así la obra se entiende como una sola, con tres ediciones.</td></tr>
+    <tr><td><code>Person</code> ×3</td><td>Enriqueta Muñiz (fechas y lugares; <code>sameAs</code> a su ficha en Planeta), Oscar Panno (GM 1955, campeón juvenil 1953, nacimiento; <code>sameAs</code> a Wikipedia) y Mariano Prato (ilustrador).</td></tr>
+    <tr><td><code>Organization</code></td><td>Ajedrez con Panno, editora del libro.</td></tr>
+    <tr><td><code>WebPage</code></td><td>Declara que la entidad principal de la página es el libro (<code>mainEntity</code>).</td></tr>
+    <tr><td><code>FAQPage</code></td><td>Las 8 preguntas frecuentes, con el mismo texto que se ve en la página.</td></tr>
+  </table>
+  <div class="box small"><strong>Aclaraciones.</strong> (1) Desde 2023 Google muestra resultados enriquecidos de FAQ casi solo para sitios oficiales de gobierno y salud. Igual conviene mantener el marcado: ordena el contenido para las IA y para otros buscadores. (2) Todo lo marcado en JSON-LD también se ve en la página. Marcar datos invisibles es una mala práctica que Google puede penalizar.</div>
+
+  <h2>8. Qué se hizo para GEO, en detalle</h2>
+  <table>
+    <tr><th style="width:25%">Técnica</th><th>Implementación en la página</th></tr>
+    <tr><td><strong>Respuesta directa</strong></td><td>El recuadro «¿Qué es <em>Aventuras en el tablero</em>?», justo debajo del hero, dice en un solo párrafo qué es el libro, quién lo escribió, quién lo prologa e ilustra, qué incluye y para quién es. Es el fragmento ideal para que la IA lo cite.</td></tr>
+    <tr><td><strong>Preguntas reales</strong></td><td>Las 8 preguntas frecuentes imitan cómo pregunta la gente a un chat («¿Para qué edad es…?», «¿Hace falta saber jugar…?», «¿Sirve para la escuela?», «¿A qué edad conviene empezar…?», «¿Dónde se compra?»). Cada respuesta se entiende sola.</td></tr>
+    <tr><td><strong>Citas textuales</strong></td><td>El fragmento del capítulo 1 y dos respuestas textuales del GM Panno. Es la técnica que mejor funcionó en la investigación GEO.</td></tr>
+    <tr><td><strong>Datos concretos</strong></td><td>Cifras verificables y repetidas igual en todos lados: 5 a 12 años, 10 capítulos, 10 preguntas, 14 actividades, 6 partidas, 74 páginas, ISBN, fechas (1953, 1955, 1922, 2025).</td></tr>
+    <tr><td><strong>Ficha técnica en tabla</strong></td><td>Datos en formato tabular, el más fácil de extraer y comparar para una máquina.</td></tr>
+    <tr><td><strong>Entidades nombradas</strong></td><td>Personas (Muñiz, Panno, Prato, Walsh), lugares (Copenhague, Madrid, Buenos Aires) y partidas famosas (Mate del Pastor, Posición de Lucena, Kubbel, Philidor, Réti–Tartakower), que los motores ya conocen y le dan contexto al libro.</td></tr>
+    <tr><td><strong>Autoridad (E-E-A-T)</strong></td><td>Sección de autores con datos biográficos verificables y enlazados (Wikipedia, Planeta).</td></tr>
+    <tr><td><strong>Sin afirmaciones dudosas</strong></td><td>No hay reseñas inventadas, promesas de resultados ni datos desactualizados del libro (por ejemplo, que las computadoras no les ganan a los GM). Tampoco se afirma un formato (ebook) que no se pudo confirmar.</td></tr>
+    <tr><td><strong>Legible por cualquier robot</strong></td><td>Todo el contenido está en el HTML, sin JavaScript. Muchos rastreadores de IA no ejecutan JavaScript.</td></tr>
+    <tr><td><strong><code>llms.txt</code></strong></td><td>Resumen en texto plano en la raíz del sitio, con datos clave, capítulos y enlaces. Es una convención propuesta (llmstxt.org), no un estándar adoptado por todos los motores. Cuesta poco y ayuda a los agentes que la leen.</td></tr>
+    <tr><td><strong><code>robots.txt</code></strong></td><td>Permite explícitamente a <code>OAI-SearchBot</code>, <code>ChatGPT-User</code>, <code>PerplexityBot</code>, <code>ClaudeBot</code> y <code>Claude-SearchBot</code>. Deja comentada la opción de bloquear los rastreadores de entrenamiento.</td></tr>
+  </table>
+
+  <h2>9. Archivos del sitio y verificación</h2>
+  <table>
+    <tr><th style="width:26%">Archivo (<code>ES/</code> en el repositorio)</th><th>Para qué sirve</th></tr>
+    <tr><td><code>index.html</code>, <code>img/</code></td><td>Landing en español e imágenes, incluida la de redes (1200×630). La landing está en la raíz de su propio sitio.</td></tr>
+    <tr><td><code>robots.txt</code>, <code>sitemap.xml</code></td><td>Permisos de rastreo y mapa del sitio con <code>hreflang</code>.</td></tr>
+    <tr><td><code>llms.txt</code></td><td>Resumen para agentes de IA.</td></tr>
+    <tr><td><code>404.html</code></td><td>Página de error con <code>noindex</code>.</td></tr>
+    <tr><td><code>.nojekyll</code>, <code>.gitignore</code></td><td>Le indican a GitHub Pages que publique los archivos tal cual y excluyen archivos de sistema (por ejemplo, el <code>desktop.ini</code> de Google Drive). La documentación está en el <code>README.md</code> de la raíz del repositorio.</td></tr>
+    <tr><td><code>Herramientas/configurar-dominio.ps1</code> (en el repositorio)</td><td>Cambia el dominio en todas las URLs absolutas de una vez. Se indica el idioma (<code>-Idioma ES</code>). Probado: hace 25 reemplazos en 4 archivos y guarda en UTF-8 sin BOM.</td></tr>
+  </table>
+  <h3>Verificación realizada</h3>
+  <ul class="small">
+    <li><span class="ok">OK</span> JSON-LD sin errores de sintaxis: Organization, Person ×3, Book, WebPage y FAQPage.</li>
+    <li><span class="ok">OK</span> Un único H1; title de 53 caracteres y description de 144.</li>
+    <li><span class="ok">OK</span> Las 6 imágenes cargan, con <code>alt</code>, <code>width</code> y <code>height</code>.</li>
+    <li><span class="ok">OK</span> Todos los enlaces internos son relativos y los externos responden.</li>
+    <li><span class="ok">OK</span> Probado en escritorio y en celular (375 px), sin desbordes horizontales.</li>
+    <li><span class="pend">Pendiente</span> Rich Results Test, PageSpeed Insights y Search Console: requieren la página publicada.</li>
+  </ul>
+</section>
+
+<!-- ================= PARTE C ================= -->
+<section class="parte">
+  <span class="kicker">Parte C</span>
+  <h2>10. Recomendaciones fuera de la página (off-page)</h2>
+  <p>La landing es la «fuente oficial», pero los buscadores y, sobre todo, las IA forman su opinión con <strong>lo que dicen muchas fuentes</strong>. Estas acciones están ordenadas por impacto.</p>
+
+  <h3>10.1 Amazon: la ficha más importante</h3>
+  <ul>
+    <li><strong>Descripción</strong> (KDP): usar la sinopsis larga del documento de marketing, con los mismos datos que la landing. Mencionar «cuento para aprender ajedrez», «Gran Maestro Oscar Panno» y «actividades con soluciones».</li>
+    <li><strong>Edad de lectura</strong>: 5 a 12 años. Ya coincide con la landing; mantenerla igual si se edita la ficha.</li>
+    <li><strong>Palabras clave de KDP</strong> (7 casilleros): por ejemplo, «libro de ajedrez para niños», «cuento de ajedrez», «aprender ajedrez niños», «ajedrez escolar», «regalo ajedrez niño», «Oscar Panno», «juegos de mesa educativos». Sin repetir palabras del título.</li>
+    <li><strong>Categorías</strong>: las más específicas posibles. Por ejemplo, infantil › juegos y actividades › ajedrez, e infantil › educación.</li>
+    <li><strong>Author Central</strong>: perfil de la autora (bio y foto autorizada) y del prologuista si corresponde, con enlace a la landing desde la bio.</li>
+    <li><strong>A+ Content</strong>: módulos con ilustraciones de Mariano Prato, «qué aprende tu hijo» y «10 preguntas a un Gran Maestro». Aumenta la conversión y la percepción de calidad.</li>
+    <li><strong>«Look inside»</strong> (vista previa): activarla, porque reduce la duda de compra.</li>
+    <li><strong>Reseñas reales</strong>: pedirlas a lectores, docentes y clubes, sin incentivos (Amazon prohíbe las reseñas pagadas o a cambio de beneficios). Las reseñas también aparecen en las respuestas de las IA.</li>
+    <li><strong>Ebook (Kindle)</strong>: si se publica, enlazarlo a la misma ficha. Sumar un formato amplía el alcance y los motivos de compra.</li>
+    <li><strong>Anuncios de Amazon</strong> (Sponsored Products para KDP): opcionales. Conviene probarlos con presupuesto bajo, con palabras clave de regalo en noviembre y diciembre.</li>
+  </ul>
+
+  <h3>10.2 Catálogos y bases de entidades (claves para GEO)</h3>
+  <table>
+    <tr><th style="width:22%">Dónde</th><th>Qué hacer</th></tr>
+    <tr><td><strong>Wikidata</strong></td><td>Crear el ítem del libro (instancia de: obra literaria; autora; ilustrador; idioma; ISBN-13; fecha de publicación; tema: ajedrez; «prólogo de»: Oscar Panno, que ya tiene ítem). Si no existe, crear el ítem de Enriqueta Muñiz. Wikidata es una de las fuentes de entidades más usadas por buscadores e IA.</td></tr>
+    <tr><td><strong>Goodreads</strong></td><td>Verificar que el libro esté (por ISBN), completar la ficha y la portada, y reclamar el perfil de autora. Goodreads aparece mucho en respuestas sobre «libros recomendados».</td></tr>
+    <tr><td><strong>Google Books</strong></td><td>Cargar el libro con vista previa desde Google Play Books Partner Center. Alimenta el panel de conocimiento de Google.</td></tr>
+    <tr><td><strong>Open Library</strong> y catálogos</td><td>Agregar el ISBN en Open Library y proponer el libro a bibliotecas escolares y populares (catálogos en línea).</td></tr>
+    <tr><td><strong>Wikipedia</strong></td><td>Solo si existen fuentes independientes (prensa, reseñas). Una mención en el artículo de Oscar Panno (sección «Obras» o «Divulgación») con una fuente válida. Nunca autopromoción.</td></tr>
+  </table>
+
+  <h3>10.3 Ecosistema propio</h3>
+  <ul>
+    <li>Enlazar la landing desde <strong>ajedrezconpanno.com</strong> (menú o portada: «Libros»), <strong>aprender.ajedrezconpanno.com</strong> (recursos para docentes), <strong>teachess.com</strong> y <strong>xadrezcompanno.com</strong> (a sus ediciones). Los enlaces internos de marca transfieren autoridad y le muestran a Google que todo pertenece a la misma entidad.</li>
+    <li>Comunicarlo por correo a alumnos y escuelas de la plataforma, con enlaces con UTM.</li>
+    <li>Mantener <strong>los mismos datos</strong> (título, subtítulo, edad, autora, prólogo, ISBN) en todos los sitios.</li>
+  </ul>
+
+  <h3>10.4 Contenido que buscadores e IA citan</h3>
+  <ul>
+    <li><strong>Notas de blog</strong> (3 a 5) en ajedrezconpanno.com, cada una respondiendo una pregunta long tail y enlazando la landing: «Cómo enseñar ajedrez a un niño», «A qué edad empezar a jugar al ajedrez», «La leyenda de los granos de trigo», «5 mates que todo chico debería conocer», «Ajedrez en familia: ideas para jugar en casa».</li>
+    <li><strong>YouTube</strong>: un video breve (lectura del capítulo 1 con las ilustraciones, o Panno respondiendo una pregunta). Los motores de IA citan YouTube con frecuencia. Título y descripción con el nombre del libro y un enlace a la landing.</li>
+    <li><strong>Recurso descargable para docentes</strong>: una guía con las 14 actividades y sus soluciones, a cambio del correo electrónico o libre. Atrae enlaces de sitios educativos.</li>
+    <li><strong>Entrevistas y podcasts</strong> de ajedrez, educación y crianza: el GM Panno es una figura con historia propia.</li>
+  </ul>
+
+  <h3>10.5 Menciones de terceros (<em>earned media</em>)</h3>
+  <ul>
+    <li><strong>Ajedrez</strong>: FADA y federaciones provinciales, clubes (por ejemplo, el Club Argentino de Ajedrez o River Plate, donde Panno empezó), ChessBase en español, revistas y blogs de ajedrez.</li>
+    <li><strong>Educación</strong>: programas de ajedrez escolar, ministerios o secretarías de educación, asociaciones docentes y bibliotecarios escolares.</li>
+    <li><strong>Prensa</strong>: suplementos culturales e infantiles. El ángulo periodístico es fuerte: un libro póstumo de la periodista que acompañó a Rodolfo Walsh, prologado por un campeón mundial juvenil argentino.</li>
+    <li><strong>Reseñadores</strong>: booktubers y bookstagrammers de literatura infantil, y blogs de crianza.</li>
+    <li><strong>Comunidades</strong>: Reddit (r/ajedrez, r/chess), Quora y grupos de docentes y padres. Siempre con participación genuina, respondiendo preguntas y no con spam. Las IA citan mucho estos foros.</li>
+  </ul>
+
+  <h3>10.6 Redes sociales</h3>
+  <ul>
+    <li>Instagram y Facebook: piezas con las ilustraciones («la historia de un peón en 6 imágenes»), citas del libro y preguntas a Panno. En TikTok o Reels, videos cortos de la lectura.</li>
+    <li>Pinterest: tableros de actividades de ajedrez para chicos, con enlace a la landing. Tiene mucho público docente y de padres.</li>
+    <li>Todos los enlaces con UTM (por ejemplo, <code>?utm_source=instagram&amp;utm_medium=social</code>). El <code>canonical</code> evita que esas variantes cuenten como duplicados.</li>
+  </ul>
+
+  <h3>10.7 Herramientas y medición</h3>
+  <ul>
+    <li><strong>Google Search Console</strong> y <strong>Bing Webmaster Tools</strong> (se puede importar la configuración desde Search Console). Enviar <code>sitemap.xml</code> y pedir la indexación. Bing es clave porque alimenta a ChatGPT y a Copilot. Usar el envío de URLs de Bing (IndexNow) en cada cambio importante.</li>
+    <li><strong>Validar</strong> con Rich Results Test, Schema Markup Validator y PageSpeed Insights.</li>
+    <li><strong>Analítica</strong>: la landing no tiene JavaScript. Si se agrega Google Analytics 4 o una alternativa liviana (Plausible, Cloudflare Web Analytics), medir los clics a Amazon y el tráfico que llega desde <code>chatgpt.com</code>, <code>perplexity.ai</code>, <code>gemini.google.com</code> y <code>copilot.microsoft.com</code>.</li>
+    <li><strong>Amazon</strong>: si la cuenta tiene acceso, usar etiquetas de <em>Amazon Attribution</em> en los links para saber cuántas ventas vienen de la landing.</li>
+    <li><strong>Monitoreo GEO</strong> una vez por mes: hacerles a ChatGPT, Gemini, Perplexity y Copilot las 9 preguntas de la sección 8 del documento de marketing y registrar si el libro aparece, con qué fuente y con qué datos.</li>
+  </ul>
+
+  <h3>10.8 Plan sugerido de 90 días</h3>
+  <table>
+    <tr><th style="width:16%">Cuándo</th><th>Acciones</th></tr>
+    <tr><td>Semana 1</td><td>Publicar el sitio. Configurar Search Console y Bing Webmaster y enviar el sitemap. Actualizar la descripción de KDP. Enlazar la landing desde ajedrezconpanno.com.</td></tr>
+    <tr><td>Semanas 2–4</td><td>Wikidata, Goodreads, Google Books y Author Central. A+ Content. Primera nota de blog. Video en YouTube.</td></tr>
+    <tr><td>Mes 2</td><td>Contacto con FADA, clubes, escuelas y prensa. Guía para docentes. 2 notas de blog más. Campaña en redes con las ilustraciones.</td></tr>
+    <tr><td>Mes 3</td><td>Pedido de reseñas. Primer control de GEO (preguntas a las IA) y de Search Console. Ajustar textos según las búsquedas reales. Preparar las versiones en inglés y portugués.</td></tr>
+  </table>
+</section>
+
+<!-- ================= PARTE D ================= -->
+<section class="parte">
+  <span class="kicker">Parte D</span>
+  <h2>11. Publicar la página con GitHub Pages</h2>
+  <p><strong>GitHub Pages</strong> publica gratis un sitio estático (HTML, CSS e imágenes) directamente desde un repositorio de GitHub, con HTTPS incluido.</p>
+  <div class="box violeta small"><strong>Estado actual.</strong> La landing está en el repositorio <code>carlos-cattaneo/Teachess-Books-Landing</code> (rama <code>main</code>), dentro de la carpeta <code>ES/</code>. La <strong>única copia de trabajo</strong> es el clon local <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>, fuera de Google Drive: Drive llegó a meter archivos <code>desktop.ini</code> dentro de <code>.git</code> y bloqueó a Git. El repositorio también guarda los HTML fuente de los informes (<code>Informes/_fuente</code>), el plan (<code>Plan.html</code>) y el script (<code>Herramientas</code>). Los PDF se generan fuera, en <code>C:\Proyectos\Teachess</code>. Las landings EN y PT irán en las carpetas <code>EN/</code> y <code>PT/</code> del mismo repositorio.</div>
+
+  <h3>La limitación a resolver</h3>
+  <p>Con la opción clásica (<em>Deploy from a branch</em>), GitHub Pages solo publica desde la raíz del repositorio o desde <code>/docs</code>, y cada repositorio publica <strong>un solo sitio</strong>. Si se activara así, la landing quedaría en <code>…github.io/Teachess-Books-Landing/ES/</code>, una dirección que no coincide con las URLs declaradas en la página. Hay dos soluciones:</p>
+  <table>
+    <tr><th style="width:30%">Opción</th><th>Cómo funciona</th><th style="width:28%">Cuándo conviene</th></tr>
+    <tr><td><strong>1. GitHub Actions (recomendada)</strong></td><td>Un archivo de flujo de trabajo publica la carpeta <code>ES/</code> como raíz del sitio cada vez que cambia. Todo queda en este repositorio.</td><td>Para publicar ES ahora, sin mover archivos.</td></tr>
+    <tr><td>2. Un repositorio por landing</td><td>Cada landing en su propio repositorio, con sus archivos en la raíz y <em>Deploy from a branch</em>.</td><td>Para EN y PT, que necesitan su propio sitio y dominio. Desde un mismo repositorio solo se publica uno.</td></tr>
+  </table>
+
+  <h3>Paso 0: elegir la dirección del sitio</h3>
+  <table>
+    <tr><th style="width:30%">Opción</th><th>Cómo queda</th><th style="width:30%">Comentario</th></tr>
+    <tr><td><strong>A. Dominio propio (recomendado)</strong></td><td><code>https://libro.ajedrezconpanno.com/</code></td><td>Más profesional y suma a la marca. <code>robots.txt</code> y <code>llms.txt</code> quedan en la raíz, donde los buscan los robots. No requiere cambiar nada: la landing ya usa ese dominio.</td></tr>
+    <tr><td>B. Dirección de GitHub</td><td><code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code></td><td>Sirve para probar. Antes de publicar, ejecutar <code>configurar-dominio.ps1</code> con esa dirección y hacer commit. <code>robots.txt</code> no queda en la raíz del dominio y los robots no lo leen (el sitemap se puede enviar a mano).</td></tr>
+  </table>
+  <pre>cd "C:\Proyectos\Teachess\Teachess-Books-Landing"
+.\Herramientas\configurar-dominio.ps1 -Idioma ES -Nuevo "https://carlos-cattaneo.github.io/Teachess-Books-Landing"</pre>
+  <p class="small muted">El script modifica los archivos de <code>ES/</code> en el clon. Después hay que hacer commit y push.</p>
+
+  <h3>Publicar ES con GitHub Actions (opción 1)</h3>
+  <ol class="pasos">
+    <li>En el clon, crear el archivo <code>.github/workflows/pages-es.yml</code> con este contenido:</li>
+  </ol>
+  <pre>name: Deploy ES landing
+on:
+  push:
+    branches: [main]
+    paths: ["ES/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ES
+      - id: deployment
+        uses: actions/deploy-pages@v4</pre>
+  <ol class="pasos" start="2">
+    <li>Hacer commit (mensaje en inglés, por ejemplo «Add GitHub Pages workflow for ES landing») y push.</li>
+    <li>En github.com, en el repositorio: <strong>Settings → Pages → Build and deployment → Source: GitHub Actions</strong>.</li>
+    <li>En la pestaña <strong>Actions</strong>, ejecutar «Deploy ES landing» (botón <em>Run workflow</em>) o esperar al próximo push que toque <code>ES/</code>. En uno o dos minutos la landing queda publicada en la raíz del sitio.</li>
+    <li>El repositorio debe ser <strong>público</strong>: en el plan gratuito, Pages solo funciona con repositorios públicos. No hay problema, porque solo contiene la landing. Hoy el repositorio es privado. Ojo: además de la landing contiene los informes en HTML, el plan y el script, que quedarían visibles si se hace público. El flujo de trabajo publica solo <code>ES/</code>. Los PDF están fuera del repositorio, en <code>C:\Proyectos\Teachess</code>.</li>
+  </ol>
+
+  <h3>Conectar el dominio propio (opción A)</h3>
+  <ol class="pasos">
+    <li>En el proveedor del dominio <code>ajedrezconpanno.com</code> (panel DNS), crear un registro <strong>CNAME</strong>: nombre <code>libro</code>, valor <code>carlos-cattaneo.github.io</code> (el usuario de GitHub, sin el repositorio).</li>
+    <li>En GitHub, <strong>Settings → Pages → Custom domain</strong>: escribir <code>libro.ajedrezconpanno.com</code> y clic en <strong>Save</strong>. Con GitHub Actions no hace falta un archivo <code>CNAME</code> en el repositorio.</li>
+    <li>Cuando el chequeo de DNS dé OK (puede tardar de minutos a 24 h), activar <strong>Enforce HTTPS</strong>.</li>
+    <li>Recomendado: en la configuración de la <em>cuenta</em> (Settings → Pages → <strong>Add a domain</strong>), verificar el dominio con el registro TXT que indica GitHub. Así nadie más puede usar ese subdominio.</li>
+  </ol>
+
+  <h3>Para actualizar el sitio más adelante</h3>
+  <p>Editar en el clon (<code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>), hacer commit con el mensaje en inglés y push. El flujo de trabajo vuelve a publicar solo en uno o dos minutos.</p>
+
+  <h3>Después de publicar</h3>
+  <ul class="small">
+    <li>Abrir el sitio en celular y en computadora y hacer clic en «Comprar en Amazon» para confirmar la ficha.</li>
+    <li>Search Console y Bing Webmaster: agregar la propiedad, enviar <code>sitemap.xml</code> y pedir la indexación de la página principal.</li>
+    <li>Validar con Rich Results Test y PageSpeed Insights.</li>
+    <li>Probar cómo se ve el enlace al compartirlo en WhatsApp o Facebook (Open Graph).</li>
+  </ul>
+
+  <h2>12. ¿Se puede trabajar el proyecto con Visual Studio?</h2>
+  <p><strong>Sí.</strong> En esta computadora está instalado <strong>Visual Studio 2026 Community</strong> (versión 18), que trae integración con Git y GitHub. Como el sitio es HTML estático, no hace falta crear una «solución» ni un «proyecto»: se abre la carpeta. El clon ya está conectado con GitHub, así que no hay que crear el repositorio.</p>
+  <ol class="pasos">
+    <li>En Visual Studio: <strong>Archivo → Abrir → Carpeta…</strong> (<em>File → Open → Folder</em>) y elegir <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>. Los archivos aparecen en el <em>Explorador de soluciones</em> y se editan con resaltado y autocompletado de HTML y CSS.</li>
+    <li>Visual Studio detecta el repositorio: la rama <code>main</code> aparece en la barra inferior.</li>
+    <li>Para cada cambio: editar, abrir la ventana <strong>Cambios de Git</strong> (<em>Git Changes</em>), escribir un mensaje en inglés, <strong>Confirmar todo</strong> (<em>Commit All</em>) e <strong>Insertar</strong> (<em>Push</em>). Si está configurado el flujo de trabajo de Pages, la publicación es automática.</li>
+    <li>Para previsualizar: abrir <code>ES\index.html</code> en el navegador con doble clic desde el Explorador de Windows. El sitio no necesita servidor.</li>
+  </ol>
+  <div class="box small"><strong>Alternativa más liviana: Visual Studio Code.</strong> Es gratuito, es el editor más usado para sitios HTML y no está instalado en esta computadora. Tiene control de código fuente integrado y la extensión <em>Live Server</em>, que muestra la página y la recarga al guardar. Para este tipo de sitio es más cómodo que Visual Studio, pero cualquiera de los dos sirve.</div>
+  <div class="box violeta small"><strong>Cuando estén EN y PT</strong>: cada una va en su carpeta del repositorio (<code>EN/</code>, <code>PT/</code>). Como un repositorio publica un solo sitio, para publicarlas hay que usar un repositorio aparte por landing, o un servicio que permita varios sitios desde un repositorio (por ejemplo Cloudflare Pages o Netlify). Después hay que descomentar en cada landing los <code>hreflang</code> y los enlaces «ACTIVAR» con la URL completa de las otras dos (son sitios distintos), y sumarlos al <code>sitemap.xml</code> de cada una.</div>
+
+  <h2>13. Pendientes y decisiones</h2>
+  <table>
+    <tr><th style="width:34%">Tema</th><th>Qué hay que decidir o hacer</th></tr>
+    <tr><td><span class="pend">Dominio</span></td><td>Confirmar <code>libro.ajedrezconpanno.com</code> u otro. Si cambia, ejecutar <code>configurar-dominio.ps1</code>.</td></tr>
+    <tr><td><span class="pend">Publicación de ES</span></td><td>Agregar el flujo de GitHub Actions (sección 11) y activar Pages con «Source: GitHub Actions».</td></tr>
+    <tr><td>Estructura multilingüe: <span class="ok">resuelto</span></td><td>Tres landings independientes (ES, EN y PT) en las carpetas del repositorio <code>Teachess-Books-Landing</code>, sin página que las agrupe por ahora. Para publicar EN y PT hace falta un repositorio o servicio por sitio. <span class="pend">Falta definir</span> el dominio de EN y PT, por ejemplo un subdominio de teachess.com y otro de xadrezcompanno.com.</td></tr>
+    <tr><td>Edad recomendada: <span class="ok">resuelto</span></td><td>5 a 12 años en todas las fuentes, igual que en Amazon.</td></tr>
+    <tr><td><span class="pend">Ebook</span></td><td>¿Se publicará en Kindle? Si sí, sumarlo a la landing y al JSON-LD.</td></tr>
+    <tr><td><span class="pend">Analítica</span></td><td>Elegir herramienta (GA4, Plausible, Cloudflare). Hoy la página no tiene ninguna.</td></tr>
+    <tr><td><span class="pend">Reseñas</span></td><td>Cuando haya reseñas reales, agregar testimonios y su marcado.</td></tr>
+  </table>
+</section>
+
+</body>
+</html>

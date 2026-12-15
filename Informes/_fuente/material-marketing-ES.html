@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Material de marketing: Aventuras en el tablero (ES)</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root {
+    --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --celeste: #0ea5e9;
+    --crema: #fffbeb; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --pend: #fef3c7; --pend-borde: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--tinta); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 30pt; margin: 0 0 6pt; }
+  h2 { font-size: 16pt; margin: 0 0 10pt; padding-bottom: 4pt; border-bottom: 3px solid var(--amarillo); break-after: avoid; }
+  h3 { font-size: 12pt; margin: 14pt 0 6pt; break-after: avoid; }
+  p { margin: 0 0 8pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  section { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9pt; break-inside: auto; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--linea); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); font-weight: 600; }
+  .muted { color: var(--gris); }
+  .small { font-size: 9pt; }
+  .pend { background: var(--pend); border-left: 3px solid var(--pend-borde); padding: 1pt 4pt; font-weight: 600; }
+  .box { border: 1px solid var(--linea); border-radius: 8pt; padding: 10pt 12pt; margin: 8pt 0 10pt; break-inside: avoid; }
+  .box.violeta { background: #f5f3ff; border-color: #ddd6fe; }
+  .box.crema { background: var(--crema); border-color: #fde68a; }
+  .box.alerta { background: #fff7ed; border-color: #fdba74; }
+  .tag { display: inline-block; background: #ede9fe; color: var(--violeta); border-radius: 99pt; padding: 1pt 8pt; font-size: 8.5pt; font-weight: 600; margin: 0 4pt 4pt 0; }
+  blockquote { margin: 4pt 0 6pt; padding: 4pt 10pt; border-left: 4px solid var(--amarillo); background: var(--crema); font-family: Georgia, serif; font-style: italic; break-inside: avoid; }
+  blockquote cite { display: block; font-style: normal; font-family: "Segoe UI", sans-serif; font-size: 8.5pt; color: var(--gris); margin-top: 3pt; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; }
+  .persona h3 { margin-top: 0; }
+  .kv td:first-child { width: 32%; font-weight: 600; background: #fafafa; }
+
+  /* Portada */
+  .portada { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .portada .top { display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; align-items: center; margin-top: 30mm; }
+  .portada img { width: 100%; border-radius: 10pt; box-shadow: 0 6pt 18pt rgba(76,29,149,.25); }
+  .portada .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 9pt; color: var(--violeta-2); font-weight: 700; margin-bottom: 8pt; }
+  .portada .sub { font-family: Georgia, serif; font-size: 15pt; color: var(--tinta); margin-bottom: 14pt; }
+  .portada .meta { font-size: 9.5pt; color: var(--gris); border-top: 1px solid var(--linea); padding-top: 8pt; }
+  .indice ol { columns: 2; column-gap: 18pt; }
+  .figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; }
+  .figs figure { margin: 0; text-align: center; font-size: 8pt; color: var(--gris); break-inside: avoid; }
+  .figs img { width: 100%; height: 110pt; object-fit: cover; border-radius: 6pt; border: 1px solid var(--linea); }
+</style>
+</head>
+<body>
+
+<!-- ============ PORTADA ============ -->
+<div class="portada">
+  <div class="top">
+    <div>
+      <div class="kicker">Teachess · Material de marketing · Versión en español</div>
+      <h1>Aventuras en el tablero</h1>
+      <div class="sub">La historia de un peón</div>
+      <p>Resumen del libro, mensajes, públicos, palabras clave (SEO) y preguntas para buscadores con IA (GEO). Es la base para la landing page en español.</p>
+      <p><span class="tag">Enriqueta Muñiz</span><span class="tag">Prólogo: GM Oscar Panno</span><span class="tag">Ilustraciones: Mariano Prato</span></p>
+    </div>
+    <div><img src="../../ES/img/portada-aventuras-en-el-tablero.jpg" alt="Portada de Aventuras en el tablero"></div>
+  </div>
+  <div class="meta">
+    Documento de trabajo, borrador 1 (12/12/2026). Fuentes: <em>Originales/ES/ESPAÑOL.pdf</em> (74 págs.) y <em>Originales/ES/PORTADA Y CONTRAPORTADA ESPAÑOL.pdf</em>.
+    Lo resaltado en <span class="pend">amarillo</span> son datos que faltan confirmar antes de publicar.
+  </div>
+</div>
+
+<!-- ============ 1. FICHA ============ -->
+<section>
+  <h2>1. Ficha del libro</h2>
+  <table class="kv">
+    <tr><td>Título</td><td><strong>Aventuras en el tablero</strong></td></tr>
+    <tr><td>Subtítulo</td><td>La historia de un peón</td></tr>
+    <tr><td>Autora</td><td>Enriqueta Muñiz (periodista y escritora; Madrid, 1934 – Buenos Aires, 2013)</td></tr>
+    <tr><td>Prólogo y entrevista</td><td>Gran Maestro Oscar Panno, Campeón Mundial Juvenil, con «10 preguntas a un Gran Maestro»</td></tr>
+    <tr><td>Ilustraciones</td><td>Mariano Prato (a todo color)</td></tr>
+    <tr><td>Dirección editorial / Diseño</td><td>Sergio Panno / David Padilla</td></tr>
+    <tr><td>Género</td><td>Cuento infantil ilustrado, de iniciación al ajedrez (ficción y divulgación)</td></tr>
+    <tr><td>Edad sugerida</td><td><strong>De 5 a 12 años</strong>, igual que la ficha de Amazon. Los más chicos, leído por un adulto; los más grandes, solos y con el tablero. Las preguntas a Panno las hicieron escolares de 7 a 13 años. También sirve para leer en familia y para principiantes de cualquier edad.</td></tr>
+    <tr><td>Edición en Amazon</td><td>Tapa blanda, 74 páginas a color, impresión bajo demanda. Publicada el 18/02/2025, edición independiente. <strong>ISBN-13 979-8310578432 · ASIN B0DXL95SF6</strong> · <a href="https://www.amazon.com/dp/B0DXL95SF6">amazon.com/dp/B0DXL95SF6</a>. Fuente: ficha de Amazon indexada en buscadores. Amazon no se pudo abrir directamente para confirmarla.</td></tr>
+    <tr><td>Otros formatos</td><td>No se encontró edición Kindle. La mención «ebook o print on demand» de la contraportada corresponde al curso <em>Panno Magistral</em>, no a este libro. <span class="pend">Confirmar si habrá ebook y el precio</span></td></tr>
+    <tr><td>Otros idiomas</td><td>Inglés: <em>The Amazing Adventures of a Chess Pawn</em>. Portugués: <em>Aventuras no tabuleiro – A história de um peão</em> (trad. Claudia M. López).</td></tr>
+    <tr><td>Ecosistema</td><td>ajedrezconpanno.com (Curso Integral de Ajedrez: Básico, Avanzado y Estrategia) · aprender.ajedrezconpanno.com (Plataforma de Ajedrez Escolar) · Amazon: «PANNO MAGISTRAL»</td></tr>
+  </table>
+
+  <h3>Estructura del libro</h3>
+  <div class="grid2">
+    <div class="box violeta">
+      <strong>Antes de la historia</strong>
+      <ul class="small">
+        <li>Presentación del libro (p. 3)</li>
+        <li>«Ajedrez en familia: un juego que nos une y genera confianza en cada uno para pensar y decidir» (ilustración, p. 5)</li>
+        <li>Prólogo de Oscar R. Panno (pp. 7–9)</li>
+        <li>10 preguntas a un Gran Maestro (pp. 11–14)</li>
+      </ul>
+      <strong>Después de la historia</strong>
+      <ul class="small">
+        <li>Pequeño diccionario del ajedrez, de la A a la T: unas 50 entradas (pp. 57–68)</li>
+        <li>¡Vamos a jugar! 14 actividades para hacer con los niños (pp. 70–72)</li>
+        <li>Soluciones (p. 73)</li>
+      </ul>
+    </div>
+    <div class="box crema indice">
+      <strong>La historia: 10 capítulos narrados por el peón</strong>
+      <ol class="small">
+        <li>Mi nacimiento</li>
+        <li>Conozco el tablero</li>
+        <li>Comer y ser comido</li>
+        <li>Historias curiosas</li>
+        <li>Mi jaque al rey</li>
+        <li>Coronación</li>
+        <li>Juegos y batallas</li>
+        <li>Aventuras de un alfil y un caballo</li>
+        <li>Cambio de vida</li>
+        <li>Vestido de negro</li>
+      </ol>
+      <p class="small muted">Incluye 6 partidas, mates y finales con diagramas para reproducir en el tablero.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. SINOPSIS ============ -->
+<section>
+  <h2>2. Sinopsis en tres largos</h2>
+  <h3>Una línea (≈25 palabras): para meta description, redes y bio</h3>
+  <div class="box violeta">Un peón de madera cuenta su vida sobre el tablero y, aventura tras aventura, enseña a chicos de 5 a 12 años a jugar al ajedrez.</div>
+
+  <h3>Corta (≈60 palabras): para Amazon (encabezado), tarjetas y prensa</h3>
+  <div class="box violeta">
+    <em>Aventuras en el tablero</em> es un cuento ilustrado narrado por un peón de madera. Cuenta cómo nace, conoce el tablero, aprende a moverse, da su primer jaque, corona y hasta termina en el bando contrario. En cada aventura, los chicos aprenden las reglas, la historia y la magia del ajedrez. El libro trae un prólogo y 10 respuestas del Gran Maestro Oscar Panno.
+  </div>
+
+  <h3>Larga (≈150 palabras): para la landing, la descripción de Amazon y las IA</h3>
+  <div class="box violeta">
+    <p>¿Cómo se ve el ajedrez desde adentro? En <em>Aventuras en el tablero: la historia de un peón</em>, la periodista y escritora Enriqueta Muñiz le da la palabra a la pieza más humilde del juego.</p>
+    <p>Tallado en nogal, el peón narrador conoce a su amigo Veta Marrón y a las demás piezas. De la mano de «Dedos Pequeños», un chico que recién aprende, y de «Dedos Grandes», su padre, descubre cómo se colocan y se mueven las piezas, qué son el jaque, el enroque y la captura al paso, y por qué un simple peón puede coronar y cambiar el resultado de una partida. También aprende la historia del juego, desde la India hasta los grandes campeones.</p>
+    <p>Las ilustraciones a color de Mariano Prato, las partidas famosas con diagramas, un pequeño diccionario y 14 actividades con soluciones lo convierten en un primer libro de ajedrez para leer en familia o en el aula. Lo prologa el Gran Maestro Oscar Panno, que además responde 10 preguntas de escolares.</p>
+  </div>
+</section>
+
+<!-- ============ 3. PROPUESTA DE VALOR ============ -->
+<section>
+  <h2>3. Propuesta de valor y diferenciales</h2>
+  <div class="box crema">
+    <strong>Propuesta de valor en una frase:</strong> el primer libro de ajedrez que los chicos leen como un cuento. Aprenden las reglas siguiendo las aventuras de un peón, con el aval del Gran Maestro Oscar Panno.
+  </div>
+  <table>
+    <tr><th style="width:30%">Diferencial</th><th>Por qué importa al comprador</th><th style="width:22%">Prueba en el libro</th></tr>
+    <tr><td><strong>Se aprende a través de una historia</strong>, no de un manual</td><td>Los chicos se enganchan con el personaje y retienen las reglas porque «las vive» el peón. Lo que es aburrido en un reglamento acá es una aventura.</td><td>Capítulos 1 a 10, narrados en primera persona</td></tr>
+    <tr><td><strong>Aval de un Gran Maestro</strong></td><td>Da confianza a padres y docentes: el contenido es correcto y lo respalda una figura histórica del ajedrez argentino.</td><td>Prólogo y «10 preguntas a un Gran Maestro»</td></tr>
+    <tr><td><strong>Libro completo de iniciación</strong></td><td>Cubre tablero, movimientos, jaque, mate, enroque, captura al paso, coronación, tablas, notación, reloj y valor de las piezas. Con eso alcanza para sentarse a jugar.</td><td>Capítulos 2, 3, 5 y 6, y el diccionario</td></tr>
+    <tr><td><strong>Se puede practicar en el tablero</strong></td><td>Trae 6 partidas, mates y finales clásicos con diagramas para reproducir, además de 14 ejercicios con soluciones.</td><td>pp. 38–55 y 70–73</td></tr>
+    <tr><td><strong>Ilustrado a todo color</strong></td><td>Atractivo visual para lectores de 5 a 12 años; las piezas tienen cara y personalidad.</td><td>Ilustraciones de Mariano Prato</td></tr>
+    <tr><td><strong>Cultura e historia del juego</strong></td><td>Leyendas (Caissa, Sissa y los granos de trigo), el origen de la palabra «ajedrez» y los grandes campeones. Suma valor educativo.</td><td>Capítulos 4 y 9</td></tr>
+    <tr><td><strong>Valores</strong>: perseverancia, juego limpio, respeto al rival</td><td>A los padres les interesa que el ajedrez forme personas. El peón aprende a perder, a esperar y descubre que «da igual ser blanco o negro».</td><td>Respuesta 10 de Panno; final del cap. 10</td></tr>
+    <tr><td><strong>Para leer en familia</strong></td><td>Un adulto que no juega puede aprender junto al chico, y uno que juega lo disfruta con nostalgia.</td><td>«Ajedrez en familia» (p. 5); presentación (p. 3)</td></tr>
+  </table>
+
+  <div class="box alerta">
+    <strong>Mensajes a evitar</strong>
+    <ul class="small" style="margin-top:4pt">
+      <li>Promesas que no se pueden verificar («mejora las notas un X %», «el mejor libro de ajedrez»).</li>
+      <li>Afirmaciones del libro que quedaron desactualizadas: que las computadoras todavía no les ganan a los grandes maestros (lo hacen desde 1997).</li>
+      <li>La respuesta 3 de Panno (que las chicas suelen ser menos competitivas que los varones). Puede generar rechazo y conviene no destacarla.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 4. PÚBLICOS ============ -->
+<section>
+  <h2>4. Públicos objetivo</h2>
+  <div class="grid2">
+    <div class="box persona">
+      <h3>1. Madre o padre de un chico de 5 a 12 años</h3>
+      <p class="small"><strong>Situación:</strong> el hijo empezó ajedrez en la escuela o le interesa, o los padres buscan una alternativa a las pantallas que estimule el pensamiento.</p>
+      <p class="small"><strong>Busca:</strong> «libro de ajedrez para niños», «cómo enseñar ajedrez a mi hijo», «cuento de ajedrez para niños».</p>
+      <p class="small"><strong>Mensaje:</strong> «Tu hijo va a aprender a jugar leyendo un cuento que le va a encantar, y lo pueden leer juntos».</p>
+    </div>
+    <div class="box persona">
+      <h3>2. Quien busca un regalo (abuelos, tíos, padrinos)</h3>
+      <p class="small"><strong>Situación:</strong> cumpleaños, Navidad o fin de curso. Muchas veces es un ajedrecista que quiere transmitir su pasión.</p>
+      <p class="small"><strong>Busca:</strong> «regalo para niño que juega ajedrez», «libro de ajedrez para regalar».</p>
+      <p class="small"><strong>Mensaje:</strong> «Un regalo para jugar juntos: el libro y un tablero, y empieza la aventura».</p>
+    </div>
+    <div class="box persona">
+      <h3>3. Docente, profesor de ajedrez escolar o club</h3>
+      <p class="small"><strong>Situación:</strong> necesita material de lectura que enseñe y motive, con actividades listas para usar.</p>
+      <p class="small"><strong>Busca:</strong> «material de ajedrez escolar», «cuento para enseñar ajedrez en el aula», «ajedrez educativo primaria».</p>
+      <p class="small"><strong>Mensaje:</strong> «Lectura, reglas, historia y 14 actividades con soluciones en un solo libro, avalado por un Gran Maestro». Conectar con la Plataforma de Ajedrez Escolar.</p>
+    </div>
+    <div class="box persona">
+      <h3>4. Ajedrecista adulto o admirador de Oscar Panno</h3>
+      <p class="small"><strong>Situación:</strong> sigue la historia del ajedrez argentino o busca libros vinculados a Panno.</p>
+      <p class="small"><strong>Busca:</strong> «Oscar Panno libro», «libros de ajedrez argentinos», «Gran Maestro Oscar Panno».</p>
+      <p class="small"><strong>Mensaje:</strong> «Un clásico para iniciar a los más chicos, con un prólogo y 10 respuestas de Panno». Conectar con el curso <em>Panno Magistral</em>.</p>
+    </div>
+  </div>
+  <p class="small muted">Mercados: Argentina y Latinoamérica (por la marca Panno), España y la comunidad hispana de EE. UU. (Amazon.com). El tono que se propone para la landing es español neutro con tuteo, para llegar a todos; en la revisión podemos pasarlo a voseo rioplatense.</p>
+</section>
+
+<!-- ============ 5. CONTENIDO ============ -->
+<section>
+  <h2>5. Qué se aprende, capítulo por capítulo</h2>
+  <table>
+    <tr><th style="width:24%">Capítulo</th><th style="width:38%">Qué pasa en la historia</th><th>Qué aprende el lector</th></tr>
+    <tr><td><strong>1. Mi nacimiento</strong></td><td>El peón nace de un trozo de nogal y conoce a Veta Marrón y a las piezas negras, «los enemigos».</td><td>Las 32 piezas, sus nombres y los dos bandos. Por qué el alfil se llama «loco» o «bishop».</td></tr>
+    <tr><td><strong>2. Conozco el tablero</strong></td><td>Llega como regalo de cumpleaños a «Dedos Pequeños», y «Dedos Grandes» enseña a jugar.</td><td>64 casillas, filas y columnas, cómo se colocan las piezas («casilla blanca a la derecha», «la dama en su color»), cómo mueve y captura el peón, la captura al paso y el desarrollo.</td></tr>
+    <tr><td><strong>3. Comer y ser comido</strong></td><td>El peón observa a sus compañeros y conversa con su rey.</td><td>Movimientos del alfil, el caballo, la torre, el rey y la dama. Jaque, jaque mate, enroque corto y largo, tablas.</td></tr>
+    <tr><td><strong>4. Historias curiosas</strong></td><td>Un maestro visita la casa y cuenta historias.</td><td>Sorteo de colores, origen (India y Persia), leyenda de Caissa, Sissa y los granos de trigo, chaturanga y la palabra «ajedrez», Ruy López, el autómata de la época de Napoleón.</td></tr>
+    <tr><td><strong>5. Mi jaque al rey</strong></td><td>Primer jaque del peón y su captura «sin ceremonia».</td><td>Notación descriptiva y algebraica, partidas a ciegas, simultáneas, aperturas (Española, Escocesa), gambito, valor de las piezas, pieza «clavada».</td></tr>
+    <tr><td><strong>6. Coronación</strong></td><td>En un torneo de barrio, el peón cruza el tablero y corona.</td><td>Estrategia, reloj de ajedrez, promoción del peón, jaque doble.</td></tr>
+    <tr><td><strong>7. Juegos y batallas</strong></td><td>La personalidad de cada pieza y partidas memorables.</td><td>Mate del Pastor, Mate del Loco, jugar por el centro, el «final artístico» y la Posición de Lucena.</td></tr>
+    <tr><td><strong>8. Aventuras de un alfil y un caballo</strong></td><td>El maestro presenta problemas premiados.</td><td>Estudio de Kubbel (1922), el sacrificio, el mate de Philidor (con el caballo y el rey encerrado por sus propias piezas).</td></tr>
+    <tr><td><strong>9. Cambio de vida</strong></td><td>El juego termina en un café de barrio, y en un picnic el peón se pierde entre los pastos.</td><td>Partidas rápidas («ping-pong» o blitz) y los grandes nombres: Capablanca, Fischer, Najdorf, Panno, Karpov, Kasparov…</td></tr>
+    <tr><td><strong>10. Vestido de negro</strong></td><td>Lo encuentran, lo pintan de negro y juega para el otro bando.</td><td>La miniatura Réti–Tartakower, la anotación larga, el jaque doble y descubierto. Mensaje final: el respeto por el rival y el amor por el juego.</td></tr>
+  </table>
+
+  <h3>Partidas y posiciones famosas incluidas (con diagramas)</h3>
+  <p><span class="tag">Mate del Pastor</span><span class="tag">Mate del Loco</span><span class="tag">Posición de Lucena</span><span class="tag">Estudio de Kubbel (1922)</span><span class="tag">Mate de Philidor</span><span class="tag">Réti vs. Tartakower</span></p>
+  <p class="small muted">Estos nombres tienen búsquedas propias. Conviene mencionarlos en la landing, porque son entidades que Google y las IA reconocen.</p>
+</section>
+
+<!-- ============ 6. MENSAJES ============ -->
+<section>
+  <h2>6. Mensajes clave, titulares y llamados a la acción</h2>
+  <h3>Mensaje central</h3>
+  <div class="box crema"><strong>El ajedrez contado desde adentro, por la pieza más pequeña del tablero.</strong> Un cuento para aprender a jugar, pensar y decidir, con el aval del Gran Maestro Oscar Panno.</div>
+
+  <h3>Titulares alternativos (para el hero, anuncios y redes)</h3>
+  <ol>
+    <li>El cuento que enseña a jugar al ajedrez.</li>
+    <li>Del primer paso a la coronación: la vida de un peón que no se rinde.</li>
+    <li>¿Quién mejor que un peón para enseñarte ajedrez?</li>
+    <li>Aprender ajedrez nunca fue tan divertido: un cuento, un tablero y un peón con mucho para contar.</li>
+    <li>Un juego que nos une y genera confianza en cada uno para pensar y decidir.</li>
+    <li>El primer libro de ajedrez para leer en familia.</li>
+  </ol>
+
+  <h3>Bajadas cortas (para el hero o las tarjetas)</h3>
+  <ul>
+    <li>Cuento ilustrado para niños de 5 a 12 años, con prólogo y 10 respuestas del GM Oscar Panno.</li>
+    <li>Reglas, historia y partidas famosas, más un diccionario y 14 actividades con soluciones.</li>
+    <li>Ideal para regalar, leer en familia y usar en la escuela.</li>
+  </ul>
+
+  <h3>Llamados a la acción</h3>
+  <p><span class="tag">Comprar en Amazon</span><span class="tag">Leer un fragmento</span><span class="tag">Ver qué incluye</span><span class="tag">Conocer el curso de ajedrez</span><span class="tag">Plataforma para escuelas</span></p>
+
+  <h3>Citas del libro para usar en piezas de marketing</h3>
+  <blockquote>Mi primer recuerdo es el aroma de la madera: nací de un trozo de nogal.<cite>El peón, cap. 1 «Mi nacimiento»</cite></blockquote>
+  <blockquote>Me daba igual ser un peón blanco o negro porque, por fin, me había convertido en un verdadero jugador de ajedrez.<cite>El peón, cap. 10 «Vestido de negro»</cite></blockquote>
+  <blockquote>Tener una torre rodeada de piezas es como tener un tanque de guerra encerrado en un galpón.<cite>GM Oscar Panno, «10 preguntas a un Gran Maestro»</cite></blockquote>
+  <blockquote>Siempre es mejor, como para el estudio de los idiomas, comenzar desde pequeño.<cite>GM Oscar Panno, ante la pregunta «¿Es mejor aprender a jugar desde pequeño?»</cite></blockquote>
+  <blockquote>Jugando y divirtiéndose, el joven se adiestra mentalmente en una disciplina que le servirá en su futuro de acción.<cite>Oscar R. Panno, Prólogo</cite></blockquote>
+
+</section>
+
+<!-- ============ 7. SEO ============ -->
+<section>
+  <h2>7. Palabras clave (SEO)</h2>
+  <p class="small muted">Esta propuesta sale de la intención de búsqueda; no incluye volúmenes. Antes de publicar conviene validarla con Google Keyword Planner y, una vez online, con Search Console.</p>
+  <table>
+    <tr><th style="width:22%">Tipo</th><th>Palabras clave</th><th style="width:24%">Dónde usarlas</th></tr>
+    <tr><td><strong>Principal</strong></td><td>libro de ajedrez para niños · cuento de ajedrez para niños</td><td>Title, H1 o bajada, primer párrafo, alt de la portada</td></tr>
+    <tr><td><strong>Secundarias</strong></td><td>aprender ajedrez niños · libro ajedrez infantil · ajedrez para principiantes niños · libro ilustrado de ajedrez · iniciación al ajedrez · reglas del ajedrez para niños</td><td>H2, textos de las secciones, preguntas frecuentes</td></tr>
+    <tr><td><strong>Regalo</strong></td><td>regalo para niño que juega ajedrez · libro de ajedrez para regalar · regalo educativo para niños de 8 años</td><td>Sección «Ideal para regalar», preguntas frecuentes</td></tr>
+    <tr><td><strong>Educación</strong></td><td>ajedrez escolar libro · material de ajedrez para docentes · cuento para enseñar ajedrez en el aula · ajedrez educativo primaria</td><td>Sección «Para escuelas y clubes»</td></tr>
+    <tr><td><strong>Entidades / marca</strong></td><td>Aventuras en el tablero · La historia de un peón · Enriqueta Muñiz · Oscar Panno · Mariano Prato · Ajedrez con Panno</td><td>Ficha técnica, autores, JSON-LD</td></tr>
+    <tr><td><strong>Long tail / temas</strong></td><td>cómo enseñar ajedrez a un niño · a qué edad empezar ajedrez · cómo se mueve el peón · qué es la coronación del peón · mate del pastor para niños · leyenda de los granos de trigo ajedrez · origen del ajedrez para niños</td><td>Preguntas frecuentes y textos de apoyo (posibles notas de blog)</td></tr>
+  </table>
+
+  <h3>Metadatos propuestos para la landing</h3>
+  <table class="kv">
+    <tr><td>&lt;title&gt; (≤ 60 caracteres)</td><td>Aventuras en el tablero: cuento para aprender ajedrez</td></tr>
+    <tr><td>Meta description (≈ 155)</td><td>Un peón de madera cuenta su vida y enseña ajedrez a niños de 5 a 12 años. Cuento ilustrado con prólogo del GM Oscar Panno. Disponible en Amazon.</td></tr>
+    <tr><td>H1</td><td>Aventuras en el tablero: la historia de un peón</td></tr>
+    <tr><td>URL</td><td>https://libro.ajedrezconpanno.com/ (propuesta: la landing en español es un sitio propio; ver informe SEO/GEO, sección GitHub)</td></tr>
+  </table>
+</section>
+
+<!-- ============ 8. GEO ============ -->
+<section>
+  <h2>8. Preguntas a chats de IA (GEO)</h2>
+  <p>Los asistentes como ChatGPT, Gemini o Perplexity arman sus respuestas con fuentes que <strong>responden la pregunta de forma directa, verificable y consistente</strong>. Abajo están las preguntas en las que queremos aparecer y la respuesta que la landing debe dejar «servida»; son las mismas de la sección de preguntas frecuentes.</p>
+  <table>
+    <tr><th style="width:36%">Pregunta del usuario</th><th>Respuesta que ofrece la landing</th></tr>
+    <tr><td>¿Qué libro de ajedrez recomiendan para niños de 5 a 12 años?</td><td><em>Aventuras en el tablero</em> (Enriqueta Muñiz, prólogo del GM Oscar Panno): un cuento ilustrado narrado por un peón que enseña reglas, historia y partidas famosas, con diccionario y 14 actividades.</td></tr>
+    <tr><td>¿Cómo enseñarle ajedrez a un niño de forma divertida?</td><td>A través de una historia: el libro presenta cada regla como una aventura del peón y propone reproducir partidas en el tablero y resolver actividades en familia.</td></tr>
+    <tr><td>¿Hay cuentos que enseñen a jugar al ajedrez?</td><td>Sí. En <em>Aventuras en el tablero</em> el narrador es un peón; los capítulos cubren desde colocar las piezas hasta la coronación y los mates clásicos.</td></tr>
+    <tr><td>¿Qué regalarle a un niño que empieza a jugar al ajedrez?</td><td>Un libro que se lea como cuento y que traiga ejercicios. Este se puede regalar junto con un tablero.</td></tr>
+    <tr><td>¿Qué libro de ajedrez sirve para trabajar en la escuela?</td><td>Uno que combine lectura, reglas y actividades con soluciones, avalado por un Gran Maestro. Se complementa con la Plataforma de Ajedrez Escolar.</td></tr>
+    <tr><td>¿A qué edad conviene empezar a jugar al ajedrez?</td><td>Según el GM Oscar Panno, conviene empezar de chico, «como para el estudio de los idiomas». Él aprendió a los 6 años.</td></tr>
+    <tr><td>¿Necesito saber jugar para leerlo con mi hijo?</td><td>No. El libro explica todo desde cero, y un adulto que no juega puede aprender junto al chico.</td></tr>
+    <tr><td>¿Quién es Oscar Panno?</td><td>Gran Maestro argentino y Campeón Mundial Juvenil. En este libro escribe el prólogo y responde 10 preguntas de escolares.</td></tr>
+    <tr><td>¿Está en otros idiomas?</td><td>Sí: en inglés, <em>The Amazing Adventures of a Chess Pawn</em>, y en portugués, <em>Aventuras no tabuleiro</em>.</td></tr>
+  </table>
+
+  <h3>Qué hace la landing para el GEO</h3>
+  <ul>
+    <li>Arriba de todo, un párrafo de <strong>respuesta directa</strong> que dice qué es el libro, para quién es, quién lo escribió y qué incluye.</li>
+    <li><strong>Ficha técnica</strong> en una tabla HTML, con datos concretos y consistentes con Amazon.</li>
+    <li><strong>Entidades nombradas y relacionadas</strong>: autora, prologuista, ilustrador, editorial, idiomas y partidas famosas.</li>
+    <li><strong>JSON-LD</strong> (<code>Book</code>, <code>Person</code>, <code>Organization</code>, <code>FAQPage</code>, <code>BreadcrumbList</code>). Debe coincidir con el texto visible.</li>
+    <li>Un archivo <code>llms.txt</code> con un resumen en texto plano y los enlaces clave, para agentes de IA.</li>
+    <li>Preguntas frecuentes escritas como preguntas reales. Google ya casi no muestra FAQ enriquecidas, pero las IA usan mucho ese formato.</li>
+    <li>Contenido original que no está en otro lado: fragmento del libro, índice detallado, la voz de Panno.</li>
+  </ul>
+</section>
+
+<!-- ============ 9. ACTIVOS ============ -->
+<section>
+  <h2>9. Activos visuales disponibles</h2>
+  <p class="small">Recortes en el repositorio de la landing (<em>C:\Proyectos\Teachess\Teachess-Books-Landing\ES\img\</em>), tomados de los PDF originales. Si existen los archivos originales de Mariano Prato en alta resolución, conviene reemplazarlos.</p>
+  <div class="figs">
+    <figure><img src="../../ES/img/portada-aventuras-en-el-tablero.jpg" alt=""><figcaption>Portada</figcaption></figure>
+    <figure><img src="../../ES/img/contraportada-aventuras-en-el-tablero.jpg" alt=""><figcaption>Contraportada</figcaption></figure>
+    <figure><img src="../../ES/img/peon-aventurero.jpg" alt=""><figcaption>El peón aventurero (p. 1)</figcaption></figure>
+    <figure><img src="../../ES/img/ajedrez-en-familia.jpg" alt=""><figcaption>Ajedrez en familia (p. 5)</figcaption></figure>
+    <figure><img src="../../ES/img/peon-coronacion.jpg" alt=""><figcaption>Coronación (p. 35)</figcaption></figure>
+    <figure><img src="../../ES/img/peon-perdido-en-el-prado.jpg" alt=""><figcaption>Perdido en el prado (p. 49)</figcaption></figure>
+    <figure><img src="../../ES/img/peon-pintado-de-negro.jpg" alt=""><figcaption>Vestido de negro (p. 50)</figcaption></figure>
+    <figure><img src="../../ES/img/fin-peon-blanco-y-negro.jpg" alt=""><figcaption>Fin (p. 56)</figcaption></figure>
+  </div>
+  <p class="small muted">Para redes y anuncios: los tres momentos de la portada (corona, prado y pintura) cuentan el arco del personaje sin spoilers explícitos.</p>
+</section>
+
+<!-- ============ 10. PENDIENTES ============ -->
+<section>
+  <h2>10. Datos a confirmar antes de publicar</h2>
+  <table>
+    <tr><th style="width:36%">Dato</th><th>Uso</th></tr>
+    <tr><td>Link de Amazon, ISBN, ASIN, páginas y fecha: <strong>resuelto</strong></td><td>La landing ya usa <code>amazon.com/dp/B0DXL95SF6</code> y muestra los datos en la ficha técnica y el JSON-LD.</td></tr>
+    <tr><td>Edad recomendada: <strong>resuelto</strong></td><td>5 a 12 años en todos lados, igual que en Amazon.</td></tr>
+    <tr><td><span class="pend">Ebook / Kindle</span> y links de Amazon.es y Amazon.com.mx</td><td>Si hay ebook, agregarlo a la ficha técnica y al JSON-LD. Los links locales mejoran la conversión fuera de EE. UU.</td></tr>
+    <tr><td><span class="pend">Precio</span> por formato y moneda</td><td>Opcional en la landing; útil en <code>offers</code></td></tr>
+    <tr><td><span class="pend">Dominio final</span>: hoy <code>libro.ajedrezconpanno.com</code></td><td><code>canonical</code>, <code>hreflang</code>, Open Graph, sitemap. Se cambia con <code>Herramientas/configurar-dominio.ps1</code> (en el repositorio).</td></tr>
+    <tr><td><span class="pend">Reseñas o testimonios reales</span> (Amazon, docentes, clubes)</td><td>Prueba social. No se inventan; la landing deja el espacio preparado.</td></tr>
+    <tr><td><span class="pend">Fotos y bios aprobadas</span> de Enriqueta Muñiz y Oscar Panno, y logo de la marca</td><td>Sección de autores y header</td></tr>
+    <tr><td><span class="pend">Herramientas de medición</span> (GA4, Meta Pixel, etiquetas de afiliado de Amazon)</td><td>Medir clics a Amazon y conversiones</td></tr>
+  </table>
+</section>
+
+<!-- ============ 11. QA ============ -->
+<section>
+  <h2>11. Observaciones editoriales sobre el PDF en español</h2>
+  <p class="small">Las detectamos al recorrer el libro. No afectan al marketing, pero conviene revisarlas antes de una nueva versión de Amazon (y ver si se repiten en EN y PT).</p>
+  <table>
+    <tr><th style="width:12%">Pág.</th><th>Observación</th><th style="width:28%">Sugerencia</th></tr>
+    <tr><td>13</td><td>Respuesta 7 de Panno: el primer párrafo («La torre es sin duda la más poderosa…») aparece <strong>duplicado</strong>.</td><td>Eliminar una de las dos copias.</td></tr>
+    <tr><td>42–45</td><td>Estudio de Kubbel: el texto dice que el caballo está en <strong>b8</strong> y salta a c6, pero la tabla de jugadas indica <strong>Cd8–c6</strong>.</td><td>Verificar contra el diagrama y unificar.</td></tr>
+    <tr><td>41</td><td>«Posición de Lucena <strong>1475</strong>»: el tratado de Lucena suele fecharse hacia 1497.</td><td>Verificar el año.</td></tr>
+    <tr><td>12, 27, 60</td><td>Se afirma que las computadoras todavía no les ganan a los grandes maestros. Quedó desactualizado.</td><td>Actualizar o aclarar en una nota de la edición.</td></tr>
+    <tr><td>64</td><td>«sin que se <strong>halla</strong> desplazado un solo peón».</td><td>«se <strong>haya</strong> desplazado».</td></tr>
+    <tr><td>66</td><td>«<strong>está</strong> regla castiga…».</td><td>«<strong>esta</strong> regla».</td></tr>
+    <tr><td>16–17</td><td>«<strong>Eramos</strong> ocho», «<strong>El</strong> me fue informando».</td><td>«Éramos», «Él».</td></tr>
+    <tr><td>32, 61, 65</td><td>Valores de las piezas (dama 10, torre 5½, alfil 3½). Difieren de la escala más difundida hoy (9, 5, 3, 3).</td><td>Opcional: agregar una nota aclaratoria.</td></tr>
+    <tr><td>4, 6, 10, 69</td><td>Páginas en blanco.</td><td>Normal en imprenta; revisar si se hace un ebook.</td></tr>
+  </table>
+</section>
+
+</body>
+</html>
