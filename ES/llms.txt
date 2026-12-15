@@ -30,7 +30,7 @@
 
 ## Enlaces
 
-- [Página del libro](https://libro.ajedrezconpanno.com/)
+- [Página del libro](https://carlos-cattaneo.github.io/Teachess-Books-Landing/)
 - [Comprar en Amazon](https://www.amazon.com/dp/B0DXL95SF6)
 - [Curso Integral de Ajedrez con el GM Oscar Panno](https://www.ajedrezconpanno.com/)
 - [Plataforma de Ajedrez Escolar](https://aprender.ajedrezconpanno.com/)

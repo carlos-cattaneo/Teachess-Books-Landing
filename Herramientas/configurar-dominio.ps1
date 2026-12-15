@@ -9,17 +9,17 @@
   Los enlaces internos y las imágenes son relativos y no se tocan.
 
 .EXAMPLE
-  # Landing en español, con dominio propio
+  # Landing en español, pasando a un dominio propio (cuando exista)
   .\configurar-dominio.ps1 -Idioma ES -Nuevo "https://libro.ajedrezconpanno.com"
 
 .EXAMPLE
-  # Landing en español, en GitHub Pages sin dominio propio (usuario y repositorio de ejemplo)
-  .\configurar-dominio.ps1 -Idioma ES -Nuevo "https://usuario.github.io/aventuras-en-el-tablero"
+  # Volver de un dominio propio a la dirección de GitHub Pages
+  .\configurar-dominio.ps1 -Idioma ES -Nuevo "https://carlos-cattaneo.github.io/Teachess-Books-Landing" -Actual "https://libro.ajedrezconpanno.com"
 #>
 param(
   [Parameter(Mandatory = $true)][string]$Nuevo,
   [ValidateSet("ES", "EN", "PT")][string]$Idioma = "ES",
-  [string]$Actual = "https://libro.ajedrezconpanno.com",
+  [string]$Actual = "https://carlos-cattaneo.github.io/Teachess-Books-Landing",
   [string]$Carpeta = ""
 )
 

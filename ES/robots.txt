@@ -25,4 +25,4 @@ Allow: /
 # User-agent: Google-Extended
 # Disallow: /
 
-Sitemap: https://libro.ajedrezconpanno.com/sitemap.xml
+Sitemap: https://carlos-cattaneo.github.io/Teachess-Books-Landing/sitemap.xml

@@ -178,14 +178,14 @@
   <p>Cada idioma tiene su <strong>landing independiente</strong> dentro del repositorio <code>Teachess-Books-Landing</code> (copia de trabajo: <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>): <code>ES/</code> (hecha), <code>EN/</code> y <code>PT/</code> (próximamente). Cada una se publica sola, con su <code>index.html</code> en la raíz de su propio sitio. Revisamos <strong>todas</strong> las URLs de la landing en español. La regla aplicada:</p>
   <ul>
     <li><strong>Internas</strong> (navegación dentro del sitio e imágenes): siempre <strong>relativas</strong>. Así el sitio funciona igual en un dominio propio, en <code>usuario.github.io/repositorio/</code> o abierto desde la carpeta.</li>
-    <li><strong>Metadatos</strong> (canonical, hreflang, Open Graph, JSON-LD, sitemap, robots y llms.txt): <strong>absolutas por obligación</strong>. Google y Open Graph exigen URLs completas. Usan un único dominio (<code>https://libro.ajedrezconpanno.com</code>) que se cambia en todos los archivos con <code>Herramientas/configurar-dominio.ps1</code> (en el repositorio).</li>
+    <li><strong>Metadatos</strong> (canonical, hreflang, Open Graph, JSON-LD, sitemap, robots y llms.txt): <strong>absolutas por obligación</strong>. Google y Open Graph exigen URLs completas. Usan una única dirección base (<code>https://carlos-cattaneo.github.io/Teachess-Books-Landing</code>, la de GitHub Pages) que se cambia en todos los archivos con <code>Herramientas/configurar-dominio.ps1</code> (en el repositorio).</li>
     <li><strong>Externas</strong> (otros sitios): absolutas, como corresponde.</li>
   </ul>
   <table>
     <tr><th style="width:30%">URL</th><th style="width:16%">Tipo</th><th>Estado</th></tr>
     <tr><td><code>#que-es</code>, <code>#aprende</code>, <code>#contenido-libro</code>, <code>#fragmento</code>, <code>#preguntas</code>, <code>#contenido</code></td><td>Interna, relativa</td><td><span class="ok">OK</span> Anclas del menú y del enlace «Saltar al contenido». Todas existen.</td></tr>
     <tr><td><code>img/…</code> (6 imágenes y precarga de la portada)</td><td>Interna, relativa</td><td><span class="ok">OK</span> Cargan las 6.</td></tr>
-    <tr><td><code>https://libro.ajedrezconpanno.com/</code> (×3, en el encabezado)</td><td>Metadato</td><td><span class="ok">OK</span> Son el canonical y los <code>hreflang</code> <code>es</code> y <code>x-default</code>. Deben ser absolutos y no son enlaces de navegación.</td></tr>
+    <tr><td><code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code> (×3, en el encabezado)</td><td>Metadato</td><td><span class="ok">OK</span> Son el canonical y los <code>hreflang</code> <code>es</code> y <code>x-default</code>. Deben ser absolutos y no son enlaces de navegación.</td></tr>
     <tr><td><code>https://www.amazon.com/dp/B0DXL95SF6</code> (×6, más JSON-LD)</td><td>Externa</td><td><span class="ok">Corregido</span> Antes era una búsqueda provisoria. Ahora apunta a la ficha del libro: tapa blanda, ISBN 979-8310578432. El ASIN se confirmó a través del índice del buscador; Amazon bloquea el acceso automatizado, así que conviene hacer clic una vez para verificarlo.</td></tr>
     <tr><td><code>https://www.ajedrezconpanno.com/</code></td><td>Externa</td><td><span class="ok">OK</span> Responde (curso del GM Panno), verificado el 14/12/2026.</td></tr>
     <tr><td><code>https://aprender.ajedrezconpanno.com/</code></td><td>Externa</td><td><span class="ok">OK</span> Responde (plataforma escolar).</td></tr>
@@ -356,7 +356,7 @@
   <span class="kicker">Parte D</span>
   <h2>11. Publicar la página con GitHub Pages</h2>
   <p><strong>GitHub Pages</strong> publica gratis un sitio estático (HTML, CSS e imágenes) directamente desde un repositorio de GitHub, con HTTPS incluido.</p>
-  <div class="box violeta small"><strong>Estado actual.</strong> La landing está en el repositorio <code>carlos-cattaneo/Teachess-Books-Landing</code> (rama <code>main</code>), dentro de la carpeta <code>ES/</code>. La <strong>única copia de trabajo</strong> es el clon local <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>, fuera de Google Drive: Drive llegó a meter archivos <code>desktop.ini</code> dentro de <code>.git</code> y bloqueó a Git. El repositorio también guarda los HTML fuente de los informes (<code>Informes/_fuente</code>), el plan (<code>Plan.html</code>) y el script (<code>Herramientas</code>). Los PDF se generan fuera, en <code>C:\Proyectos\Teachess</code>. Las landings EN y PT irán en las carpetas <code>EN/</code> y <code>PT/</code> del mismo repositorio.</div>
+  <div class="box violeta small"><strong>Estado actual.</strong> La landing está <strong>publicada</strong> en <a href="https://carlos-cattaneo.github.io/Teachess-Books-Landing/">https://carlos-cattaneo.github.io/Teachess-Books-Landing/</a>. Está en el repositorio público <code>carlos-cattaneo/Teachess-Books-Landing</code> (rama <code>main</code>), dentro de la carpeta <code>ES/</code>. La <strong>única copia de trabajo</strong> es el clon local <code>C:\Proyectos\Teachess\Teachess-Books-Landing</code>, fuera de Google Drive: Drive llegó a meter archivos <code>desktop.ini</code> dentro de <code>.git</code> y bloqueó a Git. El repositorio también guarda los HTML fuente de los informes (<code>Informes/_fuente</code>), el plan (<code>Plan.html</code>) y el script (<code>Herramientas</code>). Los PDF se generan fuera, en <code>C:\Proyectos\Teachess</code>. Las landings EN y PT irán en las carpetas <code>EN/</code> y <code>PT/</code> del mismo repositorio.</div>
 
   <h3>La limitación a resolver</h3>
   <p>Con la opción clásica (<em>Deploy from a branch</em>), GitHub Pages solo publica desde la raíz del repositorio o desde <code>/docs</code>, y cada repositorio publica <strong>un solo sitio</strong>. Si se activara así, la landing quedaría en <code>…github.io/Teachess-Books-Landing/ES/</code>, una dirección que no coincide con las URLs declaradas en la página. Hay dos soluciones:</p>
@@ -369,12 +369,12 @@
   <h3>Paso 0: elegir la dirección del sitio</h3>
   <table>
     <tr><th style="width:30%">Opción</th><th>Cómo queda</th><th style="width:30%">Comentario</th></tr>
-    <tr><td><strong>A. Dominio propio (recomendado)</strong></td><td><code>https://libro.ajedrezconpanno.com/</code></td><td>Más profesional y suma a la marca. <code>robots.txt</code> y <code>llms.txt</code> quedan en la raíz, donde los buscan los robots. No requiere cambiar nada: la landing ya usa ese dominio.</td></tr>
-    <tr><td>B. Dirección de GitHub</td><td><code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code></td><td>Sirve para probar. Antes de publicar, ejecutar <code>configurar-dominio.ps1</code> con esa dirección y hacer commit. <code>robots.txt</code> no queda en la raíz del dominio y los robots no lo leen (el sitemap se puede enviar a mano).</td></tr>
+    <tr><td>A. Dominio propio (a futuro)</td><td><code>https://libro.ajedrezconpanno.com/</code> (ejemplo)</td><td>Más profesional y suma a la marca. <code>robots.txt</code> y <code>llms.txt</code> quedan en la raíz, donde los buscan los robots. Requiere el DNS y volver a ejecutar <code>configurar-dominio.ps1</code> con ese dominio.</td></tr>
+    <tr><td><strong>B. Dirección de GitHub (elegida)</strong></td><td><code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code></td><td>Es la dirección actual: la landing ya usa estas URLs. <code>robots.txt</code> y <code>llms.txt</code> no quedan en la raíz del dominio y los robots no los leen. El sitemap se envía a mano en Search Console.</td></tr>
   </table>
   <pre>cd "C:\Proyectos\Teachess\Teachess-Books-Landing"
-.\Herramientas\configurar-dominio.ps1 -Idioma ES -Nuevo "https://carlos-cattaneo.github.io/Teachess-Books-Landing"</pre>
-  <p class="small muted">El script modifica los archivos de <code>ES/</code> en el clon. Después hay que hacer commit y push.</p>
+.\Herramientas\configurar-dominio.ps1 -Idioma ES -Nuevo "https://libro.ajedrezconpanno.com"   # solo si se pasa a un dominio propio
+  <p class="small muted">El script modifica los archivos de <code>ES/</code> en el clon. Después hay que hacer commit y push, y el flujo de trabajo republica solo. Ya se ejecutó una vez para pasar a la dirección de github.io.</p>
 
   <h3>Publicar ES con GitHub Actions (opción 1)</h3>
   <p>El flujo de trabajo ya está en el repositorio: <code>.github/workflows/pages-es.yml</code>. Se ejecuta en cada push a <code>main</code> que cambie <code>ES/</code> o el propio flujo, y también a mano. Usa las versiones vigentes de las acciones oficiales (verificadas el 14/12/2026):</p>
@@ -410,7 +410,7 @@ jobs:
   <p class="small muted">Con GitHub Actions no se ejecuta Jekyll, así que <code>.nojekyll</code> ya no hace falta. El artefacto no incluye archivos ocultos.</p>
   <p>Para activarlo:</p>
   <ol class="pasos">
-    <li><strong>Visibilidad del repositorio.</strong> En el plan gratuito de GitHub, Pages solo funciona con repositorios <strong>públicos</strong>, y hoy el repositorio es privado. Hay dos opciones: hacerlo público (<em>Settings → General → Danger Zone → Change visibility</em>) o contratar GitHub Pro, que permite Pages en repositorios privados. Si se hace público, también quedan visibles los informes en HTML, el plan y el script. El sitio publicado igual muestra solo <code>ES/</code>.</li>
+    <li><strong>Visibilidad del repositorio.</strong> En el plan gratuito de GitHub, Pages solo funciona con repositorios <strong>públicos</strong>. <span class="ok">Hecho:</span> el repositorio ya es público (<em>Settings → General → Danger Zone → Change visibility</em>). La alternativa era GitHub Pro, que permite Pages en repositorios privados. Si se hace público, también quedan visibles los informes en HTML, el plan y el script. El sitio publicado igual muestra solo <code>ES/</code>.</li>
     <li>En github.com, en el repositorio: <strong>Settings → Pages → Build and deployment → Source: GitHub Actions</strong>.</li>
     <li>En la pestaña <strong>Actions</strong>, ejecutar «Deploy ES landing» con el botón <em>Run workflow</em>. Si se activa Pages antes de subir el flujo, se ejecuta solo con ese push. En uno o dos minutos la landing queda publicada en la raíz del sitio.</li>
   </ol>
@@ -448,8 +448,8 @@ jobs:
   <h2>13. Pendientes y decisiones</h2>
   <table>
     <tr><th style="width:34%">Tema</th><th>Qué hay que decidir o hacer</th></tr>
-    <tr><td><span class="pend">Dominio</span></td><td>Confirmar <code>libro.ajedrezconpanno.com</code> u otro. Si cambia, ejecutar <code>configurar-dominio.ps1</code>.</td></tr>
-    <tr><td><span class="pend">Publicación de ES</span></td><td>El flujo de GitHub Actions ya está en el repositorio. Falta decidir la visibilidad (público, o GitHub Pro para Pages privado) y activar Pages con «Source: GitHub Actions» (sección 11).</td></tr>
+    <tr><td>Dominio: <span class="ok">resuelto</span></td><td>Por ahora, <code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code> (publicada). Para pasar a un dominio propio, configurar el DNS y Pages y ejecutar <code>configurar-dominio.ps1</code>.</td></tr>
+    <tr><td>Publicación de ES: <span class="ok">resuelto</span></td><td>Repositorio público, Pages con «Source: GitHub Actions» y flujo de trabajo funcionando. Publicada en <code>https://carlos-cattaneo.github.io/Teachess-Books-Landing/</code>.</td></tr>
     <tr><td>Estructura multilingüe: <span class="ok">resuelto</span></td><td>Tres landings independientes (ES, EN y PT) en las carpetas del repositorio <code>Teachess-Books-Landing</code>, sin página que las agrupe por ahora. Para publicar EN y PT hace falta un repositorio o servicio por sitio. <span class="pend">Falta definir</span> el dominio de EN y PT, por ejemplo un subdominio de teachess.com y otro de xadrezcompanno.com.</td></tr>
     <tr><td>Edad recomendada: <span class="ok">resuelto</span></td><td>5 a 12 años en todas las fuentes, igual que en Amazon.</td></tr>
     <tr><td><span class="pend">Ebook</span></td><td>¿Se publicará en Kindle? Si sí, sumarlo a la landing y al JSON-LD.</td></tr>

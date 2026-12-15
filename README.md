@@ -4,9 +4,9 @@ Landing pages del libro *Aventuras en el tablero: la historia de un peón* (Enri
 
 ## Las tres landings
 
-| Idioma | Carpeta | Libro | Dirección propuesta | Estado |
+| Idioma | Carpeta | Libro | Dirección | Estado |
 |---|---|---|---|---|
-| Español | `ES/` | *Aventuras en el tablero: la historia de un peón* | https://libro.ajedrezconpanno.com | Lista (sin publicar) |
+| Español | `ES/` | *Aventuras en el tablero: la historia de un peón* | https://carlos-cattaneo.github.io/Teachess-Books-Landing/ | Publicada |
 | Inglés | `EN/` | *The Amazing Adventures of a Chess Pawn* | A definir | Próximamente |
 | Portugués | `PT/` | *Aventuras no tabuleiro: a história de um peão* | A definir | Próximamente |
 
@@ -37,10 +37,10 @@ Cada carpeta de landing tiene la misma estructura:
 ## Enlaces y dominio
 
 - **Enlaces internos e imágenes: todos relativos** (`img/…`, `#seccion`). Cada landing funciona igual en un dominio propio, en `usuario.github.io/repositorio/` o abierta desde la carpeta.
-- **URLs absolutas solo donde son obligatorias** (canonical, hreflang, Open Graph, JSON-LD, sitemap, robots y llms.txt). En ES usan **https://libro.ajedrezconpanno.com**. Para cambiar el dominio de una landing, ejecutar desde la raíz del repositorio:
+- **URLs absolutas solo donde son obligatorias** (canonical, hreflang, Open Graph, JSON-LD, sitemap, robots y llms.txt). En ES usan **https://carlos-cattaneo.github.io/Teachess-Books-Landing**. Para cambiar el dominio de una landing, ejecutar desde la raíz del repositorio:
 
 ```powershell
-.\Herramientas\configurar-dominio.ps1 -Idioma ES -Nuevo "https://carlos-cattaneo.github.io/Teachess-Books-Landing"
+.\Herramientas\configurar-dominio.ps1 -Idioma ES -Nuevo "https://libro.ajedrezconpanno.com"
 ```
 
 ## Publicar
@@ -49,8 +49,8 @@ Un repositorio publica **un solo sitio** en GitHub Pages, y *Deploy from a branc
 
 - **ES:** un flujo de **GitHub Actions** publica solo `ES/` como raíz del sitio.
   1. El flujo ya está en `.github/workflows/pages-es.yml`: publica `ES/` en cada push a `main` que la modifique, o a mano desde la pestaña *Actions*.
-  2. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. En el plan gratuito, Pages requiere que el repositorio sea **público** (hoy es privado).
-  3. Opcional: en **Custom domain**, poner `libro.ajedrezconpanno.com`, crear en el DNS un registro `CNAME libro → carlos-cattaneo.github.io` y activar **Enforce HTTPS**.
+  2. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. En el plan gratuito, Pages requiere que el repositorio sea **público** (ya lo es; Pages está activo).
+  3. Opcional, más adelante: para usar un dominio propio (por ejemplo `libro.ajedrezconpanno.com`), ponerlo en **Custom domain**, crear en el DNS un registro `CNAME libro → carlos-cattaneo.github.io`, activar **Enforce HTTPS** y correr `configurar-dominio.ps1` con el dominio nuevo. Con dominio propio, `robots.txt` y `llms.txt` quedan en la raíz del dominio, donde los buscan los robots (en `github.io/Teachess-Books-Landing/` no se leen; el sitemap se envía a mano en Search Console).
 - **EN y PT:** necesitan su propio sitio: un repositorio aparte por landing, o un servicio que permita varios sitios desde un repositorio (por ejemplo, Cloudflare Pages o Netlify).
 
 La guía completa está en el informe SEO/GEO (fuente: `Informes/_fuente/informe-SEO-GEO-ES.html`; PDF: `C:\Proyectos\Teachess\informe-SEO-GEO-ES.pdf`), sección «Publicar con GitHub».
