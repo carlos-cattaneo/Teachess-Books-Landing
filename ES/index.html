@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aventuras en el tablero: cuento para aprender ajedrez</title>
+<meta name="description" content="Un peón de madera cuenta su vida y enseña ajedrez a niños de 5 a 12 años. Cuento ilustrado con prólogo del GM Oscar Panno. Disponible en Amazon.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Enriqueta Muñiz">
+<meta name="theme-color" content="#4c1d95">
+
+<!--
+  URLs absolutas: canonical, hreflang, Open Graph y JSON-LD DEBEN ser absolutas (lo exigen Google y Open Graph).
+  Todas usan el dominio de publicación https://libro.ajedrezconpanno.com
+  Para cambiarlo en todos los archivos: OUTPUT/Herramientas/configurar-dominio.ps1
+  Los enlaces de navegación e imágenes de esta página son relativos.
+  Esta landing es un sitio independiente: se publica sola, con este index.html en la raíz.
+-->
+<link rel="canonical" href="https://libro.ajedrezconpanno.com/">
+<link rel="alternate" hreflang="es" href="https://libro.ajedrezconpanno.com/">
+<!-- ACTIVAR cuando estén publicadas las landings en inglés y portugués (son sitios aparte, por eso van con su URL completa):
+<link rel="alternate" hreflang="en" href="https://URL-DE-LA-LANDING-EN/">
+<link rel="alternate" hreflang="pt" href="https://URL-DE-LA-LANDING-PT/">
+-->
+<link rel="alternate" hreflang="x-default" href="https://libro.ajedrezconpanno.com/">
+
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="book">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:site_name" content="Ajedrez con Panno">
+<meta property="og:title" content="Aventuras en el tablero: la historia de un peón">
+<meta property="og:description" content="El cuento ilustrado que enseña a jugar al ajedrez a niños de 5 a 12 años. Prólogo y 10 respuestas del Gran Maestro Oscar Panno.">
+<meta property="og:url" content="https://libro.ajedrezconpanno.com/">
+<meta property="og:image" content="https://libro.ajedrezconpanno.com/img/og-aventuras-en-el-tablero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada del libro Aventuras en el tablero: la historia de un peón">
+<meta property="book:author" content="Enriqueta Muñiz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aventuras en el tablero: la historia de un peón">
+<meta name="twitter:description" content="El cuento ilustrado que enseña a jugar al ajedrez a niños de 5 a 12 años, con prólogo del GM Oscar Panno.">
+<meta name="twitter:image" content="https://libro.ajedrezconpanno.com/img/og-aventuras-en-el-tablero.jpg">
+
+<link rel="preload" as="image" href="img/portada-aventuras-en-el-tablero.jpg" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%9F%3C/text%3E%3C/svg%3E">
+
+<!-- Datos estructurados (Schema.org). Deben coincidir con el texto visible de la página. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.ajedrezconpanno.com/#org",
+      "name": "Ajedrez con Panno",
+      "url": "https://www.ajedrezconpanno.com/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://libro.ajedrezconpanno.com/#enriqueta-muniz",
+      "name": "Enriqueta Muñiz",
+      "jobTitle": "Periodista y escritora",
+      "birthDate": "1934",
+      "birthPlace": "Madrid",
+      "deathDate": "2013",
+      "deathPlace": "Buenos Aires",
+      "sameAs": ["https://www.planetadelibros.com/autor/enriqueta-muniz/000049007"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://libro.ajedrezconpanno.com/#oscar-panno",
+      "name": "Oscar Panno",
+      "honorificPrefix": "Gran Maestro",
+      "description": "Gran Maestro Internacional de ajedrez argentino (1955), Campeón Mundial Juvenil en Copenhague, 1953.",
+      "birthDate": "1935-03-17",
+      "birthPlace": "Buenos Aires",
+      "nationality": "Argentina",
+      "sameAs": ["https://es.wikipedia.org/wiki/Oscar_Panno"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://libro.ajedrezconpanno.com/#mariano-prato",
+      "name": "Mariano Prato",
+      "jobTitle": "Ilustrador"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://libro.ajedrezconpanno.com/#libro",
+      "name": "Aventuras en el tablero",
+      "alternateName": "Aventuras en el tablero: la historia de un peón",
+      "description": "Cuento ilustrado para niños de 5 a 12 años narrado por un peón de ajedrez. A lo largo de 10 capítulos enseña las reglas, la historia y partidas famosas del ajedrez. Incluye prólogo y 10 respuestas del Gran Maestro Oscar Panno, un pequeño diccionario del ajedrez y 14 actividades con soluciones.",
+      "inLanguage": "es",
+      "genre": ["Literatura infantil", "Ajedrez", "Libro ilustrado"],
+      "about": [{"@type": "Thing", "name": "Ajedrez", "sameAs": "https://www.wikidata.org/wiki/Q718"}],
+      "keywords": "libro de ajedrez para niños, cuento de ajedrez, aprender ajedrez, ajedrez infantil, ajedrez escolar, Oscar Panno",
+      "image": "https://libro.ajedrezconpanno.com/img/portada-aventuras-en-el-tablero.jpg",
+      "url": "https://libro.ajedrezconpanno.com/",
+      "author": {"@id": "https://libro.ajedrezconpanno.com/#enriqueta-muniz"},
+      "illustrator": {"@id": "https://libro.ajedrezconpanno.com/#mariano-prato"},
+      "contributor": [
+        {"@type": "Role", "roleName": "Prólogo y entrevista", "contributor": {"@id": "https://libro.ajedrezconpanno.com/#oscar-panno"}},
+        {"@type": "Role", "roleName": "Director editorial", "contributor": {"@type": "Person", "name": "Sergio Panno"}},
+        {"@type": "Role", "roleName": "Diseño gráfico y diagramación", "contributor": {"@type": "Person", "name": "David Padilla"}}
+      ],
+      "publisher": {"@id": "https://www.ajedrezconpanno.com/#org"},
+      "audience": {"@type": "PeopleAudience", "suggestedMinAge": 5, "suggestedMaxAge": 12},
+      "educationalUse": "Iniciación al ajedrez",
+      "hasPart": [
+        {"@type": "Chapter", "position": 1, "name": "Mi nacimiento"},
+        {"@type": "Chapter", "position": 2, "name": "Conozco el tablero"},
+        {"@type": "Chapter", "position": 3, "name": "Comer y ser comido"},
+        {"@type": "Chapter", "position": 4, "name": "Historias curiosas"},
+        {"@type": "Chapter", "position": 5, "name": "Mi jaque al rey"},
+        {"@type": "Chapter", "position": 6, "name": "Coronación"},
+        {"@type": "Chapter", "position": 7, "name": "Juegos y batallas"},
+        {"@type": "Chapter", "position": 8, "name": "Aventuras de un alfil y un caballo"},
+        {"@type": "Chapter", "position": 9, "name": "Cambio de vida"},
+        {"@type": "Chapter", "position": 10, "name": "Vestido de negro"}
+      ],
+      "workExample": [
+        {
+          "@type": "Book",
+          "@id": "https://libro.ajedrezconpanno.com/#tapa-blanda",
+          "name": "Aventuras en el tablero: La historia de un peón (tapa blanda)",
+          "bookFormat": "https://schema.org/Paperback",
+          "bookEdition": "Impresión a color bajo demanda",
+          "isbn": "9798310578432",
+          "numberOfPages": 74,
+          "datePublished": "2025-02-18",
+          "inLanguage": "es",
+          "sameAs": "https://www.amazon.com/dp/B0DXL95SF6",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.amazon.com/dp/B0DXL95SF6",
+            "availability": "https://schema.org/InStock",
+            "seller": {"@type": "Organization", "name": "Amazon"}
+          }
+        }
+      ],
+      "workTranslation": [
+        {"@type": "Book", "name": "The Amazing Adventures of a Chess Pawn", "inLanguage": "en"},
+        {"@type": "Book", "name": "Aventuras no tabuleiro: a história de um peão", "inLanguage": "pt", "translator": {"@type": "Person", "name": "Claudia M. López"}}
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://libro.ajedrezconpanno.com/#pagina",
+      "url": "https://libro.ajedrezconpanno.com/",
+      "name": "Aventuras en el tablero: cuento para aprender ajedrez",
+      "inLanguage": "es",
+      "isPartOf": {"@id": "https://www.ajedrezconpanno.com/#org"},
+      "mainEntity": {"@id": "https://libro.ajedrezconpanno.com/#libro"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "¿Para qué edad es Aventuras en el tablero?", "acceptedAnswer": {"@type": "Answer", "text": "Está pensado para chicos de 5 a 12 años. Los más chicos lo disfrutan leído en voz alta por un adulto, y los más grandes pueden leerlo solos y reproducir las partidas en el tablero. También lo disfrutan los principiantes de cualquier edad."}},
+        {"@type": "Question", "name": "¿Hace falta saber jugar al ajedrez para leerlo?", "acceptedAnswer": {"@type": "Answer", "text": "No. El peón narrador explica todo desde cero: cómo es el tablero, cómo se colocan y se mueven las piezas, qué es el jaque mate y cómo se anota una partida. Un adulto que no juega puede aprender junto al chico."}},
+        {"@type": "Question", "name": "¿Qué aprende un niño con este libro?", "acceptedAnswer": {"@type": "Answer", "text": "Las reglas completas para empezar a jugar (movimientos, captura al paso, enroque, jaque, jaque mate, tablas y coronación), la notación algebraica, el valor de las piezas, el uso del reloj, la historia del ajedrez y seis partidas, mates y finales famosos para reproducir en el tablero."}},
+        {"@type": "Question", "name": "¿Sirve para enseñar ajedrez en la escuela?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Combina lectura, reglas e historia, e incluye un pequeño diccionario del ajedrez y 14 actividades con soluciones. Es un buen complemento de las clases de ajedrez escolar y de la Plataforma de Ajedrez Escolar de Ajedrez con Panno."}},
+        {"@type": "Question", "name": "¿Qué participación tiene el Gran Maestro Oscar Panno?", "acceptedAnswer": {"@type": "Answer", "text": "Oscar Panno, Gran Maestro argentino y Campeón Mundial Juvenil en 1953, escribió el prólogo y respondió 10 preguntas de escolares sobre cómo empezó a jugar, a qué edad conviene aprender y qué se siente al ganar o perder."}},
+        {"@type": "Question", "name": "¿A qué edad conviene empezar a jugar al ajedrez?", "acceptedAnswer": {"@type": "Answer", "text": "Según el Gran Maestro Oscar Panno, conviene empezar desde chico, como con el estudio de los idiomas, porque además de acumular experiencia con facilidad, el juego ayuda a estructurar la mente. Él aprendió a los seis años."}},
+        {"@type": "Question", "name": "¿Dónde se puede comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Aventuras en el tablero se vende en Amazon en edición de tapa blanda, impresa a todo color bajo demanda (ISBN 979-8310578432)."}},
+        {"@type": "Question", "name": "¿Está disponible en otros idiomas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En inglés se titula The Amazing Adventures of a Chess Pawn y en portugués, Aventuras no tabuleiro: a história de um peão."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --violeta: #4c1d95; --violeta-2: #6d28d9; --violeta-claro: #f5f3ff;
+    --amarillo: #facc15; --amarillo-2: #fde047; --celeste: #0ea5e9; --verde: #16a34a;
+    --crema: #fffbeb; --tinta: #1f1b2e; --gris: #5b5870; --linea: #e7e3f3;
+    --radio: 18px; --sombra: 0 10px 30px rgba(76, 29, 149, .14);
+    --ancho: 1120px;
+    --fuente: ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --fuente-titulo: ui-rounded, "Arial Rounded MT Bold", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--fuente); color: var(--tinta); background: #fff; font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--violeta-2); }
+  h1, h2, h3 { font-family: var(--fuente-titulo); line-height: 1.15; color: var(--violeta); margin: 0 0 .5em; letter-spacing: -.01em; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+  h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+  h3 { font-size: 1.25rem; }
+  p { margin: 0 0 1em; }
+  .contenedor { max-width: var(--ancho); margin: 0 auto; padding: 0 22px; }
+  .seccion { padding: 84px 0; }
+  .seccion.crema { background: var(--crema); }
+  .seccion.lila { background: var(--violeta-claro); }
+  .antetitulo { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--violeta-2); margin-bottom: 12px; }
+  .centro { text-align: center; }
+  .intro { max-width: 720px; margin: 0 auto 40px; color: var(--gris); font-size: 1.1rem; }
+  .saltar { position: absolute; left: -9999px; }
+  .saltar:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 100; }
+
+  /* Botones */
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; font-weight: 800; text-decoration: none; font-size: 1.05rem; transition: transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--celeste); outline-offset: 3px; }
+  .btn-primario { background: var(--amarillo); color: #2b1a00; box-shadow: 0 6px 0 #ca8a04; }
+  .btn-primario:hover { box-shadow: 0 8px 0 #ca8a04; }
+  .btn-secundario { background: transparent; color: var(--violeta); border: 2px solid var(--violeta); }
+  .acciones { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; }
+
+  /* Header */
+  .cabecera { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--linea); }
+  .cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+  .marca { display: flex; align-items: center; gap: 10px; font-weight: 900; color: var(--violeta); text-decoration: none; font-size: 1.05rem; }
+  .marca span[aria-hidden] { font-size: 1.6rem; }
+  .cabecera nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
+  .cabecera nav a { color: var(--tinta); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  .cabecera nav a:hover { color: var(--violeta-2); }
+  .cabecera .btn { padding: 10px 18px; font-size: .95rem; box-shadow: 0 4px 0 #ca8a04; }
+  @media (max-width: 900px) { .cabecera nav { display: none; } }
+  .marca, .cabecera .btn { white-space: nowrap; }
+  @media (max-width: 520px) {
+    body { font-size: 17px; }
+    .cabecera .contenedor { padding: 0 14px; gap: 10px; }
+    .marca { font-size: .9rem; gap: 6px; }
+    .marca span[aria-hidden] { font-size: 1.3rem; }
+    .cabecera .btn { padding: 8px 12px; font-size: .82rem; }
+    .seccion { padding: 64px 0; }
+    .respuesta { padding: 22px 20px; }
+    .portada .sello { left: -8px; }
+  }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; padding: 64px 0 80px;
+    background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(250, 204, 21, .35), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(14, 165, 233, .18), transparent 60%),
+      linear-gradient(180deg, #faf7ff, #fff); }
+  .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 18px;
+    background: repeating-conic-gradient(var(--violeta) 0 25%, #fff 0 50%) 0 0 / 36px 36px; opacity: .9; }
+  .hero .contenedor { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+  .hero .subtitulo { font-size: clamp(1.15rem, 2.2vw, 1.4rem); color: var(--tinta); margin-bottom: 18px; }
+  .hero .subtitulo strong { color: var(--violeta-2); }
+  .insignias { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 22px 0 0; }
+  .insignias li { background: #fff; border: 1px solid var(--linea); border-radius: 999px; padding: 7px 14px; font-size: .9rem; font-weight: 700; color: var(--violeta); box-shadow: 0 2px 8px rgba(76,29,149,.06); }
+  .portada { position: relative; }
+  .portada img { border-radius: 14px; box-shadow: 0 30px 60px rgba(76, 29, 149, .35), 0 0 0 1px rgba(0,0,0,.04); transform: rotate(2deg); }
+  .portada .sello { position: absolute; left: -24px; bottom: 28px; background: var(--violeta); color: #fff; border-radius: 16px; padding: 12px 16px; font-weight: 800; font-size: .9rem; line-height: 1.3; box-shadow: var(--sombra); transform: rotate(-4deg); max-width: 210px; }
+  .portada .sello b { color: var(--amarillo); display: block; font-size: 1.05rem; }
+  .nota-cta { font-size: .9rem; color: var(--gris); margin: 12px 0 0; }
+  @media (max-width: 900px) {
+    .hero .contenedor { grid-template-columns: 1fr; gap: 40px; }
+    .portada { max-width: 380px; margin: 0 auto; }
+  }
+
+  /* Respuesta directa */
+  .respuesta { background: #fff; border: 2px solid var(--violeta); border-radius: var(--radio); padding: 28px 32px; box-shadow: var(--sombra); max-width: 900px; margin: -40px auto 0; position: relative; z-index: 2; }
+  .respuesta h2 { font-size: 1.35rem; margin-bottom: .4em; }
+  .respuesta p { margin: 0; font-size: 1.08rem; }
+
+  /* Tarjetas */
+  .grilla { display: grid; gap: 22px; }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 900px) { .g3, .g4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 620px) { .g2, .g3, .g4 { grid-template-columns: 1fr; } }
+  .tarjeta { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 26px; box-shadow: 0 4px 16px rgba(76,29,149,.06); }
+  .tarjeta .icono { font-size: 2rem; line-height: 1; margin-bottom: 12px; display: block; }
+  .tarjeta p { color: var(--gris); margin: 0; font-size: 1rem; }
+
+  /* Historia */
+  .historia { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+  .historia figure { margin: 0; }
+  .historia figure img { border-radius: var(--radio); box-shadow: var(--sombra); }
+  figcaption { font-size: .85rem; color: var(--gris); margin-top: 10px; text-align: center; }
+  @media (max-width: 900px) { .historia { grid-template-columns: 1fr; } }
+  .momentos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+  .momentos figure { margin: 0; background: #fff; border-radius: var(--radio); padding: 14px; border: 1px solid var(--linea); }
+  .momentos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+  @media (max-width: 620px) { .momentos { grid-template-columns: 1fr; } }
+
+  /* Lista de aprendizajes */
+  .checks { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; }
+  .checks li { position: relative; padding-left: 34px; }
+  .checks li::before { content: "♟"; position: absolute; left: 0; top: 0; color: var(--violeta-2); font-size: 1.2rem; }
+  @media (max-width: 620px) { .checks { grid-template-columns: 1fr; } }
+
+  /* Índice */
+  .indice { counter-reset: cap; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .indice li { counter-increment: cap; background: #fff; border-radius: 14px; padding: 16px 18px 16px 64px; position: relative; border: 1px solid var(--linea); }
+  .indice li::before { content: counter(cap); position: absolute; left: 16px; top: 14px; width: 34px; height: 34px; border-radius: 50%; background: var(--violeta); color: var(--amarillo); font-weight: 900; display: grid; place-items: center; }
+  .indice strong { display: block; color: var(--violeta); }
+  .indice span { color: var(--gris); font-size: .95rem; }
+  @media (max-width: 760px) { .indice { grid-template-columns: 1fr; } }
+  .extras { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 30px; }
+  .extras span { background: var(--amarillo); color: #2b1a00; border-radius: 999px; padding: 8px 16px; font-weight: 800; font-size: .92rem; }
+  .partidas { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 18px 0 0; padding: 0; list-style: none; }
+  .partidas li { border: 2px dashed var(--violeta-2); color: var(--violeta); border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: .92rem; }
+
+  /* Fragmento */
+  .fragmento { max-width: 820px; margin: 0 auto; background: #fff; border-radius: var(--radio); padding: 44px 48px; box-shadow: var(--sombra); position: relative; font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; line-height: 1.75; }
+  .fragmento::before { content: "“"; position: absolute; top: -28px; left: 28px; font-size: 7rem; color: var(--amarillo); line-height: 1; font-family: Georgia, serif; }
+  .fragmento p:first-of-type::first-letter { float: left; font-size: 3.4em; line-height: .9; padding: 6px 10px 0 0; color: var(--violeta); font-weight: 700; }
+  .fragmento footer { font-family: var(--fuente); font-size: .95rem; color: var(--gris); margin-top: 18px; }
+
+  /* Panno */
+  .panno { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  @media (max-width: 760px) { .panno { grid-template-columns: 1fr; } }
+  .qa { background: #fff; border-radius: var(--radio); padding: 26px 28px; border-left: 6px solid var(--amarillo); box-shadow: 0 4px 16px rgba(76,29,149,.06); }
+  .qa .pregunta { font-weight: 800; color: var(--violeta); margin-bottom: 8px; }
+  .qa blockquote { margin: 0; color: var(--tinta); font-style: italic; }
+
+  /* Autores */
+  .autor h3 { margin-bottom: 4px; }
+  .autor .rol { display: block; font-size: .85rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--violeta-2); margin-bottom: 12px; }
+
+  /* Ficha */
+  .ficha { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radio); overflow: hidden; box-shadow: 0 4px 16px rgba(76,29,149,.06); font-size: 1rem; }
+  .ficha th, .ficha td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  .ficha th { width: 34%; color: var(--violeta); background: #faf8ff; font-weight: 800; }
+  .ficha tr:last-child th, .ficha tr:last-child td { border-bottom: 0; }
+
+  /* FAQ */
+  .faq { max-width: 860px; margin: 0 auto; }
+  .faq details { background: #fff; border: 1px solid var(--linea); border-radius: 14px; margin-bottom: 12px; padding: 0 22px; }
+  .faq summary { cursor: pointer; list-style: none; padding: 18px 30px 18px 0; font-weight: 800; color: var(--violeta); position: relative; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 0; top: 14px; font-size: 1.5rem; color: var(--violeta-2); }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { color: var(--gris); padding-bottom: 18px; margin: 0; }
+
+  /* CTA final */
+  .cta-final { background: linear-gradient(135deg, var(--violeta) 0%, #6d28d9 60%, #0ea5e9 130%); color: #fff; border-radius: 28px; padding: 56px; display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .cta-final h2 { color: #fff; }
+  .cta-final p { color: #ede9fe; }
+  .cta-final img { border-radius: 14px; transform: rotate(-3deg); box-shadow: 0 20px 40px rgba(0,0,0,.3); max-width: 260px; margin-left: auto; }
+  @media (max-width: 760px) { .cta-final { grid-template-columns: 1fr; padding: 36px 26px; } .cta-final img { margin: 0 auto; } }
+
+  /* Footer */
+  .pie { padding: 48px 0; background: #1f1b2e; color: #c9c4dc; font-size: .95rem; }
+  .pie a { color: #fff; }
+  .pie .contenedor { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+  .pie h2 { color: #fff; font-size: 1rem; margin-bottom: 10px; }
+  .pie ul { list-style: none; padding: 0; margin: 0; }
+  .pie li { margin-bottom: 6px; }
+  @media (max-width: 760px) { .pie .contenedor { grid-template-columns: 1fr; } }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="https://www.ajedrezconpanno.com/"><span aria-hidden="true">♟</span> Ajedrez con Panno</a>
+    <nav aria-label="Secciones de la página">
+      <ul>
+        <li><a href="#que-es">El libro</a></li>
+        <li><a href="#aprende">Qué aprende</a></li>
+        <li><a href="#contenido-libro">Contenido</a></li>
+        <li><a href="#fragmento">Fragmento</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <!-- TODO: reemplazar por el link directo de Amazon (/dp/ASIN) -->
+    <a class="btn btn-primario" href="https://www.amazon.com/dp/B0DXL95SF6" rel="noopener">Comprar en Amazon</a>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="titulo-libro">
+    <div class="contenedor">
+      <div>
+        <span class="antetitulo">Cuento ilustrado para aprender ajedrez</span>
+        <h1 id="titulo-libro">Aventuras en el tablero: la historia de un peón</h1>
+        <p class="subtitulo">Un peón de madera cuenta su vida y, aventura tras aventura, <strong>enseña a jugar al ajedrez a chicos de 5 a 12 años</strong>. Con prólogo y 10 respuestas del Gran Maestro Oscar Panno.</p>
+        <div class="acciones">
+          <a class="btn btn-primario" href="https://www.amazon.com/dp/B0DXL95SF6" rel="noopener">Comprar en Amazon <span aria-hidden="true">→</span></a>
+          <a class="btn btn-secundario" href="#fragmento">Leer un fragmento</a>
+        </div>
+        <p class="nota-cta">Tapa blanda · 74 páginas impresas a todo color · Envíos de Amazon.</p>
+        <ul class="insignias" aria-label="Destacados">
+          <li>♟ Prólogo del GM Oscar Panno</li>
+          <li>🎨 Ilustrado a todo color</li>
+          <li>📖 Diccionario de ajedrez</li>
+          <li>✏️ 14 actividades con soluciones</li>
+        </ul>
+      </div>
+      <div class="portada">
+        <img src="img/portada-aventuras-en-el-tablero.jpg" width="1000" height="1328" fetchpriority="high"
+             alt="Portada del libro Aventuras en el tablero: la historia de un peón, con un peón sonriente y las piezas de ajedrez ilustradas como personajes">
+        <div class="sello"><b>10 preguntas</b>de escolares respondidas por un Gran Maestro</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPUESTA DIRECTA (pensada para buscadores e IA) -->
+  <div class="contenedor">
+    <section class="respuesta" id="que-es" aria-labelledby="que-es-titulo">
+      <h2 id="que-es-titulo">¿Qué es <em>Aventuras en el tablero</em>?</h2>
+      <p><strong><em>Aventuras en el tablero: la historia de un peón</em></strong> es un libro infantil de iniciación al ajedrez escrito por la periodista y escritora <strong>Enriqueta Muñiz</strong>, con ilustraciones a color de <strong>Mariano Prato</strong>. Lo prologa el <strong>Gran Maestro Oscar Panno</strong>, que además responde 10 preguntas de escolares. En 10 capítulos narrados por un peón, enseña las reglas, la historia y seis partidas famosas del ajedrez. Al final trae un pequeño diccionario y 14 actividades con soluciones. Es para chicos de 5 a 12 años, familias y docentes.</p>
+    </section>
+  </div>
+
+  <!-- PARA QUIÉN -->
+  <section class="seccion" aria-labelledby="para-quien">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Para quién es</span>
+        <h2 id="para-quien">Un libro para leer en familia, en el aula o para regalar</h2>
+        <p class="intro">No hace falta saber jugar: el peón explica todo desde cero, y grandes y chicos aprenden juntos.</p>
+      </div>
+      <div class="grilla g4">
+        <article class="tarjeta">
+          <span class="icono" aria-hidden="true">🧒</span>
+          <h3>Chicos de 5 a 12 años</h3>
+          <p>Que quieren aprender a jugar o ya empezaron en la escuela y buscan entender el juego «desde adentro».</p>
+        </article>
+        <article class="tarjeta">
+          <span class="icono" aria-hidden="true">👨‍👩‍👧</span>
+          <h3>Familias</h3>
+          <p>Un plan sin pantallas: leer un capítulo y después llevar al tablero lo que hizo el peón.</p>
+        </article>
+        <article class="tarjeta">
+          <span class="icono" aria-hidden="true">🍎</span>
+          <h3>Docentes y clubes</h3>
+          <p>Lectura, reglas, historia, diccionario y actividades con soluciones, listos para usar en clase.</p>
+        </article>
+        <article class="tarjeta">
+          <span class="icono" aria-hidden="true">🎁</span>
+          <h3>Para regalar</h3>
+          <p>Ideal para cumpleaños o fin de curso, y mejor todavía junto a un tablero para jugar juntos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LA HISTORIA -->
+  <section class="seccion crema" aria-labelledby="la-historia">
+    <div class="contenedor">
+      <div class="historia">
+        <figure>
+          <img src="img/ajedrez-en-familia.jpg" width="900" height="942" loading="lazy"
+               alt="Ilustración de una familia de tres generaciones reunida alrededor de una mesa jugando al ajedrez">
+          <figcaption>«Ajedrez en familia: un juego que nos une y genera confianza en cada uno para pensar y decidir».</figcaption>
+        </figure>
+        <div>
+          <span class="antetitulo">La historia</span>
+          <h2 id="la-historia">El ajedrez, contado por la pieza más pequeña del tablero</h2>
+          <p>Todo empieza con el aroma de la madera: el peón nace de un trozo de nogal y conoce a su gran amigo, <strong>Veta Marrón</strong>. Un día llega como regalo de cumpleaños a manos de <strong>«Dedos Pequeños»</strong>, un chico que aprende a jugar con su padre, <strong>«Dedos Grandes»</strong>.</p>
+          <p>Partida tras partida, el peón descubre cómo se mueve cada pieza, qué significa «¡jaque!», por qué el rey se enroca y cómo un humilde peón puede <strong>coronar</strong> y cambiar el resultado de una batalla. Un maestro le cuenta las leyendas y la historia del juego, y en un café de barrio oye hablar de Capablanca, Fischer, Najdorf o Panno.</p>
+          <p>Hasta que un día se pierde y su vida da un giro inesperado. Desde el otro lado del tablero descubre algo que todo buen jugador termina aprendiendo: el respeto por el rival y el amor por el juego.</p>
+          <div class="acciones">
+            <a class="btn btn-primario" href="https://www.amazon.com/dp/B0DXL95SF6" rel="noopener">Quiero el libro</a>
+          </div>
+        </div>
+      </div>
+      <div class="momentos">
+        <figure>
+          <img src="img/peon-coronacion.jpg" width="900" height="523" loading="lazy" alt="El peón cruza la meta en la octava fila del tablero para coronar">
+          <figcaption>La coronación</figcaption>
+        </figure>
+        <figure>
+          <img src="img/peon-perdido-en-el-prado.jpg" width="574" height="684" loading="lazy" alt="El peón perdido entre los pastos de un prado, con una flor amarilla">
+          <figcaption>Perdido en el prado</figcaption>
+        </figure>
+        <figure>
+          <img src="img/peon-pintado-de-negro.jpg" width="574" height="504" loading="lazy" alt="Un pincel pinta de negro al peón blanco">
+          <figcaption>Vestido de negro</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ APRENDE -->
+  <section class="seccion" id="aprende" aria-labelledby="que-aprende">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Qué aprende tu hijo</span>
+        <h2 id="que-aprende">Todo lo necesario para sentarse a jugar su primera partida</h2>
+        <p class="intro">Cada regla aparece en la historia, cuando el peón la vive, y así se entiende y se recuerda.</p>
+      </div>
+      <ul class="checks">
+        <li>Cómo es el tablero: 64 casillas, filas, columnas y diagonales.</li>
+        <li>Cómo se colocan las piezas («casilla blanca a la derecha», «la dama en su color»).</li>
+        <li>Cómo se mueven y capturan el peón, el alfil, el caballo, la torre, la dama y el rey.</li>
+        <li>Las jugadas especiales: captura al paso, enroque corto y largo, y coronación.</li>
+        <li>Jaque, jaque mate, rey ahogado y tablas.</li>
+        <li>El valor de las piezas y cuándo conviene un cambio.</li>
+        <li>Cómo se anota una partida: notación descriptiva y algebraica.</li>
+        <li>Aperturas, gambitos, combinaciones y el «final artístico».</li>
+        <li>El reloj de ajedrez, los torneos, el blitz y las partidas simultáneas y a ciegas.</li>
+        <li>La historia del juego: la India y Persia, el chaturanga, la leyenda de los granos de trigo y los grandes campeones.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <section class="seccion lila" id="contenido-libro" aria-labelledby="indice-titulo">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Contenido del libro</span>
+        <h2 id="indice-titulo">10 capítulos de aventuras</h2>
+        <p class="intro">Antes de la historia, un prólogo y una entrevista al Gran Maestro Oscar Panno. Después, material para seguir aprendiendo.</p>
+      </div>
+      <ol class="indice">
+        <li><strong>Mi nacimiento</strong><span>Las piezas, sus nombres y los dos bandos.</span></li>
+        <li><strong>Conozco el tablero</strong><span>Casillas, filas y columnas; colocar las piezas; el peón y la captura al paso.</span></li>
+        <li><strong>Comer y ser comido</strong><span>Cómo mueve cada pieza; jaque, mate, enroque y tablas.</span></li>
+        <li><strong>Historias curiosas</strong><span>Caissa, Sissa y los granos de trigo, y el origen de la palabra «ajedrez».</span></li>
+        <li><strong>Mi jaque al rey</strong><span>Notación, partidas a ciegas, simultáneas, gambitos y el valor de las piezas.</span></li>
+        <li><strong>Coronación</strong><span>Un torneo de barrio, el reloj y el gran momento del peón.</span></li>
+        <li><strong>Juegos y batallas</strong><span>Mate del Pastor, Mate del Loco y la Posición de Lucena.</span></li>
+        <li><strong>Aventuras de un alfil y un caballo</strong><span>Un estudio premiado de Kubbel y el mate de Philidor.</span></li>
+        <li><strong>Cambio de vida</strong><span>El café de los ajedrecistas, los grandes maestros y un picnic inolvidable.</span></li>
+        <li><strong>Vestido de negro</strong><span>Una miniatura célebre (Réti–Tartakower) y el desenlace de la historia.</span></li>
+      </ol>
+      <div class="extras" aria-label="Además incluye">
+        <span>Prólogo de Oscar Panno</span>
+        <span>10 preguntas a un Gran Maestro</span>
+        <span>Pequeño diccionario del ajedrez</span>
+        <span>¡Vamos a jugar! 14 actividades + soluciones</span>
+      </div>
+      <h3 class="centro" style="margin-top:40px">Partidas y posiciones famosas para reproducir en el tablero</h3>
+      <ul class="partidas">
+        <li>Mate del Pastor</li>
+        <li>Mate del Loco</li>
+        <li>Posición de Lucena</li>
+        <li>Estudio de Kubbel (1922)</li>
+        <li>Mate de Philidor</li>
+        <li>Réti vs. Tartakower</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FRAGMENTO -->
+  <section class="seccion" id="fragmento" aria-labelledby="fragmento-titulo">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Lee el comienzo</span>
+        <h2 id="fragmento-titulo">Capítulo 1: «Mi nacimiento»</h2>
+      </div>
+      <blockquote class="fragmento">
+        <p>Mi primer recuerdo es el aroma de la madera: nací de un trozo de nogal, según me enteré más tarde. Luego me veo vagamente manipulado por unas pinzas blandas y cálidas que después conocí mucho: dedos humanos.</p>
+        <p>A lo largo de mi vida traté con toda clase de dedos: grandes, pequeños, rugosos, delicados, fuertes, finos, húmedos, vacilantes… Los dedos siempre fueron mis amigos: cada vez que me sacaban de mi caja, sabía que empezaba una nueva y apasionante batalla.</p>
+        <footer>Enriqueta Muñiz, <cite>Aventuras en el tablero: la historia de un peón</cite></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- PANNO -->
+  <section class="seccion crema" aria-labelledby="panno-titulo">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">10 preguntas a un Gran Maestro</span>
+        <h2 id="panno-titulo">Los chicos preguntan, Oscar Panno responde</h2>
+        <p class="intro">Escolares de 7 a 13 años le hicieron sus preguntas al Gran Maestro. Estas son dos de las 10 respuestas que trae el libro.</p>
+      </div>
+      <div class="panno">
+        <div class="qa">
+          <p class="pregunta">¿Es mejor aprender a jugar desde pequeño?</p>
+          <blockquote><p>«Siempre es mejor, como para el estudio de los idiomas, comenzar desde pequeño porque además de acumular experiencia con gran facilidad, el joven ajedrecista recibe del juego el beneficio de estructurar su mente para otras disciplinas».</p></blockquote>
+        </div>
+        <div class="qa">
+          <p class="pregunta">¿Qué se siente al ganar una partida, y al perderla?</p>
+          <blockquote><p>«Al ganar uno siente la natural satisfacción que da un logro […]. Ese fracaso enseña a ser buen deportista y comprender que el rival nos superó porque jugó mejor. Pero esto no es irreparable y puede ser el comienzo de una senda de perfección».</p></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTORES -->
+  <section class="seccion" aria-labelledby="autores-titulo">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Quiénes lo hicieron</span>
+        <h2 id="autores-titulo">Una autora, un Gran Maestro y un ilustrador</h2>
+      </div>
+      <div class="grilla g3">
+        <article class="tarjeta autor">
+          <h3>Enriqueta Muñiz</h3>
+          <span class="rol">Autora</span>
+          <p>Periodista, escritora y traductora (Madrid, 1934 – Buenos Aires, 2013). Llegó a la Argentina en su adolescencia y colaboró con Rodolfo Walsh en la investigación de <em>Operación masacre</em>. En este libro le da voz a un peón para acercar el ajedrez a los chicos.</p>
+        </article>
+        <article class="tarjeta autor">
+          <h3>Oscar Panno</h3>
+          <span class="rol">Gran Maestro · Prólogo y entrevista</span>
+          <p>Gran Maestro Internacional desde 1955 y una de las grandes figuras del ajedrez argentino (Buenos Aires, 1935). Aprendió a jugar a los seis años y en 1953 se consagró Campeón Mundial Juvenil en Copenhague. Escribe el prólogo y responde las preguntas de los chicos.</p>
+        </article>
+        <article class="tarjeta autor">
+          <h3>Mariano Prato</h3>
+          <span class="rol">Ilustraciones</span>
+          <p>Sus ilustraciones a todo color convierten a cada pieza en un personaje con cara y personalidad: el rey majestuoso, los alfiles «locos», las torres que hablan a dúo y un peón al que es imposible no querer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FICHA TÉCNICA -->
+  <section class="seccion lila" aria-labelledby="ficha-titulo">
+    <div class="contenedor" style="max-width:900px">
+      <div class="centro">
+        <span class="antetitulo">Ficha técnica</span>
+        <h2 id="ficha-titulo">Datos del libro</h2>
+      </div>
+      <table class="ficha">
+        <tbody>
+          <tr><th scope="row">Título</th><td>Aventuras en el tablero: la historia de un peón</td></tr>
+          <tr><th scope="row">Autora</th><td>Enriqueta Muñiz</td></tr>
+          <tr><th scope="row">Prólogo y 10 respuestas</th><td>Gran Maestro Oscar Panno</td></tr>
+          <tr><th scope="row">Ilustraciones</th><td>Mariano Prato</td></tr>
+          <tr><th scope="row">Dirección editorial</th><td>Sergio Panno</td></tr>
+          <tr><th scope="row">Diseño gráfico y diagramación</th><td>David Padilla</td></tr>
+          <tr><th scope="row">Género</th><td>Cuento infantil ilustrado · Iniciación al ajedrez</td></tr>
+          <tr><th scope="row">Edad recomendada</th><td>De 5 a 12 años, y para leer en familia</td></tr>
+          <tr><th scope="row">Idioma</th><td>Español (también disponible en inglés y portugués)</td></tr>
+          <tr><th scope="row">Contenido</th><td>Prólogo · 10 preguntas a un Gran Maestro · 10 capítulos · Pequeño diccionario del ajedrez · 14 actividades con soluciones</td></tr>
+          <tr><th scope="row">Formato</th><td>Tapa blanda, impresa a todo color bajo demanda</td></tr>
+          <tr><th scope="row">Páginas</th><td>74</td></tr>
+          <tr><th scope="row">ISBN-13</th><td>979-8310578432</td></tr>
+          <tr><th scope="row">ASIN</th><td>B0DXL95SF6</td></tr>
+          <tr><th scope="row">Publicación</th><td>18 de febrero de 2025 · Edición independiente</td></tr>
+          <tr><th scope="row">Dónde comprarlo</th><td><a href="https://www.amazon.com/dp/B0DXL95SF6">Amazon</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TODO: sección de reseñas. Activar solo con reseñas reales (Amazon, docentes, clubes). -->
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="seccion" id="preguntas" aria-labelledby="faq-titulo">
+    <div class="contenedor">
+      <div class="centro">
+        <span class="antetitulo">Preguntas frecuentes</span>
+        <h2 id="faq-titulo">Lo que suelen preguntar padres y docentes</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>¿Para qué edad es <em>Aventuras en el tablero</em>?</summary>
+          <p>Está pensado para chicos de 5 a 12 años. Los más chicos lo disfrutan leído en voz alta por un adulto, y los más grandes pueden leerlo solos y reproducir las partidas en el tablero. También lo disfrutan los principiantes de cualquier edad.</p>
+        </details>
+        <details>
+          <summary>¿Hace falta saber jugar al ajedrez para leerlo?</summary>
+          <p>No. El peón narrador explica todo desde cero: cómo es el tablero, cómo se colocan y se mueven las piezas, qué es el jaque mate y cómo se anota una partida. Un adulto que no juega puede aprender junto al chico.</p>
+        </details>
+        <details>
+          <summary>¿Qué aprende un niño con este libro?</summary>
+          <p>Las reglas completas para empezar a jugar (movimientos, captura al paso, enroque, jaque, jaque mate, tablas y coronación), la notación algebraica, el valor de las piezas, el uso del reloj, la historia del ajedrez y seis partidas, mates y finales famosos para reproducir en el tablero.</p>
+        </details>
+        <details>
+          <summary>¿Sirve para enseñar ajedrez en la escuela?</summary>
+          <p>Sí. Combina lectura, reglas e historia, e incluye un pequeño diccionario del ajedrez y 14 actividades con soluciones. Es un buen complemento de las clases de ajedrez escolar y de la <a href="https://aprender.ajedrezconpanno.com/">Plataforma de Ajedrez Escolar</a> de Ajedrez con Panno.</p>
+        </details>
+        <details>
+          <summary>¿Qué participación tiene el Gran Maestro Oscar Panno?</summary>
+          <p>Oscar Panno, Gran Maestro argentino y Campeón Mundial Juvenil en 1953, escribió el prólogo y respondió 10 preguntas de escolares sobre cómo empezó a jugar, a qué edad conviene aprender y qué se siente al ganar o perder.</p>
+        </details>
+        <details>
+          <summary>¿A qué edad conviene empezar a jugar al ajedrez?</summary>
+          <p>Según el Gran Maestro Oscar Panno, conviene empezar desde chico, como con el estudio de los idiomas, porque además de acumular experiencia con facilidad, el juego ayuda a estructurar la mente. Él aprendió a los seis años.</p>
+        </details>
+        <details>
+          <summary>¿Dónde se puede comprar?</summary>
+          <p><em>Aventuras en el tablero</em> se vende en <a href="https://www.amazon.com/dp/B0DXL95SF6" rel="noopener">Amazon</a> en edición de tapa blanda, impresa a todo color bajo demanda (ISBN 979-8310578432).</p>
+        </details>
+        <details>
+          <summary>¿Está disponible en otros idiomas?</summary>
+          <!-- ACTIVAR enlaces cuando estén publicadas las landings EN y PT (sitios aparte, con su URL completa) -->
+          <p>Sí. En inglés se titula <em lang="en">The Amazing Adventures of a Chess Pawn</em> y en portugués, <em lang="pt">Aventuras no tabuleiro: a história de um peão</em>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="seccion crema" aria-labelledby="cta-titulo">
+    <div class="contenedor">
+      <div class="cta-final">
+        <div>
+          <h2 id="cta-titulo">Que la próxima aventura sea en tu tablero</h2>
+          <p>Un cuento para leer juntos, aprender a jugar y descubrir que cada partida es única e irrepetible.</p>
+          <div class="acciones">
+            <a class="btn btn-primario" href="https://www.amazon.com/dp/B0DXL95SF6" rel="noopener">Comprar en Amazon <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <img src="img/peon-aventurero.jpg" width="800" height="1073" loading="lazy" alt="El peón protagonista con escudo, frente a un camino de casillas que lleva a un castillo">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div>
+      <h2>Ajedrez con Panno</h2>
+      <p><em>Aventuras en el tablero: la historia de un peón</em>, de Enriqueta Muñiz. Prólogo y 10 respuestas del GM Oscar Panno. Ilustraciones de Mariano Prato.</p>
+    </div>
+    <div>
+      <h2>Sigue aprendiendo</h2>
+      <ul>
+        <li><a href="https://aprender.ajedrezconpanno.com/">Plataforma de Ajedrez Escolar</a></li>
+        <li><a href="https://www.ajedrezconpanno.com/">Curso Integral de Ajedrez: Básico, Avanzado y Estrategia</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Otros idiomas</h2>
+      <ul>
+        <!-- ACTIVAR cuando estén publicadas (son sitios aparte, por eso van con su URL completa):
+        <li><a href="https://URL-DE-LA-LANDING-EN/" hreflang="en" lang="en">English: The Amazing Adventures of a Chess Pawn</a></li>
+        <li><a href="https://URL-DE-LA-LANDING-PT/" hreflang="pt" lang="pt">Português: Aventuras no tabuleiro</a></li>
+        -->
+        <li lang="en">English: The Amazing Adventures of a Chess Pawn (próximamente)</li>
+        <li lang="pt">Português: Aventuras no tabuleiro (próximamente)</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
