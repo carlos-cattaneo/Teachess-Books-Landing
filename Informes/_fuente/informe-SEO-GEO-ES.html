@@ -193,7 +193,7 @@
     <tr><td>Enlaces a las ediciones EN y PT</td><td>—</td><td><span class="ok">Corregido</span> Apuntaban a páginas que no existen (teachess.com/books/…, xadrezcompanno.com/livros/…). Quedaron <strong>comentados</strong> para activarlos cuando esas landings estén publicadas, igual que sus <code>hreflang</code>. Como serán sitios independientes, esos enlaces llevarán su URL completa (<code>https://URL-DE-LA-LANDING-EN/</code>): son enlaces a otro sitio, no internos.</td></tr>
     <tr><td>Migas de pan (JSON-LD)</td><td>—</td><td><span class="ok">Corregido</span> Incluían una página «Libros» que no existe. Se eliminaron.</td></tr>
     <tr><td>Selector de idioma</td><td>—</td><td><span class="ok">Eliminado</span> Por ahora no hace falta una página que apunte a las tres landings. También se quitó el enlace «Todas las ediciones» (<code>../</code>) del pie.</td></tr>
-    <tr><td><code>/</code> en <code>404.html</code></td><td>Interna, relativa a la raíz</td><td>Única excepción: GitHub Pages muestra el 404 desde cualquier ruta, así que un enlace relativo a la carpeta no sabría volver. Con dominio propio, <code>/</code> lleva siempre a la landing. Sin dominio propio (en <code>usuario.github.io/repo/</code>) llevaría a la raíz de github.io.</td></tr>
+    <tr><td>«Volver al inicio» en <code>404.html</code></td><td>Del propio sitio, absoluta</td><td><span class="ok">Corregido</span> Usaba <code>/</code>, que publicado en <code>carlos-cattaneo.github.io/Teachess-Books-Landing/</code> llevaba a la raíz de github.io y no a la landing. Lo confirmamos con un servidor de prueba que imita a GitHub Pages. GitHub Pages muestra el 404 desde cualquier ruta, así que tampoco sirve un enlace relativo. Ahora usa la dirección del sitio, que <code>configurar-dominio.ps1</code> actualiza junto con las demás URLs absolutas. Es la única excepción a la regla de enlaces relativos.</td></tr>
   </table>
   <div class="box alerta small"><strong>Dos datos corregidos al verificar Amazon.</strong> (1) La landing decía «disponible en ebook». No encontramos edición Kindle: la mención «ebook o print on demand» de la contraportada corresponde al curso <em>Panno Magistral</em>, no a este libro. Ahora dice «tapa blanda, 74 páginas a color». (2) La ficha de Amazon recomienda el libro para <strong>5 a 12 años</strong>, y la landing decía 7 a 13. <span class="ok">Se unificó en 5 a 12</span> en la landing, el JSON-LD, el <code>llms.txt</code>, la imagen para redes y el material de marketing.</div>
 
@@ -257,7 +257,7 @@
     <tr><td><code>llms.txt</code></td><td>Resumen para agentes de IA.</td></tr>
     <tr><td><code>404.html</code></td><td>Página de error con <code>noindex</code>.</td></tr>
     <tr><td><code>.nojekyll</code>, <code>.gitignore</code></td><td>Le indican a GitHub Pages que publique los archivos tal cual y excluyen archivos de sistema (por ejemplo, el <code>desktop.ini</code> de Google Drive). La documentación está en el <code>README.md</code> de la raíz del repositorio.</td></tr>
-    <tr><td><code>Herramientas/configurar-dominio.ps1</code> (en el repositorio)</td><td>Cambia el dominio en todas las URLs absolutas de una vez. Se indica el idioma (<code>-Idioma ES</code>). Probado: hace 25 reemplazos en 4 archivos y guarda en UTF-8 sin BOM.</td></tr>
+    <tr><td><code>Herramientas/configurar-dominio.ps1</code> (en el repositorio)</td><td>Cambia el dominio en todas las URLs absolutas de una vez. Se indica el idioma (<code>-Idioma ES</code>). Probado: hace 26 reemplazos en 5 archivos (incluye el enlace de la página de error) y guarda en UTF-8 sin BOM.</td></tr>
   </table>
   <h3>Verificación realizada</h3>
   <ul class="small">
@@ -265,6 +265,7 @@
     <li><span class="ok">OK</span> Un único H1; title de 53 caracteres y description de 144.</li>
     <li><span class="ok">OK</span> Las 6 imágenes cargan, con <code>alt</code>, <code>width</code> y <code>height</code>.</li>
     <li><span class="ok">OK</span> Todos los enlaces internos son relativos y los externos responden.</li>
+    <li><span class="ok">OK</span> Probado con un servidor local que imita a GitHub Pages (distingue mayúsculas, muestra el 404 en cualquier ruta), tanto en la raíz de un dominio como en <code>/Teachess-Books-Landing/</code>: cargan la página, las 6 imágenes, <code>llms.txt</code>, <code>robots.txt</code> y <code>sitemap.xml</code>, y todas las anclas existen. Los nombres de archivo coinciden exactamente con los referenciados.</li>
     <li><span class="ok">OK</span> Probado en escritorio y en celular (375 px), sin desbordes horizontales.</li>
     <li><span class="pend">Pendiente</span> Rich Results Test, PageSpeed Insights y Search Console: requieren la página publicada.</li>
   </ul>
@@ -376,14 +377,14 @@
   <p class="small muted">El script modifica los archivos de <code>ES/</code> en el clon. Después hay que hacer commit y push.</p>
 
   <h3>Publicar ES con GitHub Actions (opción 1)</h3>
-  <ol class="pasos">
-    <li>En el clon, crear el archivo <code>.github/workflows/pages-es.yml</code> con este contenido:</li>
-  </ol>
+  <p>El flujo de trabajo ya está en el repositorio: <code>.github/workflows/pages-es.yml</code>. Se ejecuta en cada push a <code>main</code> que cambie <code>ES/</code> o el propio flujo, y también a mano. Usa las versiones vigentes de las acciones oficiales (verificadas el 14/12/2026):</p>
   <pre>name: Deploy ES landing
 on:
   push:
     branches: [main]
-    paths: ["ES/**"]
+    paths:
+      - "ES/**"
+      - ".github/workflows/pages-es.yml"
   workflow_dispatch:
 permissions:
   contents: read
@@ -399,18 +400,19 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ES
       - id: deployment
-        uses: actions/deploy-pages@v4</pre>
-  <ol class="pasos" start="2">
-    <li>Hacer commit (mensaje en inglés, por ejemplo «Add GitHub Pages workflow for ES landing») y push.</li>
+        uses: actions/deploy-pages@v5</pre>
+  <p class="small muted">Con GitHub Actions no se ejecuta Jekyll, así que <code>.nojekyll</code> ya no hace falta. El artefacto no incluye archivos ocultos.</p>
+  <p>Para activarlo:</p>
+  <ol class="pasos">
+    <li><strong>Visibilidad del repositorio.</strong> En el plan gratuito de GitHub, Pages solo funciona con repositorios <strong>públicos</strong>, y hoy el repositorio es privado. Hay dos opciones: hacerlo público (<em>Settings → General → Danger Zone → Change visibility</em>) o contratar GitHub Pro, que permite Pages en repositorios privados. Si se hace público, también quedan visibles los informes en HTML, el plan y el script. El sitio publicado igual muestra solo <code>ES/</code>.</li>
     <li>En github.com, en el repositorio: <strong>Settings → Pages → Build and deployment → Source: GitHub Actions</strong>.</li>
-    <li>En la pestaña <strong>Actions</strong>, ejecutar «Deploy ES landing» (botón <em>Run workflow</em>) o esperar al próximo push que toque <code>ES/</code>. En uno o dos minutos la landing queda publicada en la raíz del sitio.</li>
-    <li>El repositorio debe ser <strong>público</strong>: en el plan gratuito, Pages solo funciona con repositorios públicos. No hay problema, porque solo contiene la landing. Hoy el repositorio es privado. Ojo: además de la landing contiene los informes en HTML, el plan y el script, que quedarían visibles si se hace público. El flujo de trabajo publica solo <code>ES/</code>. Los PDF están fuera del repositorio, en <code>C:\Proyectos\Teachess</code>.</li>
+    <li>En la pestaña <strong>Actions</strong>, ejecutar «Deploy ES landing» con el botón <em>Run workflow</em>. Si se activa Pages antes de subir el flujo, se ejecuta solo con ese push. En uno o dos minutos la landing queda publicada en la raíz del sitio.</li>
   </ol>
 
   <h3>Conectar el dominio propio (opción A)</h3>
@@ -447,7 +449,7 @@ jobs:
   <table>
     <tr><th style="width:34%">Tema</th><th>Qué hay que decidir o hacer</th></tr>
     <tr><td><span class="pend">Dominio</span></td><td>Confirmar <code>libro.ajedrezconpanno.com</code> u otro. Si cambia, ejecutar <code>configurar-dominio.ps1</code>.</td></tr>
-    <tr><td><span class="pend">Publicación de ES</span></td><td>Agregar el flujo de GitHub Actions (sección 11) y activar Pages con «Source: GitHub Actions».</td></tr>
+    <tr><td><span class="pend">Publicación de ES</span></td><td>El flujo de GitHub Actions ya está en el repositorio. Falta decidir la visibilidad (público, o GitHub Pro para Pages privado) y activar Pages con «Source: GitHub Actions» (sección 11).</td></tr>
     <tr><td>Estructura multilingüe: <span class="ok">resuelto</span></td><td>Tres landings independientes (ES, EN y PT) en las carpetas del repositorio <code>Teachess-Books-Landing</code>, sin página que las agrupe por ahora. Para publicar EN y PT hace falta un repositorio o servicio por sitio. <span class="pend">Falta definir</span> el dominio de EN y PT, por ejemplo un subdominio de teachess.com y otro de xadrezcompanno.com.</td></tr>
     <tr><td>Edad recomendada: <span class="ok">resuelto</span></td><td>5 a 12 años en todas las fuentes, igual que en Amazon.</td></tr>
     <tr><td><span class="pend">Ebook</span></td><td>¿Se publicará en Kindle? Si sí, sumarlo a la landing y al JSON-LD.</td></tr>

@@ -19,8 +19,9 @@
     <div class="peon" aria-hidden="true">♟</div>
     <h1>Este peón se salió del tablero</h1>
     <p>La página que buscas no existe.</p>
-    <!-- Única excepción a los enlaces relativos: GitHub Pages muestra este 404 desde cualquier ruta, así que un enlace relativo no sabría volver. Con dominio propio, "/" lleva siempre a la landing. -->
-    <a href="/">Volver al inicio</a>
+    <!-- Única excepción a los enlaces relativos: GitHub Pages muestra este 404 desde cualquier ruta, así que ni un enlace relativo ni "/" sabrían volver
+         (con github.io/repositorio/, "/" lleva a la raíz de github.io). Se usa la dirección del sitio, que configurar-dominio.ps1 actualiza junto con las demás. -->
+    <a href="https://libro.ajedrezconpanno.com/">Volver al inicio</a>
   </div>
 </body>
 </html>

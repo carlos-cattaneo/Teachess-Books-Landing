@@ -48,8 +48,8 @@ Cada carpeta de landing tiene la misma estructura:
 Un repositorio publica **un solo sitio** en GitHub Pages, y *Deploy from a branch* solo publica desde la raíz o desde `/docs`.
 
 - **ES:** un flujo de **GitHub Actions** publica solo `ES/` como raíz del sitio.
-  1. Agregar `.github/workflows/pages-es.yml` (el contenido está en el informe SEO/GEO, sección 11).
-  2. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+  1. El flujo ya está en `.github/workflows/pages-es.yml`: publica `ES/` en cada push a `main` que la modifique, o a mano desde la pestaña *Actions*.
+  2. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**. En el plan gratuito, Pages requiere que el repositorio sea **público** (hoy es privado).
   3. Opcional: en **Custom domain**, poner `libro.ajedrezconpanno.com`, crear en el DNS un registro `CNAME libro → carlos-cattaneo.github.io` y activar **Enforce HTTPS**.
 - **EN y PT:** necesitan su propio sitio: un repositorio aparte por landing, o un servicio que permita varios sitios desde un repositorio (por ejemplo, Cloudflare Pages o Netlify).
 
