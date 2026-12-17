@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Material de marketing: The Amazing Adventures of a Chess Pawn (EN)</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root { --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --crema: #fffbeb; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --pend: #fef3c7; --pend-borde: #f59e0b; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--tinta); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 30pt; margin: 0 0 6pt; }
+  h2 { font-size: 16pt; margin: 0 0 10pt; padding-bottom: 4pt; border-bottom: 3px solid var(--amarillo); break-after: avoid; }
+  h3 { font-size: 12pt; margin: 14pt 0 6pt; break-after: avoid; }
+  h4 { font-size: 11pt; margin: 12pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 8pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  section { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9pt; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--linea); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); font-weight: 600; }
+  .muted { color: var(--gris); }
+  .small { font-size: 9pt; }
+  .en { font-style: italic; }
+  .pend { background: var(--pend); border-left: 3px solid var(--pend-borde); padding: 1pt 4pt; font-weight: 600; }
+  .box { border: 1px solid var(--linea); border-radius: 8pt; padding: 10pt 12pt; margin: 8pt 0 10pt; break-inside: avoid; }
+  .box.violeta { background: #f5f3ff; border-color: #ddd6fe; }
+  .box.crema { background: var(--crema); border-color: #fde68a; }
+  .box.alerta { background: #fff7ed; border-color: #fdba74; }
+  .tag { display: inline-block; background: #ede9fe; color: var(--violeta); border-radius: 99pt; padding: 1pt 8pt; font-size: 8.5pt; font-weight: 600; margin: 0 4pt 4pt 0; }
+  blockquote { margin: 4pt 0 6pt; padding: 4pt 10pt; border-left: 4px solid var(--amarillo); background: var(--crema); font-family: Georgia, serif; font-style: italic; break-inside: avoid; }
+  blockquote cite { display: block; font-style: normal; font-family: "Segoe UI", sans-serif; font-size: 8.5pt; color: var(--gris); margin-top: 3pt; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .persona h3 { margin-top: 0; }
+  .kv td:first-child { width: 30%; font-weight: 600; background: #fafafa; }
+  .portada { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .portada .top { display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; align-items: center; margin-top: 30mm; }
+  .portada img { width: 100%; border-radius: 10pt; box-shadow: 0 6pt 18pt rgba(76,29,149,.25); }
+  .portada .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 9pt; color: var(--violeta-2); font-weight: 700; margin-bottom: 8pt; }
+  .portada .sub { font-family: Georgia, serif; font-size: 15pt; color: var(--tinta); margin-bottom: 14pt; }
+  .portada .meta { font-size: 9.5pt; color: var(--gris); border-top: 1px solid var(--linea); padding-top: 8pt; }
+  .figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; }
+  .figs figure { margin: 0; text-align: center; font-size: 8pt; color: var(--gris); break-inside: avoid; }
+  .figs img { width: 100%; height: 110pt; object-fit: cover; border-radius: 6pt; border: 1px solid var(--linea); }
+  .sev { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; margin: 6pt 0 10pt; }
+  .sev div { border-radius: 8pt; padding: 8pt; text-align: center; font-weight: 700; }
+  .sev .a { background: #fee2e2; color: #991b1b; } .sev .m { background: #fef3c7; color: #92400e; } .sev .b { background: #e0f2fe; color: #075985; }
+  .sev b { display: block; font-size: 20pt; }
+  .qa table { font-size: 8pt; }
+  .qa td, .qa th { padding: 3pt 4pt; }
+  .qa h3 { font-size: 13pt; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <div class="top">
+    <div>
+      <div class="kicker">Teachess · Material de marketing · Edición en inglés</div>
+      <h1>The Amazing Adventures of a Chess Pawn</h1>
+      <div class="sub">Versión en inglés de <em>Aventuras en el tablero: la historia de un peón</em></div>
+      <p>Resumen del libro, mensajes, públicos de EE. UU. y Reino Unido, y la <strong>revisión editorial completa de la edición en inglés</strong> (sección 11). Es la base de la landing EN (etapa 2).</p>
+      <p><span class="tag">Enriqueta Muñiz</span><span class="tag">Foreword: GM Oscar Panno</span><span class="tag">Illustrations: Mariano Prato</span></p>
+    </div>
+    <div><img src="../../EN/img/cover-the-amazing-adventures-of-a-chess-pawn.jpg" alt="Tapa de The Amazing Adventures of a Chess Pawn"></div>
+  </div>
+  <div class="meta">
+    Documento de trabajo, borrador 1 (17/12/2026). Fuentes: <em>Originales/EN/INGLES.pdf</em> (73 págs.), <em>Originales/EN/PORTADA Y CONTRAPORTADA INGLES.pdf</em> y la ficha de Amazon. Los textos de cara al público están en inglés y las explicaciones, en español. Lo resaltado en <span class="pend">amarillo</span> son datos o decisiones pendientes.
+  </div>
+</div>
+
+<!-- 1. FICHA -->
+<section>
+  <h2>1. Ficha del libro</h2>
+  <table class="kv">
+    <tr><td>Título</td><td><strong>The Amazing Adventures of a Chess Pawn</strong> (en Amazon figura en mayúsculas)</td></tr>
+    <tr><td>Autora</td><td>Enriqueta Muñiz (periodista y escritora; Madrid, 1934 – Buenos Aires, 2013). <span class="pend">Su nombre no aparece en la tapa</span></td></tr>
+    <tr><td>Prólogo y entrevista</td><td>GM Oscar Panno: «Foreword and 10 Answers by Grandmaster Oscar Panno»</td></tr>
+    <tr><td>Ilustraciones</td><td>Mariano Prato</td></tr>
+    <tr><td>Traducción</td><td><span class="pend">Sin crédito en el libro.</span> Amazon acredita a «Claudia Lopez»; la edición en portugués dice «Claudia M. López»</td></tr>
+    <tr><td>Dirección editorial / Diseño</td><td>Sergio Panno / David Padilla</td></tr>
+    <tr><td>Edición en Amazon</td><td>Tapa blanda, impresión a color bajo demanda · <strong>ISBN-13 979-8316280001 · ASIN B0FVXF3TTT</strong> · publicada el 11/10/2025 · <code>amazon.com/dp/B0FVXF3TTT</code> (también en .co.uk y .com.au)</td></tr>
+    <tr><td>Extensión</td><td>73 páginas en el PDF de imprenta. Una menos que en español, por maquetación: no se perdió texto del relato (ver sección 11)</td></tr>
+    <tr><td>Edad sugerida</td><td><strong>5 a 12 años</strong>, igual que la edición en español. <span class="pend">En Amazon aparece también «4 years and up»: unificar</span>. A diferencia del español, el libro en inglés omitió la mención a los escolares de 7 a 13 años que hicieron las preguntas</td></tr>
+    <tr><td>Otros idiomas</td><td>Español: <em>Aventuras en el tablero</em> (ASIN B0DXL95SF6). Portugués: <em>Aventuras no tabuleiro</em> (sin ficha en Amazon)</td></tr>
+    <tr><td>Ecosistema</td><td>www.teachess.com (Chess Course: Basic, Advanced and Strategy) · school.teachess.com (School Chess Platform) · «Amazon.com OSCAR PANNO»</td></tr>
+  </table>
+
+  <h3>Estructura del libro en inglés</h3>
+  <table>
+    <tr><th style="width:12%">Pág.</th><th>Sección</th><th style="width:12%">Pág.</th><th>Sección</th></tr>
+    <tr><td>3</td><td>Family Chess</td><td>28</td><td>5. My Check</td></tr>
+    <tr><td>5</td><td>Portadilla y presentación</td><td>32</td><td>6. Queening!</td></tr>
+    <tr><td>7</td><td>Prologue (Foreword)</td><td>35</td><td>7. Games and Battles</td></tr>
+    <tr><td>10</td><td>10 Questions to a Grandmaster</td><td>41</td><td>8. Adventures of a Bishop and a Knight</td></tr>
+    <tr><td>16</td><td>1. My Birth</td><td>46</td><td>9. Change of Life <span class="pend">(cambiar)</span></td></tr>
+    <tr><td>18</td><td>2. I Visit the Chessboard</td><td>49</td><td>10. Dressed in Black</td></tr>
+    <tr><td>21</td><td>3. To Capture and be Captured</td><td>53 / 55</td><td>THE END / Mini Chess Dictionary</td></tr>
+    <tr><td>24</td><td>4. Strange Tales</td><td>69 / 73</td><td>Let's Play (14 activities) / Solutions</td></tr>
+  </table>
+  <p class="small muted">Personajes: el peón narrador, <strong>Brown Streak</strong> (Veta Marrón), <strong>Small Fingers</strong> y <strong>Big Fingers</strong> (Dedos Pequeños y Grandes) y <strong>the master</strong> (el maestro).</p>
+</section>
+
+<!-- 2. SINOPSIS -->
+<section>
+  <h2>2. Sinopsis en tres largos (inglés)</h2>
+  <h3>Una línea (≈25 palabras): meta description, redes y bio</h3>
+  <div class="box violeta en">A wooden pawn tells the story of his life on the chessboard and, adventure by adventure, teaches children aged 5 to 12 how to play chess.</div>
+
+  <h3>Corta (≈60 palabras): encabezado de Amazon, tarjetas, prensa</h3>
+  <div class="box violeta en"><em>The Amazing Adventures of a Chess Pawn</em> is an illustrated story narrated by a wooden pawn. He tells how he was born, discovered the board, learned to move, gave his first check, was promoted to queen and even ended up playing for the other side. Along the way, children learn the rules, history and magic of chess. With a foreword and ten answers by Grandmaster Oscar Panno.</div>
+
+  <h3>Larga (≈150 palabras): landing, descripción de Amazon, IA</h3>
+  <div class="box violeta en">
+    <p>What does chess look like from the inside? In <em>The Amazing Adventures of a Chess Pawn</em>, journalist and writer Enriqueta Muñiz gives a voice to the humblest piece on the board.</p>
+    <p>Carved from walnut wood, our narrator meets his best friend Brown Streak and the rest of the pieces. Through Small Fingers, a boy who is just learning to play, and Big Fingers, his father, he discovers how the pieces are set up and move, what check, castling and en passant are, and why a simple pawn can be promoted and change the outcome of a game. He also hears the legends of chess, from ancient India to the great champions.</p>
+    <p>With full-color illustrations by Mariano Prato, six famous games and positions with diagrams, a mini chess dictionary and 14 activities with solutions, it is the perfect first chess book to share at home or in the classroom. Foreword and ten answers by Grandmaster Oscar Panno.</p>
+  </div>
+</section>
+
+<!-- 3. PROPUESTA DE VALOR -->
+<section>
+  <h2>3. Propuesta de valor y diferenciales</h2>
+  <div class="box crema"><strong>En una frase (inglés):</strong> <span class="en">The first chess book kids read like a story: they learn the rules by following the adventures of a pawn, endorsed by Grandmaster Oscar Panno.</span></div>
+  <table>
+    <tr><th style="width:28%">Diferencial</th><th>Por qué le importa al comprador de habla inglesa</th></tr>
+    <tr><td><strong>Story-based learning</strong></td><td>En inglés abundan los manuales de ajedrez y los libros de puzzles para chicos. Un cuento narrado por la pieza es menos común y engancha a lectores que no se acercarían a un manual.</td></tr>
+    <tr><td><strong>Grandmaster endorsement</strong></td><td>El título de GM y el de campeón mundial juvenil dan confianza a padres, docentes y familias que educan en casa.</td></tr>
+    <tr><td><strong>Complete beginner's course</strong></td><td>Tablero, movimientos, jaque, mate, enroque, captura al paso, promoción, tablas, notación y reloj.</td></tr>
+    <tr><td><strong>Hands-on</strong></td><td>Seis partidas y posiciones famosas para reproducir (Scholar's Mate, Fool's Mate, Lucena, Kubbel, Philidor, Réti–Tartakower) y 14 actividades con soluciones. Sirve para el <em>homeschool</em> y para clubes de ajedrez escolar.</td></tr>
+    <tr><td><strong>Full-color illustrations</strong></td><td>Piezas con cara y personalidad, pensadas para chicos de 5 a 12 años.</td></tr>
+    <tr><td><strong>Values</strong></td><td>Perseverancia, juego limpio y respeto por el rival: el peón descubre que «it was the same thing to be a white or a black pawn».</td></tr>
+  </table>
+  <div class="box alerta">
+    <strong>Mensajes a evitar en inglés</strong>
+    <ul class="small" style="margin-top:4pt">
+      <li>Promesas que no se pueden comprobar («best chess book», «boosts grades»).</li>
+      <li>Repetir lo que el libro dice sobre las computadoras (que no les ganan a los grandes maestros) o los valores 10 / 5½ / 3½ de las piezas: en el mercado anglófono lo detectan enseguida.</li>
+      <li>Citar el título del capítulo 9 («Change of Life») hasta que se corrija.</li>
+      <li>Citar textual el prólogo actual: hay que retraducirlo (sección 11).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. PÚBLICOS -->
+<section>
+  <h2>4. Públicos objetivo (EE. UU. y Reino Unido)</h2>
+  <div class="grid2">
+    <div class="box persona"><h3>1. Padres de chicos de 5 a 12 años</h3><p class="small"><strong>Buscan:</strong> <span class="en">chess book for kids, how to teach my child chess, chess story book</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="en">«Your child will learn to play by reading a story they'll love, and you can read it together.»</span></p></div>
+    <div class="box persona"><h3>2. Familias que educan en casa (<em>homeschool</em>)</h3><p class="small">Es un público grande y organizado en EE. UU., que comparte currículos y recursos.</p><p class="small"><strong>Buscan:</strong> <span class="en">homeschool chess curriculum, chess unit study</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="en">«Reading, rules, history and 14 activities with solutions in one book.»</span></p></div>
+    <div class="box persona"><h3>3. Docentes y entrenadores de ajedrez escolar</h3><p class="small"><strong>Buscan:</strong> <span class="en">scholastic chess book, chess club activities, chess in the classroom</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="en">«A Grandmaster-endorsed reader for your chess club or classroom.»</span> Conectar con school.teachess.com.</p></div>
+    <div class="box persona"><h3>4. Quien busca un regalo</h3><p class="small">Abuelos, tíos y padrinos, a menudo ajedrecistas.</p><p class="small"><strong>Buscan:</strong> <span class="en">chess gifts for kids</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="en">«A gift to play together: the book plus a chessboard, and the adventure begins.»</span></p></div>
+  </div>
+</section>
+
+<!-- 5. CONTENIDO -->
+<section>
+  <h2>5. Qué se aprende, capítulo por capítulo</h2>
+  <table>
+    <tr><th style="width:28%">Capítulo (EN)</th><th>Qué aprende el lector</th></tr>
+    <tr><td><strong>1. My Birth</strong></td><td>Las 32 piezas, sus nombres y los dos bandos.</td></tr>
+    <tr><td><strong>2. I Visit the Chessboard</strong></td><td>Casillas, filas y columnas, colocación de las piezas, cómo mueve el peón y la captura al paso.</td></tr>
+    <tr><td><strong>3. To Capture and be Captured</strong></td><td>Movimientos del alfil, el caballo, la torre, el rey y la dama; jaque, mate, enroque y tablas.</td></tr>
+    <tr><td><strong>4. Strange Tales</strong></td><td>Origen del ajedrez, Caissa, Sissa y los granos de trigo, Ruy López y el autómata.</td></tr>
+    <tr><td><strong>5. My Check</strong></td><td>Notación, partidas a ciegas, simultáneas, aperturas, gambitos y valor de las piezas.</td></tr>
+    <tr><td><strong>6. Queening!</strong></td><td>Torneo, reloj de ajedrez y promoción.</td></tr>
+    <tr><td><strong>7. Games and Battles</strong></td><td>Scholar's Mate, Fool's Mate, jugar por el centro y la posición de Lucena.</td></tr>
+    <tr><td><strong>8. Adventures of a Bishop and a Knight</strong></td><td>Estudio de Kubbel (1922) y mate de Philidor.</td></tr>
+    <tr><td><strong>9. Change of Life</strong></td><td>El café de los ajedrecistas, los grandes campeones y el peón perdido.</td></tr>
+    <tr><td><strong>10. Dressed in Black</strong></td><td>La miniatura Réti–Tartakower y el desenlace: respeto por el rival.</td></tr>
+  </table>
+</section>
+
+<!-- 6. MENSAJES -->
+<section>
+  <h2>6. Mensajes, titulares y llamados a la acción (inglés)</h2>
+  <h3>Mensaje central</h3>
+  <div class="box crema en"><strong>Chess, told from the inside by the smallest piece on the board.</strong> A story to learn to play, think and decide, endorsed by Grandmaster Oscar Panno.</div>
+  <h3>Titulares</h3>
+  <ol class="en">
+    <li>The story that teaches kids to play chess.</li>
+    <li>From the first move to promotion: the life of a pawn who never gives up.</li>
+    <li>Who better than a pawn to teach your child chess?</li>
+    <li>Learning chess has never been this much fun: a story, a board and a pawn with plenty to tell.</li>
+    <li>Where fun meets confidence, and every move builds a smarter future. <span class="muted">(lema «Family Chess» del libro)</span></li>
+    <li>The first chess book to read together as a family.</li>
+  </ol>
+  <h3>Llamados a la acción</h3>
+  <p><span class="tag">Buy on Amazon</span><span class="tag">Read a sample</span><span class="tag">See what's inside</span><span class="tag">For teachers &amp; homeschool</span><span class="tag">Learn with GM Panno</span></p>
+  <h3>Citas del libro</h3>
+  <p class="small muted">Las tres primeras están bien tal como se imprimieron. Las de Panno conviene usarlas con la versión corregida, porque el texto impreso es torpe (sección 11).</p>
+  <blockquote>Chess is like a journey into the unknown, with each game being unique and unrepeatable.<cite>Presentación, p. 5</cite></blockquote>
+  <blockquote>At that moment I realized that it was the same thing to be a white or a black Pawn because, in the end, I had become a true chess-player.<cite>El peón, cierre del capítulo 10, p. 52</cite></blockquote>
+  <blockquote>Where fun meets confidence, and every move builds a smarter future.<cite>Family Chess, p. 3</cite></blockquote>
+  <blockquote>It is always better, as with languages, to start young.<cite>GM Oscar Panno, versión corregida sugerida de la respuesta 2 (p. 10)</cite></blockquote>
+  <blockquote>Winning at chess doesn't mean you are more intelligent; it means you apply your intelligence better.<cite>GM Oscar Panno, versión corregida sugerida de la respuesta 5 (p. 11)</cite></blockquote>
+</section>
+
+<!-- 7-8. SEO / GEO -->
+<section>
+  <h2>7. Palabras clave (SEO) y 8. Preguntas a IA (GEO)</h2>
+  <p>Las tablas completas, con los metadatos propuestos para la landing, están en el <strong>informe SEO/GEO EN, secciones 3 y 4</strong>. Las principales:</p>
+  <table>
+    <tr><th style="width:24%">Tipo</th><th>Palabras clave</th></tr>
+    <tr><td>Principal</td><td class="en">chess book for kids · chess story book for kids</td></tr>
+    <tr><td>Secundarias</td><td class="en">learn chess for kids · beginner chess book for children · illustrated chess book · chess rules for kids</td></tr>
+    <tr><td>Educación / regalo</td><td class="en">homeschool chess curriculum · scholastic chess book · chess gifts for kids</td></tr>
+    <tr><td>Entidades</td><td class="en">The Amazing Adventures of a Chess Pawn · Grandmaster Oscar Panno · Enriqueta Muñiz · Teachess</td></tr>
+  </table>
+  <p class="small">Preguntas clave para IA: <span class="en">What is a good chess book for a 7-year-old? · Are there story books that teach kids chess? · How can I teach my child chess at home? · Is there a chess book for homeschool? · Who is Oscar Panno?</span></p>
+</section>
+
+<!-- 9. ACTIVOS -->
+<section>
+  <h2>9. Activos visuales</h2>
+  <p class="small">Las tapas en inglés están recortadas en <em>EN/img/</em> del repositorio. Las ilustraciones interiores no tienen texto y son las mismas de la edición en español (<em>ES/img/</em>). Las páginas con texto dentro de la imagen («Family Chess», «THE END») hay que tomarlas del PDF en inglés.</p>
+  <div class="figs">
+    <figure><img src="../../EN/img/cover-the-amazing-adventures-of-a-chess-pawn.jpg" alt=""><figcaption>Tapa EN</figcaption></figure>
+    <figure><img src="../../EN/img/back-cover-the-amazing-adventures-of-a-chess-pawn.jpg" alt=""><figcaption>Contratapa EN (texto duplicado)</figcaption></figure>
+    <figure><img src="../../ES/img/peon-aventurero.jpg" alt=""><figcaption>El peón aventurero</figcaption></figure>
+    <figure><img src="../../ES/img/ajedrez-en-familia.jpg" alt=""><figcaption>Family Chess</figcaption></figure>
+    <figure><img src="../../ES/img/peon-coronacion.jpg" alt=""><figcaption>Queening!</figcaption></figure>
+    <figure><img src="../../ES/img/peon-perdido-en-el-prado.jpg" alt=""><figcaption>Lost in the meadow</figcaption></figure>
+    <figure><img src="../../ES/img/peon-pintado-de-negro.jpg" alt=""><figcaption>Dressed in Black</figcaption></figure>
+    <figure><img src="../../ES/img/contraportada-aventuras-en-el-tablero.jpg" alt=""><figcaption>Contratapa ES (referencia)</figcaption></figure>
+  </div>
+</section>
+
+<!-- 10. PENDIENTES -->
+<section>
+  <h2>10. Datos y decisiones pendientes</h2>
+  <table>
+    <tr><th style="width:36%">Tema</th><th>Qué hacer</th></tr>
+    <tr><td><span class="pend">Correcciones de severidad alta</span></td><td>Contratapa duplicada, prólogo, frase introductoria de las preguntas, notación de Réti–Tartakower y diccionario (sección 11). Recomendamos corregir y volver a subir el interior y la tapa a KDP antes de invertir en promoción.</td></tr>
+    <tr><td><span class="pend">Crédito de traducción</span></td><td>Agregarlo al libro y unificar el nombre con Amazon y con la edición en portugués.</td></tr>
+    <tr><td><span class="pend">Autora en la tapa</span></td><td>Agregar «Enriqueta Muñiz» en la tapa, y en el lomo si lo hay.</td></tr>
+    <tr><td><span class="pend">Edad en Amazon</span></td><td>Unificar en 5 a 12 años (hoy aparece también «4+»).</td></tr>
+    <tr><td><span class="pend">Ortografía EE. UU. o Reino Unido</span></td><td>Elegir una (sugerimos la de EE. UU., porque el canal principal es Amazon.com) y unificar el libro, la landing y la ficha.</td></tr>
+    <tr><td><span class="pend">Ebook, precio y reseñas</span></td><td>Decidir si hay edición Kindle; precio por mercado; reseñas reales.</td></tr>
+  </table>
+</section>
+
+<!-- 11. QA -->
+<section class="qa">
+  <h2>11. Observaciones editoriales sobre la edición en inglés</h2>
+  <p class="small">Revisión página por página de las 73 páginas y de la tapa y contratapa, comparando con el original en español. Las observaciones que dependen de ortografía, espaciado o signos se verificaron sobre la imagen de la página. El texto extraído del PDF «se come» letras de las ligaduras y de las fuentes decorativas: eso no se reportó. Las sugerencias de corrección están en inglés.</p>
+  <div class="sev"><div class="a"><b>15</b>Severidad alta</div><div class="m"><b>33</b>Severidad media</div><div class="b"><b>44</b>Severidad baja</div></div>
+  <div class="box alerta small">
+    <strong>Lo más importante</strong>
+    <ol style="margin:4pt 0 0">
+      <li><strong>Contratapa:</strong> el mismo texto aparece dos veces con dos traducciones distintas; además dice «inspired by» Enriqueta Muñiz, cuando es la autora.</li>
+      <li><strong>Prólogo (pp. 7–9):</strong> es una traducción literal y a menudo agramatical. Hay que retraducirlo completo.</li>
+      <li><strong>P. 10:</strong> falta la frase que presenta las preguntas (escolares de 7 a 13 años).</li>
+      <li><strong>Réti–Tartakower (pp. 50–52):</strong> «captured the black Pawn» (debe ser «white»), «Kc8 x d8» (debe ser Ke8xd8), «escape to the c8 square» (debe ser e8) y un signo «¿» del español.</li>
+      <li><strong>Diccionario:</strong> entradas duplicadas y pegadas («…can moveRank…»), orden alfabético roto, «Double Check» mal definido y la «y» del español en «g y h».</li>
+      <li><strong>Heredados del original:</strong> Kubbel (b8 frente a d8), «Lucena 1475», computadoras y valores de las piezas. El párrafo duplicado de la respuesta 7 sí está corregido en inglés.</li>
+      <li><strong>Título del capítulo 9, «Change of Life»:</strong> en inglés la expresión se asocia a la menopausia.</li>
+      <li><strong>En todo el libro:</strong> diálogos con guiones al estilo español, ortografía de EE. UU. y del Reino Unido mezcladas, y calcos («figure» por pieza, «angle» por esquina).</li>
+    </ol>
+  </div>
+<p>Fuente: <code>Originales/EN/INGLES.pdf</code> (73 págs.) + <code>PORTADA Y CONTRAPORTADA INGLES.pdf</code>. Se comparó con el PDF en español (74 págs.).</p>
+<p>Folios: en la edición inglesa el folio impreso coincide con la página del PDF (folio 16 = pág. 16 … folio 73 = pág. 73). Las págs. 1 a 13 no llevan folio.</p>
+<h3>11.1 Estructura y diferencias con la edición en español</h3>
+<h4>11.1.1 Mapa de páginas</h4>
+<table>
+<tr><th>Sección</th><th>ES (pág. PDF)</th><th>EN (pág. PDF)</th><th>Comentario</th></tr>
+<tr><td>Ilustración de apertura (peón)</td><td>1</td><td>1</td><td>Igual</td></tr>
+<tr><td>Créditos + QR</td><td>2</td><td>2</td><td>En EN no hay crédito de traductor (ver tabla)</td></tr>
+<tr><td>Portadilla + texto de presentación</td><td>3</td><td>5</td><td>Orden invertido con «Ajedrez en familia»</td></tr>
+<tr><td>«Ajedrez en familia» / «Family Chess»</td><td>5</td><td>3</td><td>Lema distinto (adaptado, no traducido)</td></tr>
+<tr><td>Blancas</td><td>4, 6</td><td>4, 6</td><td>—</td></tr>
+<tr><td>Prólogo / «Prologue»</td><td>7–9</td><td>7–9</td><td>Completo</td></tr>
+<tr><td>Blanca antes de las preguntas</td><td>10</td><td>—</td><td>Eliminada en EN</td></tr>
+<tr><td>10 preguntas / «10 Questions to a Grandmaster»</td><td>11–14</td><td>10–13</td><td><strong>Falta la frase introductoria</strong> (escolares de 7 a 13 años)</td></tr>
+<tr><td>Blanca + ilustración del árbol</td><td>15</td><td>14 (blanca) + 15 (árbol)</td><td>Se agrega una página en blanco</td></tr>
+<tr><td>Cuento (10 capítulos)</td><td>16–55 (40 págs.)</td><td>16–52 (37 págs.)</td><td>Composición más densa; <strong>no se perdió texto del relato</strong> (ver 1.3)</td></tr>
+<tr><td>FIN / THE END</td><td>56</td><td>53</td><td>—</td></tr>
+<tr><td>Blanca</td><td>—</td><td>54</td><td>Nueva</td></tr>
+<tr><td>Pequeño diccionario / «Mini Chess Dictionary»</td><td>57–68 (12 págs.)</td><td>55–67 (13 págs.)</td><td>+1 página por entradas duplicadas y agregadas</td></tr>
+<tr><td>Blanca</td><td>69</td><td>68</td><td>—</td></tr>
+<tr><td>¡Vamos a jugar! / «Let´s Play»</td><td>70–72</td><td>69–71</td><td>Las 14 actividades están completas</td></tr>
+<tr><td>Blanca</td><td>—</td><td>72</td><td>Nueva</td></tr>
+<tr><td>Soluciones / «Solutions»</td><td>73</td><td>73</td><td>Completas</td></tr>
+<tr><td>Blanca final</td><td>74</td><td>—</td><td>Eliminada</td></tr>
+</table>
+<p><strong>Por qué hay 73 páginas y no 74:</strong> el cuento ocupa 3 páginas menos (37 contra 40) porque la composición es más densa. Además se quitaron dos blancas (ES 10 y ES 74) y se agregaron tres (EN 14, 54 y 72). El diccionario suma una página: 74 − 3 − 2 + 3 + 1 = 73. <strong>La página de menos es una cuestión de maquetación y no implica que falte contenido del relato.</strong> Las faltas reales de contenido son las que se enumeran en 1.3.</p>
+<h4>11.1.2 Errores heredados del original: estado en inglés</h4>
+<table>
+<tr><th>Error del original en español</th><th>Estado en EN</th></tr>
+<tr><td>(a) Respuesta 7 de Panno con el primer párrafo duplicado (ES pág. 13)</td><td><strong>Corregido.</strong> En EN pág. 12 el párrafo aparece una sola vez</td></tr>
+<tr><td>(b) Estudio de Kubbel: el texto dice caballo en b8; la tabla dice «Cd8–c6»</td><td><strong>Persiste.</strong> El texto (págs. 41 y 42) dice b8; la tabla dice «1. Nd8 - c6» y el diagrama inicial muestra el caballo en <strong>d8</strong> (verificado en la imagen)</td></tr>
+<tr><td>(c) «Posición de Lucena 1475»</td><td><strong>Persiste:</strong> «Lucena Position 1475» (pág. 40)</td></tr>
+<tr><td>(d) Las computadoras todavía no pueden ganar a los grandes maestros</td><td><strong>Persiste</strong> en las págs. 11 (P4), 27 y 57 (diccionario, «Chess computer»). En la P4 la traducción incluso quitó «todavía», con lo que la afirmación queda como intemporal</td></tr>
+<tr><td>(e) Valores D 10, T 5½, A 3½</td><td><strong>Persiste</strong> en las págs. 31, 55, 61 y 65</td></tr>
+<tr><td>(f) Erratas «se halla desplazado» y «está regla»</td><td><strong>Corregidas por la traducción.</strong> «Without moving a Pawn» y «This rule». Además, la regla de las 50 jugadas pasó a ser la de las <strong>75 jugadas</strong> con tablas automáticas, que es correcta según el reglamento FIDE vigente</td></tr>
+<tr><td>«Dios <strong>griego</strong> de la guerra, Marte»</td><td>Corregido de hecho: el texto en inglés dice «the god of war, Mars»</td></tr>
+</table>
+<h4>11.1.3 Contenido faltante, agregado o alterado respecto del español</h4>
+<ul>
+<li><strong>Falta:</strong> la frase introductoria de las 10 preguntas: «Estas diez preguntas fueron seleccionadas entre las propuestas por escolares interesados en el ajedrez, de edades comprendidas entre los siete y los trece años» (EN pág. 10, verificado en la imagen). Es un dato valioso para marketing.</li>
+<li><strong>Falta:</strong> la entrada «Federación» del diccionario. «Escaque» desapareció (es aceptable, porque es un término solo del español).</li>
+<li><strong>Falta:</strong> en la P9 se omite «construyendo un auténtico cuadro mágico matemático». En la actividad 14 se omite «Señala el recorrido posible».</li>
+<li><strong>Falta:</strong> en la pág. 17 se omite «y los ingleses “obispos”». Es una omisión razonable, porque en inglés la explicación sería redundante.</li>
+<li><strong>Agregado:</strong> en la pág. 24, «But perhaps it is older: it is possible that the Greek that attacked the city of Troy played it.» Esta frase no existe en el español.</li>
+<li><strong>Agregado:</strong> en las págs. 26 y 57, la afirmación de que <em>ach-chitrendj</em> es «very similar to … “chess” in English». Es falsa.</li>
+<li><strong>Agregado:</strong> las entradas «Diagonal», «Line» y una entrada «Rank» redactada con un estilo distinto (piezas en minúscula, tono de glosario técnico), además de la subdivisión de «World Championship», «ELO points» y «Artistic Endgame».</li>
+<li><strong>Alterado:</strong> «escaques» y «trebejos» (pág. 24) pasaron a «squares» y «chessmen», con lo que se pierde la gracia de las «palabras nuevas».</li>
+<li><strong>Alterado:</strong> el lema de «Family Chess» (pág. 3) es otro texto, no una traducción.</li>
+<li>El resto del relato, las 10 respuestas, las tablas de jugadas, las 14 actividades y las 14 soluciones están completos.</li>
+</ul>
+<h3>11.2 Observaciones editoriales</h3>
+<p>Leyenda de la columna «Verificado en imagen»:</p>
+<ul>
+<li><strong>Sí:</strong> comprobado sobre la página renderizada, a 800–1100 px o en la miniatura legible.</li>
+<li><strong>No:</strong> hallazgo de contenido tomado del texto extraído, legible y sin artefactos. No depende de la ortografía y no se renderizó esa página.</li>
+</ul>
+<table>
+<tr><th>Pág.</th><th>Severidad</th><th>Tipo</th><th>Observación (texto en inglés)</th><th>Sugerencia (inglés corregido)</th><th>Verificado en imagen</th></tr>
+<tr><td>Contratapa</td><td>Alta</td><td>Portada</td><td>El recuadro violeta contiene <strong>el mismo párrafo dos veces</strong>, en dos traducciones distintas: «THE EDUCATION of young people is essential to building a solid and constantly growing society…» y «Educating the youth is key to building a strong and ever-growing society…».</td><td>Dejar una sola versión (la segunda es más natural), por ejemplo: «Educating young people is key to building a strong, ever-growing society. Chess is an incredible tool for intellectual development and integration, and it teaches the importance of decision-making…»</td><td>Sí</td></tr>
+<tr><td>Contratapa</td><td>Media</td><td>Traducción</td><td>«without omitting the recited paradigm of equal opportunities» (calco de «sin omitir el recitado paradigma…»).</td><td>«without losing sight of the principle of equal opportunities»</td><td>Sí</td></tr>
+<tr><td>Contratapa</td><td>Media</td><td>Portada</td><td>«This book, inspired by journalist and writer Enriqueta Muñiz…» / «Inspired by journalist and writer Enriqueta Muñiz, this book…». Da a entender que la autora no escribió el libro.</td><td>«Written by journalist and writer Enriqueta Muñiz, this book…»</td><td>Sí</td></tr>
+<tr><td>Contratapa</td><td>Baja</td><td>Traducción</td><td>La cita de Borges aparece en dos versiones: «a web of dreams and agonies» y «a tapestry of dreams and agonies». Al eliminar el duplicado conviene fijar una sola y comprobar la fuente.</td><td>Una sola versión, por ejemplo: «Borges once said that life is woven of dreams and agonies…»</td><td>Sí</td></tr>
+<tr><td>Tapa</td><td>Media</td><td>Portada</td><td>La tapa <strong>no muestra el nombre de la autora</strong>: solo «Foreword and 10 Answers by Grandmaster Oscar Panno» e «Illustrations by Mariano Prato».</td><td>Agregar «Enriqueta Muñiz» en la tapa (y en el lomo, si lo hay).</td><td>Sí</td></tr>
+<tr><td>Tapa / contratapa</td><td>Baja</td><td>Portada</td><td>No hay ISBN ni código de barras, ni franja de edad, ni categoría. Son datos habituales en una edición impresa para el mercado anglófono.</td><td>Agregar ISBN/código de barras y la edad unificada en todas las ediciones: «Ages 5–12».</td><td>Sí</td></tr>
+<tr><td>Tapa, 2, 5</td><td>Baja</td><td>Coherencia</td><td>«THE AMAZING ADVENTURES / Of a Chess Pawn»: la «O» mayúscula de «Of» solo se justifica por el corte de línea. En los créditos y metadatos debe ir en <em>title case</em>.</td><td>«The Amazing Adventures of a Chess Pawn»</td><td>Sí</td></tr>
+<tr><td>2</td><td>Media</td><td>Portada</td><td>Los créditos no incluyen al <strong>traductor</strong>, ni datos de copyright, edición, año o ISBN.</td><td>Agregar «Translated from the Spanish by …», «© [año] …», «First English edition», ISBN.</td><td>Sí</td></tr>
+<tr><td>2</td><td>Baja</td><td>Portada</td><td>«Graphic Design: David Padilla» (en español, «Diseño Gráfico y diagramación»). «Amazon.com OSCAR PANNO» no es una dirección web. Formato de URL desparejo: «www.teachess.com» frente a «https://school.teachess.com».</td><td>«Graphic Design and Layout: David Padilla»; «Search “Oscar Panno” on Amazon»; unificar en «teachess.com» y «school.teachess.com».</td><td>Sí</td></tr>
+<tr><td>5, 7, 9, 55</td><td>Media</td><td>Coherencia</td><td>Nombres desparejos de las secciones: «Foreword» (tapa y pág. 5) frente a «Prologue» (pág. 7); el diccionario se llama «A brief dictionary» (pág. 5), «Mini Dictionary of Chess» (pág. 9) y «Mini Chess Dictionary» (pág. 55).</td><td>Usar «Foreword» y «Mini Chess Dictionary» en todo el libro.</td><td>Sí</td></tr>
+<tr><td>5–13</td><td>Baja</td><td>Ortotipografía</td><td>Las páginas del prólogo y de las 10 preguntas no llevan folio (la numeración arranca en la pág. 16). Conviene confirmar si el original en español hace lo mismo.</td><td>Foliar, o numerar en romanos el preliminar.</td><td>Sí (miniaturas)</td></tr>
+<tr><td>7–9</td><td><strong>Alta</strong></td><td>Traducción</td><td><strong>El prólogo es una traducción literal y a menudo agramatical.</strong> Ejemplos: «Making some comments in advance on the story to be read as follows may be driven in a way to some indiscretion by anticipating details…»; «Seen Chess at the very beginning as a fight between enemy troops, … turns out chess as a useful tool…»; «it has been incorporated into the cultural patrimony»; «since it may be drawn up the hypothetical personalities of the pieces»; «It has been pointed out the scarce value of a chess Pawn»; «it is because of their configuration what the possibilities of other pieces are»; «the purpose of divulgation»; «the basics knowledge».</td><td><strong>Retraducir el prólogo completo.</strong> Ejemplo de la primera frase: «It is not easy to say something about a story the reader is about to read without giving away details that will be revealed in due course. With chess, however, which almost everyone knows to some extent, it is easier, because we can comment on some of its most striking features.»</td><td>Sí (págs. 7 y 8)</td></tr>
+<tr><td>8</td><td>Baja</td><td>Ortotipografía</td><td>«François Andrè Philidor» (acento grave); «“Soul”of Chess» (falta un espacio); cita de Napoleón con comillas mezcladas y sin punto final: «"Every soldier carries a marshal's baton in his knapsack”»; «Despite of that»; sangría excesiva en el último párrafo.</td><td>«François André Philidor»; «the “soul” of chess»; «“Every soldier carries a marshal's baton in his knapsack.”»; «Despite that».</td><td>Sí</td></tr>
+<tr><td>8</td><td>Baja</td><td>Traducción</td><td>«according to one of the earliest Grandmasters, … Philidor»: en el siglo XVIII no existía el título de GM (en español dice «uno de los grandes maestros antiguos»).</td><td>«according to one of the great masters of the past, …»</td><td>Sí</td></tr>
+<tr><td>10</td><td><strong>Alta</strong></td><td>Coherencia (contenido faltante)</td><td>Falta la frase introductoria de la sección: en español, «Estas diez preguntas fueron seleccionadas entre las propuestas por escolares … de entre siete y trece años». El inglés pasa directamente a la pregunta 1.</td><td>Agregar bajo el título: «These ten questions were chosen from those sent in by schoolchildren aged seven to thirteen who are interested in chess.»</td><td>Sí</td></tr>
+<tr><td>10</td><td>Media</td><td>Traducción</td><td>P2: «Despite players who learned to play Chess not being so young, it is better, as learning a language, to do so while being a child.» P3: «Of course, they do. If they devote themselves with the same interest.» (la segunda oración es un fragmento).</td><td>P2: «Although some great players learned when they were older, it is always better, as with languages, to start young.» P3: «Of course they do, if they devote themselves to it with the same interest.»</td><td>Sí</td></tr>
+<tr><td>11</td><td><strong>Alta</strong></td><td>Heredado del original (d)</td><td>P4: «Nowadays there exist programs for all levels… but the capacity of the human mind and its concepts are superior to the massive analysis of all the possibilities that a computer makes.» Es falso desde 1997 (Deep Blue–Kasparov), y la traducción quitó «todavía».</td><td>Actualizar con el autor o los herederos, o agregar una nota del editor: «Today, computer programs play better than any human champion, but playing against a friend is still the best way to learn and have fun.»</td><td>Sí</td></tr>
+<tr><td>11</td><td>Baja</td><td>Traducción</td><td>P4: «Although it is better to play against a friend so that each of them may learn…» (fragmento). P5: «Intelligence is something very mysterious as regards to how the mind functions». P6: «In the end of the game the King…»</td><td>«However, it is better to play against a friend, so that each of you can learn from your own mistakes, something the machine does not do.» / «Intelligence is a great mystery related to how the mind works.» / «In the endgame, the King…»</td><td>Sí</td></tr>
+<tr><td>12</td><td>Baja</td><td>Traducción</td><td>P7: «Opening the field is needed to him since having a Rook surrounded by pieces is like having a war tank in a storehouse.» P8: «the contrary Bishop»; «squares that he cannot even step in».</td><td>«But it needs open lines: a Rook hemmed in by pieces is like a tank locked in a shed.» / «the opposing Bishop» / «squares he can never step on».</td><td>No</td></tr>
+<tr><td>13</td><td>Media</td><td>Traducción</td><td>P9: «turning himself in the first one in demonstrating that surprising fact». P10: «comprehend that the rival wins because he or she is better than us. Although this is not irreversible…». «Irreparable» se tradujo como «irreversible» y se invierte el sentido; además, el español dice «porque jugó mejor», no «porque es mejor».</td><td>P9: «…and he was the first to prove this surprising fact.» P10: «…and to accept that the opponent won because they played better. But a defeat is not the end: it can be the start of a path towards improvement.»</td><td>No</td></tr>
+<tr><td>16</td><td>Media</td><td>Traducción</td><td>Primera frase del relato: «I was born from a piece of a walnut-tree, as far as I knew some time later I vaguely see myself handled by some soft and warm clamps who afterwards I became acquainted with: the human fingers.» (mezcla de tiempos verbales y «clamps»).</td><td>«I was born from a piece of walnut wood, as I found out later. Then I vaguely remember being held by soft, warm pincers that I would later know very well: human fingers.»</td><td>Sí (miniatura)</td></tr>
+<tr><td>17</td><td>Baja</td><td>Traducción</td><td>«I name him Brown Streak.» (tiempo verbal); «The French call them “buffoons” or “madman”» (singular); «Such a surprise seeing us with other black pieces.»</td><td>«I named him Brown Streak.» / «“buffoons” or “madmen”» / «Imagine my surprise when other pieces, exactly like us but black, tumbled into the box with us.»</td><td>No</td></tr>
+<tr><td>18</td><td>Baja</td><td>Traducción</td><td>«The whole surface was squared in black and white. I knew later that each square was simply called square.»; «There were 64 squares distributed in eight rows of eight squares» (sin punto final); «rolling on the Table» (mayúscula indebida).</td><td>«The whole surface was covered with small black and white squares, which, as I learned later, are simply called squares.» / «…eight rows of eight.» / «table».</td><td>Sí (miniatura)</td></tr>
+<tr><td>19</td><td>Baja</td><td>Traducción</td><td>«The first move always is of white pieces.»</td><td>«White always moves first.»</td><td>No</td></tr>
+<tr><td>20</td><td>Media</td><td>Terminología / reglas</td><td>«in that case they may advance one or two times as they want» (debe decir casillas, no «veces»). «Pawns only move forward, never move back. They could do so in case they are in front of an enemy piece on the diagonal square…» es ambiguo: parece decir que los peones pueden retroceder.</td><td>«…they may advance one or two squares, as they wish.» / «Pawns only move forward, never back. The only time they may move diagonally is to capture an enemy piece standing on a square diagonally in front of them.»</td><td>Sí</td></tr>
+<tr><td>21</td><td>Baja</td><td>Traducción</td><td>«are in risk of being defeated».</td><td>«are at risk of being defeated».</td><td>No</td></tr>
+<tr><td>22</td><td>Media</td><td>Terminología / ortotipografía</td><td>Doble negación: «neither the King nor the Rook mustn't have been moved previously». Caracteres de diéresis espurios: «going¨to castle¨». «As far as he finds the occasion…». «castling on the short side / long side» (en inglés se dice <em>kingside/queenside castling</em>, o <em>short/long castling</em>). Falta la condición «el rey no puede estar en jaque» (heredado; el diccionario sí la incluye).</td><td>«…provided that neither the King nor the Rook has moved before; that there is no piece between the King and the Rook he is going to castle with; that the King is not in check; and that…» / «As soon as he gets the chance…» / «castling kingside (short castling)» y «castling queenside (long castling)».</td><td>Sí</td></tr>
+<tr><td>24</td><td>Media</td><td>Traducción</td><td>«The master spoke of “squares” and he called the pieces “chessmen”». En español, «escaques» y «trebejos» son palabras nuevas para el peón; en inglés, «squares» ya la conocía (pág. 18), así que se pierde el sentido.</td><td>Adaptar con términos antiguos: «The master called the board “the chequers” and the pieces “chessmen”, or simply “men”.»</td><td>Sí</td></tr>
+<tr><td>24</td><td>Baja</td><td>Coherencia</td><td>Título «Strange Tales» (plural; en español, «Historia curiosa»). Frase agregada que no está en el original: «it is possible that the Greek that attacked the city of Troy played it».</td><td>«A Curious Story». Eliminar la frase agregada o corregirla: «the Greeks who besieged Troy».</td><td>Sí</td></tr>
+<tr><td>24, 57</td><td>Baja</td><td>Heredado del original</td><td>«the game existed in India five thousand years ago» / «probably created in India 5000 years ago». Los historiadores lo datan hacia el siglo VI d. C.</td><td>«…more than fifteen hundred years ago».</td><td>Sí</td></tr>
+<tr><td>25</td><td>Baja</td><td>Traducción</td><td>«Sissa asked the King a grain of wheat…»; «The King» aparece sin introducir (antes se hablaba de un <em>prince</em>).</td><td>«Sissa asked the King for one grain of wheat…»; «The prince's father, the King, …»</td><td>No</td></tr>
+<tr><td>26, 57</td><td>Media</td><td>Traducción</td><td>«ach-chitrendj, very similar to “ajedrez” in Spanish and “chess” in English» y «from where the Spanish term “ajedrez” derives and “échecs”, check, in French and “chess” in English». «Chess» no viene de <em>ach-chitrendj</em>.</td><td>«…which sounds very similar to the Spanish word “ajedrez”. The English word “chess” comes instead from the Persian <em>shah</em> (king), through the Old French <em>esches</em>.»</td><td>Sí (pág. 57)</td></tr>
+<tr><td>26</td><td><strong>Alta</strong></td><td>Traducción</td><td>«So far away in time, the Spanish Ruy López wrote the first great Chess describing all the rules of the game.» Falta el sustantivo. Además, se hereda el dato de que fue «el primero» (Lucena publicó en 1497 y Ruy López en 1561).</td><td>«In those distant times, the Spaniard Ruy López wrote one of the first great chess treatises, describing all the rules of the game.»</td><td>Sí</td></tr>
+<tr><td>27</td><td><strong>Alta</strong></td><td>Heredado del original (d)</td><td>«Nevertheless masters cannot be beaten since the human mind surpasses computers in intuition and thinking abilities.»</td><td>«Today computers play better than any human champion, but chess remains a deeply human art…» (o una nota del editor)</td><td>Sí</td></tr>
+<tr><td>27</td><td>Baja</td><td>Traducción</td><td>«Louis, the fat» (dos veces); «an automata chess player»; «That is why chess is related to mathematics as well called "science game"»; «Such many things I heard…».</td><td>«Louis the Fat» / «a chess-playing automaton» / «That is why chess is linked to mathematics and is sometimes called a “science game”.» / «So many things I heard…»</td><td>Sí</td></tr>
+<tr><td>28</td><td>Baja</td><td>Ortotipografía</td><td>«EVERYDAY Small Fingers took us out…»; «like in naval combat»; «The eight horizontal squares are designed by the letters…»</td><td>«EVERY DAY…» / «as in the game Battleship» / «designated by».</td><td>Sí</td></tr>
+<tr><td>29</td><td>Baja</td><td>Terminología</td><td>«“the Spanish” or “the Scottish”» (el diccionario, pág. 64, dice «the Scotch»); «in front of a jump Knight»; «in order to win in all boards».</td><td>«the Spanish (Ruy Lopez) or the Scotch Game» / «a jumping Knight» / «on all boards».</td><td>No</td></tr>
+<tr><td>30</td><td>Media</td><td>Traducción</td><td>«It did not use the black and white pieces to talk to each other and much less to a Pawn. As furious the Knight was that he fiercely neighed to me and said:»</td><td>«Black pieces didn't usually talk to white ones, let alone to a Pawn, but the Knight was so furious that he neighed angrily:»</td><td>No</td></tr>
+<tr><td>31, 55, 61, 65</td><td>Media</td><td>Heredado del original (e)</td><td>Valores: «the Queen, ten points; a Bishop, three points and a half; a Knight, three; a Rook, five and a half». Difieren de la escala habitual en inglés (9/5/3/3/1).</td><td>Agregar una nota: «Many books today use a simpler scale: Queen 9, Rook 5, Bishop 3, Knight 3, Pawn 1.» O unificar la escala, con el visto bueno editorial.</td><td>Sí</td></tr>
+<tr><td>31</td><td>Baja</td><td>Traducción</td><td>«through the rows and lines» (en otros lugares se dice «files and rows»); «And it is not the same to have a board full of pieces than as an empty one- added the Rooks that always used to talk in duo—».</td><td>«along the ranks and files» / «“A full board is not the same as an empty one,” added the Rooks, who always spoke in unison.»</td><td>No</td></tr>
+<tr><td>32</td><td>Media</td><td>Ortotipografía / traducción</td><td>«until players shaked hands»; «the player's time had runned out»; «long waitings»; «had two spheres»; «The game was played as slowly as with unrelenting tenacity»; «towards the 7 or 8 ranks».</td><td>«shook hands» / «had run out» / «long waits» / «had two faces (dials)» / «The game moved very slowly, but with relentless tenacity» / «towards the 7th and 8th ranks».</td><td>Sí</td></tr>
+<tr><td>33</td><td>Baja</td><td>Traducción</td><td>«I will never forget the happiness with the word “promotion!”, in this case “queening”, pronounced when I arrived…»; «in case digital clocks were being used to watch numbers changing».</td><td>«I will never forget how happily someone cried “Promotion!”, or rather “Queening!”, when I reached the end of the board.»</td><td>No</td></tr>
+<tr><td>34</td><td>Media</td><td>Terminología</td><td>«that double check that the black Knight gave me and the King». En inglés, <em>double check</em> es un jaque dado por dos piezas a la vez; aquí se trata de una <strong>horquilla</strong> (<em>fork</em>).</td><td>«that fork the black Knight gave the King and me»</td><td>No</td></tr>
+<tr><td>35</td><td>Media</td><td>Traducción</td><td>«Such a good player needed to manage without her.» Se invierte el sentido del español («Muy bueno tiene que ser un jugador para arreglárselas sin ella»). También «she fights like a lion».</td><td>«A player has to be very good to manage without her.» / «she fights like a lioness».</td><td>Sí (miniatura)</td></tr>
+<tr><td>36</td><td>Baja</td><td>Traducción</td><td>«But sometimes they look quiet like Bishops (by the Englishmen)…»</td><td>«But sometimes they are as calm as bishops (which is what the English call them)…»</td><td>No</td></tr>
+<tr><td>37</td><td>Media</td><td>Notación</td><td>«and if this check is a checkmate with two “plus signs”(+ (+) .» (signos rotos). El texto anuncia «I write the moves here “professionally”», pero no se imprime ninguna lista de jugadas del Mate del Pastor ni del Mate del Loco (solo diagramas). Lo segundo es heredado.</td><td>«…with two plus signs (++).» Agregar: Scholar's Mate «1. e2-e4 e7-e5 2. Bf1-c4 Nb8-c6 3. Qd1-f3 Nc6-d4 4. Qf3xf7++»; Fool's Mate «1. f2-f3 e7-e5 2. g2-g4 Qd8-h4++» (coinciden con los diagramas).</td><td>Sí</td></tr>
+<tr><td>37</td><td>Baja</td><td>Traducción</td><td>«That time Black ones win.»; «the King's Knight's white Pawn jumps two squares»; «defenders that drown him»; «fulminating checkmate».</td><td>«This time Black wins.» / «…advances two squares» / «that smother him» / «lightning-fast checkmate».</td><td>Sí</td></tr>
+<tr><td>38</td><td>Baja</td><td>Traducción</td><td>«these disgusting surprises»; «due to those things of war»; «so close to be promoted»; «“artistic endgames”» (en inglés el término es <em>endgame study</em>).</td><td>«these nasty surprises» / «as the fortunes of war would have it» / «so close to being promoted» / «“artistic endgames” (endgame studies)».</td><td>No</td></tr>
+<tr><td>40</td><td>Media</td><td>Heredado del original (c)</td><td>«Lucena Position 1475». El tratado de Lucena es de c. 1497, y la posición ni siquiera figura en él (la publicó Salvio en 1634). Además, en la línea impresa, después de 1. Re5 Kd6 2. Kf7 el rey negro podría capturar la torre de e5 (2…Kxe5): la línea no es la defensa óptima.</td><td>«Lucena Position (named after Luis Ramírez de Lucena, c. 1497)». Revisar la línea con un asesor de ajedrez o reemplazarla por la maniobra estándar de «construir el puente».</td><td>Sí</td></tr>
+<tr><td>41–43</td><td><strong>Alta</strong></td><td>Heredado del original (b)</td><td>El texto dice «a Knight that was placed on the b8 square» (pág. 41) y «carrying our Knight from b8 to c6» (pág. 42). En cambio, el diagrama inicial muestra el caballo en <strong>d8</strong> y la tabla dice «1. Nd8 - c6».</td><td>Unificar. Como el diagrama y la tabla coinciden (d8), cambiar el texto: «a Knight that was placed on the d8 square» y «from d8 to c6».</td><td>Sí</td></tr>
+<tr><td>41</td><td>Baja</td><td>Ortotipografía</td><td>«Kubbell was the author» (el español dice «Kubbel», que es lo correcto: Leonid Kubbel). «That is a very well-known problem that won an award…» (es un estudio).</td><td>«Kubbel» / «a very well-known study that won a prize in 1922».</td><td>Sí</td></tr>
+<tr><td>43</td><td>Baja</td><td>Coherencia</td><td>«it was being waited for by Streak» (nombre truncado); «as if he had listened to me».</td><td>«Brown Streak was waiting for him» / «as if he had heard me».</td><td>Sí</td></tr>
+<tr><td>44</td><td>Baja</td><td>Traducción</td><td>«in honor of the french player» (minúscula); «on the left angle of the board», «on the right upper angle»; «a nice Philidor checkmate… who imagined it two centuries ago» (el mate es anterior a Philidor; heredado).</td><td>«in honour of the French player» / «in the left-hand corner», «in the top right-hand corner».</td><td>No</td></tr>
+<tr><td>46</td><td>Media</td><td>Traducción</td><td>Título del capítulo: «Change of Life». En inglés, <em>the change of life</em> es el modismo que designa la <strong>menopausia</strong>.</td><td>«A New Life» o «My Life Changes».</td><td>Sí</td></tr>
+<tr><td>46, 50</td><td>Media</td><td>Ortotipografía</td><td>Nombres de ajedrecistas: «Korchoi» (el español dice Korchnoi, que es lo correcto), «Guimar» (el español dice Guimard, que es lo correcto), «Nimzowich», «Botwinnik», «Petrosián», «Reti» (pág. 50). También «the Russian Alekhine and Korchoi» y «the chess international grandmasters».</td><td>«Korchnoi», «Guimard», «Nimzowitsch», «Botvinnik», «Petrosian», «Réti»; «the Russians Alekhine and Korchnoi»; «the international chess grandmasters».</td><td>Sí</td></tr>
+<tr><td>47</td><td>Baja</td><td>Ortotipografía</td><td>«my brothers the Pawns´ despair» (acento agudo en lugar de apóstrofo); «the black pieces satisfaction» (falta el apóstrofo); «I died of impatience».</td><td>«the Pawns' despair» / «the black pieces' satisfaction» / «I was dying of impatience».</td><td>Sí</td></tr>
+<tr><td>48</td><td>Baja</td><td>Ortotipografía</td><td>«the master's names» (deberían ser los nombres de los maestros); «I instinctively sled down»; «that fool boy»; «I just needed a black Pawn!”.» (doble puntuación).</td><td>«the masters' names» / «slid» / «that silly boy» / «…a black Pawn!”»</td><td>Sí</td></tr>
+<tr><td>49</td><td>Baja</td><td>Traducción</td><td>«But it was not our turn, that one of the black pieces to begin the game anymore»; «Those fool white Pawns».</td><td>«But now it was no longer our turn to start: as Black, we had to wait for a white Pawn to move first.» / «Those foolish white Pawns».</td><td>No</td></tr>
+<tr><td>50</td><td><strong>Alta</strong></td><td>Notación / traducción</td><td>«And so, I moved diagonally and captured the <strong>black</strong> Pawn: d5 x e4.» El narrador ya es negro y captura un peón <strong>blanco</strong> (en español, «capturé al peón blanco»).</td><td>«…and captured the white Pawn: d5 x e4.»</td><td>Sí</td></tr>
+<tr><td>50</td><td>Baja</td><td>Traducción</td><td>«(notice that I said “game” and no “battle”)»; «a brief game but worthy to remember»; «between grandmaster Reti (white pieces) against Tartakower»; oración incompleta: «Before continuing with the explanation of this game that … is very popular … . I want to tell my readers…».</td><td>«and not “battle”» / «worth remembering» / «between Réti (White) and Tartakower» / unir las dos oraciones: «…Tartakower, I want to remind my readers…».</td><td>Sí</td></tr>
+<tr><td>52</td><td><strong>Alta</strong></td><td>Ortotipografía</td><td>«¿The white Queen, with astonishing courage, checked the black King, coming up next to him!»: quedó el signo de apertura del español.</td><td>«The white Queen, with astonishing courage, checked the black King by stepping right next to him! Qd3 – d8+.»</td><td>Sí</td></tr>
+<tr><td>52</td><td><strong>Alta</strong></td><td>Notación</td><td>«the Queen was captured by the black King: <strong>Kc8 x d8</strong>». El rey negro está en <strong>e8</strong> (así lo dice el español, «Re8 x d8», y así lo muestra el diagrama).</td><td>«Ke8 x d8»</td><td>Sí</td></tr>
+<tr><td>52</td><td><strong>Alta</strong></td><td>Notación</td><td>«If the black King had tried to escape to the <strong>c8</strong> square, the white Rook would have climbed to d8…». En c8 está el alfil negro; la alternativa real es <strong>e8</strong> (así lo dice el español).</td><td>«…to escape to the e8 square…»</td><td>Sí</td></tr>
+<tr><td>51, 63</td><td>Baja</td><td>Notación</td><td>El enroque se escribe con ceros: «0-0-0», «0-0». La norma FIDE y la práctica en inglés usan la letra O: «O-O-O».</td><td>«O-O-O» y «O-O» (opcional, por coherencia con la norma).</td><td>Sí (pág. 63)</td></tr>
+<tr><td>Todo el libro</td><td>Media</td><td>Ortotipografía</td><td>Diálogos con guiones al estilo español y sin uniformidad: «- They are the King and his Queen- one of my neighbours told me», «-That's true - the white Rook said proudly.-», «-Now we only need…», «– he replied». En inglés lo normal son las comillas.</td><td>Convertir todos los diálogos a comillas: «“They are the King and his Queen,” one of my neighbours told me.»</td><td>Sí (págs. 22, 40, 41, 43)</td></tr>
+<tr><td>Todo el libro</td><td>Media</td><td>Ortotipografía</td><td>Ortografía británica y estadounidense mezcladas: <em>colour</em> (5) / <em>color</em> (12); <em>defence</em> (6) / <em>defense</em> (5); <em>centre</em> / <em>center</em>; <em>realised</em> / <em>realized</em>; <em>analysed</em> / <em>analyze</em>; <em>favourite</em> / <em>favorable</em>; <em>marvellous</em> (págs. 38 y 50) / <em>marvelous</em> (pág. 52); <em>honor</em>; <em>meters</em>; <em>neighbourhood</em>; <em>manoeuvre</em>.</td><td>Elegir una norma (la estadounidense, si el canal principal es Amazon.com) y unificar.</td><td>Sí (muestras en págs. 10, 22, 50, 52, 58; recuento sobre el texto)</td></tr>
+<tr><td>Todo el libro</td><td>Baja</td><td>Coherencia</td><td>Mayúsculas irregulares: «a Chess set», «the practice of Chess», «the Chess World», «Black ones», pero «the black bishop» (pág. 36) y «the king/queen», «a black pawn» (actividades). Alternancia «chess-player» / «chess player».</td><td>Criterio único: piezas con mayúscula solo como personajes, <em>chess</em> siempre en minúscula y «chess player» sin guion.</td><td>Sí</td></tr>
+<tr><td>Todo el libro</td><td>Media</td><td>Terminología</td><td>«figure(s)» por «piece(s)» (calco de «figura»): págs. 8, 16, 31, 35, 41, 55, 61, 64, 65. «angle» por «corner»: págs. 44, 56, 65, 66. «rows/lines» por «ranks/files»: pág. 31.</td><td>«piece(s)», «corner», «ranks and files».</td><td>Sí (págs. 41, 55, 61, 64)</td></tr>
+<tr><td>55</td><td>Baja</td><td>Diccionario</td><td>«Bishop»: «derives from the Arab term fil», «while the German point out», «court-men», «miter».</td><td>«the Arabic word <em>fil</em>» / «the Germans» / «courtiers» / «mitre» (si se adopta la norma británica).</td><td>Sí</td></tr>
+<tr><td>55</td><td>Baja</td><td>Terminología</td><td>«Adjourned Game»: «after an agreed section of play»; «this is called the “adjourned move “»; «The game is played again».</td><td>«after an agreed playing session»; «the “sealed move”»; «The game is resumed».</td><td>Sí</td></tr>
+<tr><td>56</td><td>Media</td><td>Diccionario</td><td>«Board»: «the inferior right angle square… must be a white square». «Castle»: «neither the King nor the Rook should have not moved» (doble negación); el lema debería ser «Castling».</td><td>«the right-hand corner square nearest each player must be a light square» / «neither the King nor the Rook may have moved» / lema «Castling».</td><td>No</td></tr>
+<tr><td>56–62</td><td>Media</td><td>Diccionario</td><td><strong>Orden alfabético roto:</strong> «World Championship» aparece bajo la C; «Chess computer» va antes de «Chess»; «To capture» está al final, bajo la T (debería ser «Capture», bajo la C). Hay dos lemas idénticos «Exchange» (pág. 60) y dos «Move» (pág. 62). Coexisten «Rank» y «Row» con el mismo concepto.</td><td>Reordenar; renombrar «Exchange (material)» y «Exchange, the (Rook for minor piece)», «Move (pair of moves)» y «Move (single move / touch-move rule)»; fusionar «Row» en «Rank».</td><td>Sí (págs. 57 y 60; el resto en miniaturas)</td></tr>
+<tr><td>57</td><td><strong>Alta</strong></td><td>Terminología</td><td>«Double Check: Double Check: it is produced when a piece simultaneously attacks the King and another figure…» (rótulo repetido). Lo que se define es una <strong>horquilla con jaque</strong>; en inglés, <em>double check</em> es el jaque de dos piezas simultáneas. «Double and Discovered Attack: is the particular case in which the piece that has moved also attacks the King» (esto es justamente el <em>double check</em>). «Checkmate: … no pieces cannot intervene» (doble negación).</td><td>«Fork: a single piece attacks two enemy pieces at once (for example, the King and another piece).» / «Double check: the piece that moves gives check and also uncovers a check from another piece, so the King is attacked by two pieces at once.» / «…and no piece can block the attack».</td><td>Sí</td></tr>
+<tr><td>57</td><td><strong>Alta</strong></td><td>Heredado del original (d)</td><td>«Chess computer: … they cannot equalize the intuition and capacity of concept of the human mind and especially of a chess master».</td><td>«Today's chess programs are stronger than any human player and are widely used for training and analysis, and as databases of games and openings.»</td><td>Sí</td></tr>
+<tr><td>57</td><td>Baja</td><td>Diccionario</td><td>«Chess»: «“échecs”, check, in French» (el inciso queda incomprensible).</td><td>Ver la fila de las págs. 26 y 57: «(French <em>échecs</em>, English <em>chess</em>, both from the Persian <em>shah</em>)».</td><td>Sí</td></tr>
+<tr><td>58–59</td><td><strong>Alta</strong></td><td>Diccionario</td><td><strong>Entradas duplicadas y fusionadas:</strong> «Defense» aparece dos veces en la pág. 58; «Diagonal» aparece dos veces (págs. 58 y 59), y en ambas el texto de «Rank» quedó pegado sin separación («…along which a queen or bishop can moveRankA row of the chessboard…»). «Rank» vuelve a aparecer en la pág. 65.</td><td>Eliminar los duplicados de «Defense» y «Diagonal», cortar «Rank» y dejarla solo bajo la R.</td><td>Sí</td></tr>
+<tr><td>58</td><td>Media</td><td>Diccionario</td><td>«Clock»: «a special clock with two spheres», «pushes one of the bottoms of the clock» («bottoms» en lugar de <em>buttons</em>), «the hand of his or her sphere».</td><td>«a special clock with two faces… presses his or her button on the clock: his or her clock stops and the opponent's starts».</td><td>Sí</td></tr>
+<tr><td>58</td><td>Baja</td><td>Terminología</td><td>«Defense»: «Caro Kann», «Orthodox».</td><td>«Caro-Kann», «the Orthodox Defence (Queen's Gambit Declined)».</td><td>Sí</td></tr>
+<tr><td>59</td><td>Baja</td><td>Diccionario</td><td>«Diagram»: «in the inferior part… in its superior», «mural boards». «ELO»: Elo es un apellido, no una sigla; «2.500 points», «2.000 points» (separador de miles español). El dato de que un aficionado ingresa al ranking con 2000 está desactualizado (heredado).</td><td>«at the bottom… at the top», «demonstration boards»; «Elo», «2,500», «2,000». Revisar el dato del umbral.</td><td>No</td></tr>
+<tr><td>60</td><td><strong>Alta</strong></td><td>Diccionario</td><td>«File: … designated by the letters a,b,c,d,e,f,g y h»: quedó la «y» del español.</td><td>«a, b, c, d, e, f, g and h»</td><td>Sí</td></tr>
+<tr><td>60</td><td>Media</td><td>Diccionario</td><td>Falta la entrada «Federation» (en español, «Federación»). «FIDE: Chess International Federation»; «FIDE's place of residence is in Lucerne» (la sede actual es Lausana; heredado); «French which is the official FIDE language» (desactualizado); se omite el título de Maestro Internacional. «FADA: … A true Federation of National Order» (calco).</td><td>Agregar «Federation». «International Chess Federation»; «FIDE is based in Lausanne, Switzerland»; «It awards the titles of FIDE Master, International Master and Grandmaster». «FADA (Federación Argentina de Ajedrez): Argentina's national chess federation, …»</td><td>Sí</td></tr>
+<tr><td>61</td><td>Baja</td><td>Diccionario</td><td>«King»: «crown with a cross (in Catholic Countries) Its loss…» (falta el punto) y alternancia de <em>it</em> y <em>he</em>. «Knight»: falta el punto final. «Line» es una entrada nueva que choca con el uso de «lines» en el relato. «Mate»: «XVIII Century»; «In the Scholar Checkmate and Fool's mate: The game finishes…».</td><td>«…crowned with a cross (in Catholic countries). Its loss…» / «18th century» / «In Scholar's Mate and Fool's Mate the game ends in a few moves.»</td><td>Sí</td></tr>
+<tr><td>62</td><td>Baja</td><td>Diccionario</td><td>«Move»: «If 75 moves are played without moving a Pawn and without capturing any piece… a draw is automatically declared». Es correcto según la FIDE y corrige el 50 del original, pero no menciona la regla de las 50 jugadas (tablas a reclamar), que es la que conocen los jugadores.</td><td>Agregar: «(after 50 such moves, either player may claim a draw)».</td><td>No (miniatura)</td></tr>
+<tr><td>63</td><td>Media</td><td>Notación</td><td>«Notation»: en la lista de columnas <strong>falta la «e»</strong> («a, b, c, d, f, g, h»). «like in the game called “navy combat”»; «Today, the chessboards are identified by…»; «if is it a checkmate». El ejemplo descriptivo «1 P-K4 QN-B3» es aceptable, aunque lo habitual es «1. P-K4 N-QB3».</td><td>«a, b, c, d, e, f, g, h» / «as in the game Battleship» / «Today the squares are identified…» / «if it is checkmate».</td><td>Sí</td></tr>
+<tr><td>64</td><td>Media</td><td>Terminología</td><td>«Opening»: «the 4 Knight Opening, the Queen Gambit». «Pawn»: «Free Pawn» (el término en inglés es <em>passed pawn</em>), «Chain Pawn or Joint Pawn».</td><td>«the Four Knights Game, the Queen's Gambit» / «Passed Pawn» / «Pawn chain; connected Pawns».</td><td>Sí</td></tr>
+<tr><td>65</td><td>Baja</td><td>Diccionario</td><td>«Queen»: «Occupying the position of the Queen as is shown by its crown…» no tiene sentido en inglés (en español juega con dama/reina); «always on the same color square as her own». Convendría una remisión «Promotion → see Queening».</td><td>«It stands next to the King on one of the central squares of the first rank, always on a square of its own colour.» Agregar «Promotion: see Queening».</td><td>No</td></tr>
+<tr><td>66–67</td><td>Baja</td><td>Diccionario</td><td>«Square»: «the right-hand square of the inferior angle is white». «Time»: «The chess players use to move as much time as they want». («Stalemate»: «This rule» corrige la errata «está regla» del original.)</td><td>«the right-hand corner square nearest each player is a light square» / «Players may take as much time as they like for each move, within the agreed limits.»</td><td>No</td></tr>
+<tr><td>69</td><td>Media</td><td>Ortotipografía</td><td>Título «Let´s Play» (acento agudo en lugar de apóstrofo). En la introducción falta el punto final («…knowledge of the movement of pieces»).</td><td>«Let's Play!» / «…of how the pieces move.»</td><td>Sí</td></tr>
+<tr><td>69</td><td>Media</td><td>Actividades</td><td>Ej. 3: «to which square up and what color is it?». Se tradujo «arriba» (del verbo <em>arribar</em>, llegar) como «up».</td><td>«Which square does it reach, and what colour is it?»</td><td>Sí</td></tr>
+<tr><td>69–70</td><td>Baja</td><td>Actividades</td><td>Ej. 2: «Put the king on the square e1, I move the king along the minor diagonal (e1, f2, etc.) In which square will it end its journey?». Ej. 5: «moves one square up the rank to the left».</td><td>«Place the king on e1 and move it along the short diagonal (e1, f2, …). On which square does its journey end?» / «…then one square to the left along the rank».</td><td>Sí (pág. 69)</td></tr>
+<tr><td>71</td><td>Baja</td><td>Actividades</td><td>Ej. 13: «Is it the same to start the walk on a4 than on d7 or h5?». Ej. 14: se omitió «Point out a possible route».</td><td>«Does it make a difference whether the Queen starts with a4, d7 or h5?» / Agregar «Show a possible route.»</td><td>No</td></tr>
+<tr><td>73</td><td>Media</td><td>Actividades</td><td>Solución 14: «g1, f3, g5, f7, h6 y g8» (quedó la «y» del español). Solución 11: «It comes in one move».</td><td>«g1, f3, g5, f7, h6 and g8» / «It gets there in one move.»</td><td>Sí</td></tr>
+</table>
+<h4>11.2.1 Verificación de las actividades y soluciones (las 14 se comprobaron)</h4>
+<p>Se usó la convención a1 = oscura, h1 = clara.</p>
+<table>
+<tr><th>Ej.</th><th>Solución impresa</th><th>Comprobación</th><th>Resultado</th></tr>
+<tr><td>1</td><td>e4 blanca, e6 blanca, a7 negra, h7 blanca</td><td>e4, e6 y h7 son claras; a7 es oscura</td><td>Correcta</td></tr>
+<tr><td>2</td><td>h4</td><td>Diagonal corta e1–f2–g3–h4</td><td>Correcta</td></tr>
+<tr><td>3</td><td>d5, blanca</td><td>a2 → d2 → d5; d5 es clara</td><td>Correcta</td></tr>
+<tr><td>4</td><td>h7, blanca</td><td>d1 → h5 (diagonal) → h7; h7 es clara</td><td>Correcta</td></tr>
+<tr><td>5</td><td>f3, blanca</td><td>g6 → g3 → f3; f3 es clara</td><td>Correcta</td></tr>
+<tr><td>6</td><td>No, los alfiles no cambian de color</td><td>c1–d2–e3–f4–g5 son 4 casillas, pero g5 es oscura (el enunciado dice «white square»)</td><td>Correcta</td></tr>
+<tr><td>7</td><td>Casilla negra</td><td>b1 es clara; tres saltos cambian el color 3 veces y termina en oscura</td><td>Correcta</td></tr>
+<tr><td>8</td><td>c6, blanca</td><td>c6 es clara</td><td>Correcta</td></tr>
+<tr><td>9</td><td>9 movimientos</td><td>e4→h2 (3) → h6 (4) → f7 (2) = 9, o e4→f7 (3) → h6 (2) → h2 (4) = 9; el resto de los órdenes da 10 o 12</td><td>Correcta</td></tr>
+<tr><td>10</td><td>f3-d2-c4-d6-b7</td><td>Todos son saltos de caballo legales desde g5</td><td>Correcta</td></tr>
+<tr><td>11</td><td>Un movimiento</td><td>c3–h8 es la misma diagonal y no hay obstáculos</td><td>Correcta</td></tr>
+<tr><td>12</td><td>e1-e4-b4-b8</td><td>Recorrido libre; no hay ninguna columna abierta, así que 4 es el mínimo</td><td>Correcta</td></tr>
+<tr><td>13</td><td>No es lo mismo</td><td>Solo funciona empezando por a4: a4–d7–h7–h5–e5–b2. Desde d7 o h5 el recorrido queda bloqueado</td><td>Correcta</td></tr>
+<tr><td>14</td><td>g1, f3, g5, f7, h6, g8</td><td>5 saltos legales; el mínimo es 5 por paridad de color</td><td>Correcta (falta corregir la «y»)</td></tr>
+</table>
+<h4>11.2.2 Partidas y posiciones con notación</h4>
+<ul>
+<li><strong>Notación con letras inglesas (K, Q, R, B, N):</strong> se usa en todas las tablas y en el texto (págs. 28, 40, 43, 45, 50–52, 63). No quedan letras del español (C, A, T, D, R) salvo las dos «y» señaladas. La promoción se escribe «= Q».</li>
+<li><strong>Lucena (pág. 40):</strong> la notación es correcta y los diagramas son correctos (a1 oscura). La observación de fondo está en la tabla.</li>
+<li><strong>Kubbel (pág. 43):</strong> jugadas legales; el mate final 6. Be7++ es correcto (b4 queda controlada por rayos X). Persiste la contradicción entre b8 y d8.</li>
+<li><strong>Mate Philidor (pág. 45):</strong> es correcto. En la jugada 3 (Nf7-h6+) en realidad hay un <strong>jaque doble</strong> y la tabla solo pone «+»; puede dejarse así.</li>
+<li><strong>Réti–Tartakower (págs. 50–52):</strong> las jugadas coinciden con la partida real (Viena, 1910) y con los diagramas, salvo «Kc8 x d8», la mención de «c8» y «black Pawn».</li>
+</ul>
+</section>
+
+</body>
+</html>

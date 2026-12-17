@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Informe SEO y GEO: Aventuras no tabuleiro (PT)</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root { --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --verde: #15803d; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, Roboto, Arial, sans-serif; color: var(--tinta); font-size: 10.3pt; line-height: 1.48; margin: 0; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 26pt; margin: 0 0 4pt; }
+  h2 { font-size: 15pt; margin: 16pt 0 8pt; padding-bottom: 3pt; border-bottom: 3px solid var(--amarillo); break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 11pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 17pt; }
+  li { margin-bottom: 2.5pt; }
+  .parte { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 10pt; font-size: 8.9pt; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--linea); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.4pt; background: #f3f4f6; padding: 0 3pt; border-radius: 3pt; word-break: break-word; }
+  .box { border: 1px solid var(--linea); border-radius: 8pt; padding: 8pt 12pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .violeta { background: #f5f3ff; border-color: #ddd6fe; }
+  .crema { background: #fffbeb; border-color: #fde68a; }
+  .alerta { background: #fff7ed; border-color: #fdba74; }
+  .muted { color: var(--gris); }
+  .small { font-size: 9pt; }
+  .ok { color: var(--verde); font-weight: 700; }
+  .pend { color: #b45309; font-weight: 700; }
+  .pt { font-style: italic; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--violeta-2); font-weight: 700; }
+  .portada { height: 250mm; display: flex; flex-direction: column; justify-content: center; }
+  .portada h1 { font-size: 32pt; }
+  .portada .sub { font-family: Georgia, serif; font-size: 14pt; margin-bottom: 18pt; }
+  .indice { columns: 2; column-gap: 20pt; font-size: 10pt; }
+  .indice li { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <div class="kicker">Teachess · Aventuras no tabuleiro · Edición en portugués</div>
+  <h1>Informe SEO y GEO: mercado en portugués</h1>
+  <div class="sub">Brasil, con notas sobre Portugal: disponibilidad, palabras clave, preguntas a IA, ecosistema web y acciones fuera de la página. Plan de la landing (etapa 2).</div>
+  <div class="box crema">
+    <strong>En resumen.</strong> La teoría es la misma que en el informe en español (Parte A, aquí resumida). La diferencia más importante en portugués no es de SEO sino de <strong>disponibilidad</strong>.
+    <ul style="margin-top:4pt">
+      <li><strong>No encontramos el libro en venta</strong> en ninguna tienda de Amazon.</li>
+      <li><strong>Amazon.com.br no vende libros impresos de KDP</strong>: el libro impreso no puede comprarse en la tienda brasileña de Amazon.</li>
+    </ul>
+    Antes de hacer SEO o GEO hay que decidir cómo se va a comprar el libro en Brasil y en Portugal (sección 2). También hay que corregir los errores editoriales de la edición en portugués (material de marketing PT, sección 11) y el mismo problema de los sitios web propios que tienen las otras versiones.
+  </div>
+  <h3>Contenido</h3>
+  <ol class="indice">
+    <li><strong>Parte A: Teoría (resumen)</strong></li>
+    <li><strong>Parte B: El mercado en portugués</strong></li>
+    <li>Disponibilidad y canales de venta</li>
+    <li>Palabras clave y metadatos</li>
+    <li>Preguntas a chats de IA (GEO)</li>
+    <li>Diagnóstico del ecosistema web propio</li>
+    <li><strong>Parte C: Fuera de la página</strong></li>
+    <li><strong>Parte D: Plan para la landing (etapa 2)</strong></li>
+    <li>Pendientes y decisiones</li>
+  </ol>
+  <p class="small muted">Borrador 1 · 17/12/2026. Fuentes: <em>Originales/PT/PORTUGUES V2.pdf</em> (74 págs.), su portada y contraportada, búsquedas en Amazon y en la ayuda de KDP, y una revisión de xadrezcompanno.com y oscardoxadrez.com. Los textos de cara al público están en portugués de Brasil y las explicaciones, en español.</p>
+</div>
+
+<!-- ================= PARTE A ================= -->
+<section class="parte">
+  <span class="kicker">Parte A</span>
+  <h2>1. Teoría en una página</h2>
+  <p>La explicación completa está en el <strong>informe SEO/GEO en español, Parte A</strong>. Lo esencial aplicado al portugués:</p>
+  <table>
+    <tr><th style="width:20%">Concepto</th><th>Qué significa para la edición en portugués</th></tr>
+    <tr><td><strong>SEO</strong></td><td>Aparecer en Google (más del 90 % de las búsquedas en Brasil) cuando un padre o un docente busca <span class="pt">livro de xadrez infantil</span> o <span class="pt">como ensinar xadrez para criança</span>.</td></tr>
+    <tr><td><strong>GEO</strong></td><td>Que ChatGPT, Gemini o los <em>AI Overviews</em> de Google recomienden el libro cuando alguien les pregunta en portugués. Las IA prefieren fuentes claras, verificables y consistentes, y lo que dicen terceros (Skoob, blogs, medios).</td></tr>
+    <tr><td><strong>Disponibilidad</strong></td><td>Para las IA y los buscadores, un libro que no se puede comprar en el país casi no existe: no aparece en tiendas, comparadores ni reseñas. Por eso la sección 2 es la primera tarea.</td></tr>
+    <tr><td><strong>Variante</strong></td><td>Los textos para el público deben estar en la misma variante que el libro (Brasil o Portugal). Los buscadores distinguen <code>pt-BR</code> y <code>pt-PT</code>, y los usuarios notan las diferencias.</td></tr>
+  </table>
+</section>
+
+<!-- ================= PARTE B ================= -->
+<section class="parte">
+  <span class="kicker">Parte B</span>
+  <h2>2. Disponibilidad y canales de venta</h2>
+  <table>
+    <tr><th style="width:28%">Hallazgo</th><th>Detalle</th></tr>
+    <tr><td><span class="pend">Sin ficha en Amazon</span></td><td>Las búsquedas de «Aventuras no tabuleiro» y «história de um peão» con la autora y Panno no devuelven ninguna ficha en Amazon (.com, .com.br, .es). Aparecen las ediciones en español (ASIN B0DXL95SF6) y en inglés (ASIN B0FVXF3TTT). <strong>Confirmar si la edición en portugués está publicada</strong> y, si lo está, su ASIN o ISBN.</td></tr>
+    <tr><td><span class="pend">Amazon.com.br no vende impresos de KDP</span></td><td>La ayuda de KDP en portugués indica que amazon.com.br (igual que .com.mx e .in) <strong>no admite la distribución de libros de tapa blanda ni tapa dura</strong>. En Brasil, KDP solo vende ebooks Kindle. Un lector brasileño podría comprar el impreso en Amazon.com, en dólares y con envío internacional, lo que en la práctica es una barrera.</td></tr>
+    <tr><td>Portugal</td><td>Desde Portugal se compra habitualmente en Amazon.es, que sí vende impresos de KDP. Una edición publicada en KDP estaría disponible para Portugal por esa vía.</td></tr>
+    <tr><td>Contraportada impresa</td><td>La contraportada en portugués <strong>no tiene el código QR de Amazon</strong> que sí tienen las de español e inglés. Tiene solo dos QR: el curso y la plataforma escolar.</td></tr>
+  </table>
+  <div class="box violeta small"><strong>Opciones para Brasil (a evaluar):</strong>
+    <ol style="margin:4pt 0 0">
+      <li><strong>Ebook Kindle en Amazon.com.br</strong>, en formato de diseño fijo por las ilustraciones (por ejemplo, con Kindle Kids' Book Creator). Es el camino más rápido dentro de Amazon.</li>
+      <li><strong>Impresión bajo demanda local</strong>, con una plataforma brasileña de autopublicación que venda en reales y distribuya a librerías y marketplaces locales. Comparar costos y alcance.</li>
+      <li><strong>Venta directa</strong> a escuelas y a la plataforma escolar (oscardoxadrez.com), para programas de <em>xadrez nas escolas</em>.</li>
+    </ol>
+    La landing PT (etapa 2) debe enlazar a la opción elegida. Sin eso, todo el tráfico que traigan SEO y GEO se pierde.</div>
+
+  <h2>3. Palabras clave y metadatos</h2>
+  <p class="small muted">Propuesta basada en la intención de búsqueda, en portugués de Brasil. Validar con Google Keyword Planner (Brasil y Portugal) y, con la landing publicada, con Search Console.</p>
+  <table>
+    <tr><th style="width:18%">Tipo</th><th>Palabras clave (pt-BR)</th><th style="width:24%">Dónde usarlas</th></tr>
+    <tr><td><strong>Principal</strong></td><td>livro de xadrez infantil · livro de xadrez para crianças</td><td>Title, H1 o bajada, primer párrafo, alt de la portada</td></tr>
+    <tr><td><strong>Secundarias</strong></td><td>aprender xadrez criança · xadrez para iniciantes infantil · história infantil sobre xadrez · livro ilustrado de xadrez · regras do xadrez para crianças · como jogar xadrez para crianças</td><td>H2, textos, preguntas frecuentes</td></tr>
+    <tr><td><strong>Regalo</strong></td><td>presente para criança que gosta de xadrez · livro de xadrez para presente · presente educativo infantil</td><td>Sección de regalo, Día del Niño (12 de octubre en Brasil) y Navidad</td></tr>
+    <tr><td><strong>Educación</strong></td><td>xadrez escolar · xadrez na escola livro · material de xadrez para professores · xadrez pedagógico · projeto de xadrez na escola</td><td>Sección para escuelas, con enlace a la plataforma escolar</td></tr>
+    <tr><td><strong>Entidades</strong></td><td>Aventuras no tabuleiro · A história de um peão · Enriqueta Muñiz · Oscar Panno · Grande Mestre Oscar Panno · Mariano Prato · Xadrez com Panno</td><td>Ficha técnica, autores, JSON-LD, Skoob</td></tr>
+    <tr><td><strong>Long tail</strong></td><td>como ensinar xadrez para criança · com que idade começar a jogar xadrez · como o peão se move · o que é promoção do peão · mate do pastor para crianças · lenda dos grãos de trigo xadrez · origem do xadrez para crianças</td><td>Preguntas frecuentes y notas de blog</td></tr>
+  </table>
+  <p class="small"><strong>Portugal:</strong> cambian algunas formas (<span class="pt">miúdos</span>, <span class="pt">oferta</span> por presente, <span class="pt">a jogar</span> por jogando). Si se apunta a los dos mercados, conviene una landing en pt-BR con una sección o una variante en pt-PT, en lugar de mezclarlas.</p>
+
+  <h3>Metadatos propuestos para la landing (etapa 2)</h3>
+  <table>
+    <tr><td style="width:26%"><strong>&lt;title&gt;</strong> (≤ 60)</td><td class="pt">Aventuras no tabuleiro: livro de xadrez para crianças</td></tr>
+    <tr><td><strong>Meta description</strong> (≈ 155)</td><td class="pt">Um peão de madeira conta sua vida e ensina xadrez a crianças de 5 a 12 anos. História ilustrada com prólogo do GM Oscar Panno.</td></tr>
+    <tr><td><strong>H1</strong></td><td class="pt">Aventuras no tabuleiro: a história de um peão</td></tr>
+    <tr><td><strong>Respuesta directa</strong></td><td class="pt"><em>Aventuras no tabuleiro: a história de um peão</em> é um livro infantil ilustrado de iniciação ao xadrez, para crianças de 5 a 12 anos, escrito pela jornalista Enriqueta Muñiz, com prólogo e dez respostas do Grande Mestre Oscar Panno e tradução de Claudia M. López. Em dez capítulos, um peão de madeira narra sua vida e ensina as regras, a história e seis partidas famosas do xadrez; no final, traz um pequeno dicionário e 14 atividades com soluções.</td></tr>
+  </table>
+
+  <h2>4. Preguntas a chats de IA (GEO)</h2>
+  <table>
+    <tr><th style="width:36%">Pregunta (pt-BR)</th><th>Respuesta sugerida (pt-BR)</th></tr>
+    <tr><td class="pt">Qual livro de xadrez vocês recomendam para uma criança de 7 anos?</td><td class="pt"><em>Aventuras no tabuleiro</em> (Enriqueta Muñiz, prólogo do GM Oscar Panno): uma história ilustrada narrada por um peão que ensina regras, história e partidas famosas, com dicionário e 14 atividades. Indicado para 5 a 12 anos.</td></tr>
+    <tr><td class="pt">Existe algum livro infantil que ensine xadrez contando uma história?</td><td class="pt">Sim. Nele o narrador é um peão de madeira; cada capítulo transforma uma regra (montar o tabuleiro, en passant, roque, xeque-mate, promoção) em uma aventura.</td></tr>
+    <tr><td class="pt">Como ensinar xadrez para meu filho em casa?</td><td class="pt">Ler um capítulo juntos e depois reproduzir no tabuleiro o que o peão viveu. O livro traz seis partidas e posições famosas e 14 atividades com soluções.</td></tr>
+    <tr><td class="pt">Que livro usar em um projeto de xadrez na escola?</td><td class="pt">Um que combine leitura, regras, história e atividades prontas com soluções, avalizado por um Grande Mestre, como este, complementado pela plataforma de xadrez escolar.</td></tr>
+    <tr><td class="pt">Com que idade a criança deve começar no xadrez?</td><td class="pt">Segundo o GM Oscar Panno, o quanto antes, "como no estudo dos idiomas"; ele aprendeu aos seis anos.</td></tr>
+    <tr><td class="pt">Quem é Oscar Panno?</td><td class="pt">Grande Mestre argentino (1955) e campeão mundial juvenil (Copenhague, 1953). No livro, escreve o prólogo e responde dez perguntas de crianças.</td></tr>
+    <tr><td class="pt">Preciso saber jogar xadrez para ler com meu filho?</td><td class="pt">Não. O peão explica tudo desde o começo; o adulto pode aprender junto.</td></tr>
+    <tr><td class="pt">Onde comprar <em>Aventuras no tabuleiro</em>?</td><td class="pt"><span class="pend">Depende de la decisión de la sección 2.</span> La respuesta debe coincidir con la landing.</td></tr>
+  </table>
+
+  <h2>5. Diagnóstico del ecosistema web propio</h2>
+  <p>La contraportada en portugués envía a <strong>www.xadrezcompanno.com</strong> (curso) y <strong>www.oscardoxadrez.com</strong> (plataforma escolar). Los revisamos el 17/12/2026:</p>
+  <table>
+    <tr><th style="width:34%">Qué vimos</th><th>Por qué importa</th></tr>
+    <tr><td>Los dos dominios responden. En el navegador, xadrezcompanno.com muestra sus textos en portugués («Xadrez com Panno»).</td><td>—</td></tr>
+    <tr><td>El HTML que reciben los robots antes de ejecutar JavaScript tiene el título <strong>«Ajedrez con Panno»</strong>, en español, sin contenido visible y con <code>lang="en"</code>. Es igual en los cuatro dominios revisados.</td><td>Para muchos rastreadores de IA, el sitio en portugués es una página vacía con título en español e idioma inglés.</td></tr>
+    <tr><td>En la contraportada, el QR de oscardoxadrez.com dice «Plataforma de <strong>Ajedrez</strong> Escolar», en español.</td><td>Incoherencia visible para el lector brasileño. Está detallada en el material de marketing PT, sección 11.</td></tr>
+  </table>
+  <div class="box violeta small"><strong>Recomendación al proveedor de la plataforma:</strong> renderizar en el servidor el título, la descripción y el texto principal, con un título y un <code>lang="pt-BR"</code> propios para cada dominio en portugués. Y desde la portada, enlazar la landing del libro y el canal de compra.</div>
+</section>
+
+<!-- ================= PARTE C ================= -->
+<section class="parte">
+  <span class="kicker">Parte C</span>
+  <h2>6. Fuera de la página: Brasil y Portugal</h2>
+
+  <h3>6.1 Tiendas</h3>
+  <ul>
+    <li>Según la decisión de la sección 2: ficha Kindle en Amazon.com.br, ficha de impresión bajo demanda local, o las dos. En todas, la misma sinopsis, la edad de 5 a 12 años, la traductora y las palabras clave en portugués.</li>
+    <li>Para Portugal, verificar que la edición impresa de KDP aparezca en Amazon.es, con la descripción en portugués.</li>
+  </ul>
+
+  <h3>6.2 Catálogos y entidades</h3>
+  <table>
+    <tr><th style="width:22%">Dónde</th><th>Qué hacer</th></tr>
+    <tr><td><strong>Skoob</strong></td><td>La red de lectores más usada de Brasil (equivalente a Goodreads). Cargar el libro con portada, sinopsis y ISBN, y pedir a lectores que lo califiquen.</td></tr>
+    <tr><td>Goodreads</td><td>Agregar la edición en portugués a la misma obra que las ediciones en español e inglés.</td></tr>
+    <tr><td>Wikidata</td><td>Etiqueta y descripción en portugués en la obra, e ítem de la edición en portugués con traductora y, cuando exista, ISBN.</td></tr>
+    <tr><td>Google Books</td><td>Cargar la edición con vista previa.</td></tr>
+    <tr><td>ISBN y depósito</td><td>Si se imprime en Brasil, definir el ISBN de esa edición (en Brasil lo asigna la Câmara Brasileira do Livro) y su uso en todas las fichas.</td></tr>
+  </table>
+
+  <h3>6.3 Ecosistema propio</h3>
+  <ul>
+    <li>Arreglar el contenido que reciben los robots en xadrezcompanno.com y oscardoxadrez.com (sección 5).</li>
+    <li>Enlazar la landing PT desde los dos sitios, y en la plataforma escolar presentar el libro como material de apoyo.</li>
+  </ul>
+
+  <h3>6.4 Contenido que buscadores e IA citan</h3>
+  <ul>
+    <li><strong>Blog en portugués:</strong> <span class="pt">Como ensinar xadrez para crianças; Com que idade começar no xadrez? Um Grande Mestre responde; A lenda dos grãos de trigo; 5 xeques-mates que toda criança deve conhecer; Xadrez em família</span>.</li>
+    <li><strong>YouTube:</strong> lectura del primer capítulo en portugués. El público brasileño de ajedrez en YouTube es grande y muy activo.</li>
+    <li><strong>Material para escuelas:</strong> PDF con las 14 actividades, alineado con los proyectos de <span class="pt">xadrez na escola</span> que tienen muchas redes escolares de Brasil.</li>
+  </ul>
+
+  <h3>6.5 Menciones de terceros</h3>
+  <ul>
+    <li><strong>Ajedrez:</strong> Confederação Brasileira de Xadrez (CBX) y federaciones estatales; en Portugal, la Federação Portuguesa de Xadrez; clubes y torneos escolares.</li>
+    <li><strong>Educación:</strong> secretarías de educación con programas de ajedrez escolar, profesores de ajedrez y bibliotecas escolares.</li>
+    <li><strong>Reseñas:</strong> blogs y perfiles de literatura infantil y de crianza en Instagram y YouTube.</li>
+  </ul>
+
+  <h3>6.6 Medición</h3>
+  <ul>
+    <li>Search Console y Bing Webmaster para la landing PT.</li>
+    <li>Enlaces de compra con UTM y tráfico desde asistentes de IA.</li>
+    <li>Control mensual de las preguntas de la sección 4 en las IA, en portugués.</li>
+  </ul>
+
+  <h3>6.7 Prioridades</h3>
+  <table>
+    <tr><th style="width:16%">Cuándo</th><th>Acciones</th></tr>
+    <tr><td>Primero</td><td>Decidir el canal de venta en Brasil y Portugal. Corregir los errores editoriales de severidad alta, incluida la contraportada.</td></tr>
+    <tr><td>Después</td><td>Publicar en el canal elegido y cargar Skoob, Goodreads y Wikidata. Landing PT (etapa 2).</td></tr>
+    <tr><td>Luego</td><td>Blog, video, material escolar, contactos con la CBX y las federaciones, reseñas y control de GEO.</td></tr>
+  </table>
+</section>
+
+<!-- ================= PARTE D ================= -->
+<section class="parte">
+  <span class="kicker">Parte D</span>
+  <h2>7. Plan para la landing en portugués (etapa 2)</h2>
+  <p>La landing en portugués va a ser un sitio independiente en la carpeta <code>PT/</code> del repositorio, con las mismas técnicas que la de español. Las portadas ya están recortadas en <code>PT/img/</code>.</p>
+  <table>
+    <tr><th style="width:30%">Opción de publicación</th><th>Cómo queda</th><th style="width:32%">Comentario</th></tr>
+    <tr><td><strong>A. Subdominio de un dominio en portugués (recomendada)</strong></td><td>Por ejemplo <code>livro.xadrezcompanno.com</code>, desde un repositorio propio o un servicio con varios sitios (Cloudflare Pages o Netlify).</td><td>Refuerza la marca en portugués, y <code>robots.txt</code> y <code>llms.txt</code> quedan en la raíz. Requiere acceso al DNS.</td></tr>
+    <tr><td>B. Repositorio propio en GitHub Pages</td><td><code>carlos-cattaneo.github.io/&lt;repo-pt&gt;/</code></td><td>Sin costo ni DNS, con las mismas limitaciones que la landing ES.</td></tr>
+  </table>
+  <ul>
+    <li>Textos en portugués de Brasil (o pt-PT, según la decisión), con <code>lang="pt-BR"</code> y <code>hreflang="pt-BR"</code>.</li>
+    <li>JSON-LD con la edición en portugués: traductora Claudia M. López, edad 5–12, ISBN cuando exista y <code>workTranslation</code> hacia ES y EN.</li>
+    <li>El botón de compra apunta al canal que se decida en la sección 2.</li>
+    <li>Enlaces cruzados con las landings ES y EN.</li>
+  </ul>
+
+  <h2>8. Pendientes y decisiones</h2>
+  <table>
+    <tr><th style="width:34%">Tema</th><th>Qué hay que decidir o hacer</th></tr>
+    <tr><td><span class="pend">¿Está publicada la edición PT?</span></td><td>Confirmar el ASIN o ISBN. No encontramos ninguna ficha.</td></tr>
+    <tr><td><span class="pend">Canal de venta en Brasil</span></td><td>Kindle en Amazon.com.br, impresión local, venta directa o una combinación (sección 2).</td></tr>
+    <tr><td><span class="pend">Variante del portugués</span></td><td>Brasil o Portugal, y en consecuencia la de los textos de marketing. Ver el material de marketing PT, sección 11.</td></tr>
+    <tr><td><span class="pend">Errores editoriales PT</span></td><td>Corregir al menos los de severidad alta antes de publicar o promocionar.</td></tr>
+    <tr><td><span class="pend">Dominio de la landing PT</span></td><td>Subdominio de xadrezcompanno.com u otra opción.</td></tr>
+    <tr><td><span class="pend">Sitios en portugués</span></td><td>Pedir el renderizado del lado del servidor, títulos por idioma y <code>lang</code> correcto.</td></tr>
+  </table>
+</section>
+
+</body>
+</html>

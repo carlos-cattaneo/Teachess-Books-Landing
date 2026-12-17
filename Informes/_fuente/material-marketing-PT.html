@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Material de marketing: Aventuras no tabuleiro (PT)</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root { --violeta: #4c1d95; --violeta-2: #6d28d9; --amarillo: #facc15; --crema: #fffbeb; --tinta: #1f2937; --gris: #6b7280; --linea: #e5e7eb; --pend: #fef3c7; --pend-borde: #f59e0b; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--tinta); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; color: var(--violeta); line-height: 1.2; }
+  h1 { font-size: 30pt; margin: 0 0 6pt; }
+  h2 { font-size: 16pt; margin: 0 0 10pt; padding-bottom: 4pt; border-bottom: 3px solid var(--amarillo); break-after: avoid; }
+  h3 { font-size: 12pt; margin: 14pt 0 6pt; break-after: avoid; }
+  h4 { font-size: 11pt; margin: 12pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 8pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 3pt; }
+  section { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; font-size: 9pt; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--linea); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+  th { background: #f5f3ff; color: var(--violeta); font-weight: 600; }
+  .muted { color: var(--gris); }
+  .small { font-size: 9pt; }
+  .pt { font-style: italic; }
+  .pend { background: var(--pend); border-left: 3px solid var(--pend-borde); padding: 1pt 4pt; font-weight: 600; }
+  .box { border: 1px solid var(--linea); border-radius: 8pt; padding: 10pt 12pt; margin: 8pt 0 10pt; break-inside: avoid; }
+  .box.violeta { background: #f5f3ff; border-color: #ddd6fe; }
+  .box.crema { background: var(--crema); border-color: #fde68a; }
+  .box.alerta { background: #fff7ed; border-color: #fdba74; }
+  .tag { display: inline-block; background: #ede9fe; color: var(--violeta); border-radius: 99pt; padding: 1pt 8pt; font-size: 8.5pt; font-weight: 600; margin: 0 4pt 4pt 0; }
+  blockquote { margin: 4pt 0 6pt; padding: 4pt 10pt; border-left: 4px solid var(--amarillo); background: var(--crema); font-family: Georgia, serif; font-style: italic; break-inside: avoid; }
+  blockquote cite { display: block; font-style: normal; font-family: "Segoe UI", sans-serif; font-size: 8.5pt; color: var(--gris); margin-top: 3pt; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .persona h3 { margin-top: 0; }
+  .kv td:first-child { width: 30%; font-weight: 600; background: #fafafa; }
+  .portada { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .portada .top { display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; align-items: center; margin-top: 30mm; }
+  .portada img { width: 100%; border-radius: 10pt; box-shadow: 0 6pt 18pt rgba(76,29,149,.25); }
+  .portada .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 9pt; color: var(--violeta-2); font-weight: 700; margin-bottom: 8pt; }
+  .portada .sub { font-family: Georgia, serif; font-size: 15pt; color: var(--tinta); margin-bottom: 14pt; }
+  .portada .meta { font-size: 9.5pt; color: var(--gris); border-top: 1px solid var(--linea); padding-top: 8pt; }
+  .figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8pt; }
+  .figs figure { margin: 0; text-align: center; font-size: 8pt; color: var(--gris); break-inside: avoid; }
+  .figs img { width: 100%; height: 110pt; object-fit: cover; border-radius: 6pt; border: 1px solid var(--linea); }
+  .sev { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; margin: 6pt 0 10pt; }
+  .sev div { border-radius: 8pt; padding: 8pt; text-align: center; font-weight: 700; }
+  .sev .a { background: #fee2e2; color: #991b1b; } .sev .m { background: #fef3c7; color: #92400e; } .sev .b { background: #e0f2fe; color: #075985; }
+  .sev b { display: block; font-size: 20pt; }
+  .qa table { font-size: 8pt; }
+  .qa td, .qa th { padding: 3pt 4pt; }
+  .qa h3 { font-size: 13pt; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <div class="top">
+    <div>
+      <div class="kicker">Teachess · Material de marketing · Edición en portugués</div>
+      <h1>Aventuras no tabuleiro</h1>
+      <div class="sub">A história de um peão</div>
+      <p>Resumen del libro, mensajes y públicos de Brasil (con notas sobre Portugal), y la <strong>revisión editorial completa de la edición en portugués</strong> (sección 11). Es la base de la landing PT (etapa 2).</p>
+      <p><span class="tag">Enriqueta Muñiz</span><span class="tag">Prólogo: GM Oscar Panno</span><span class="tag">Ilustrações: Mariano Prato</span><span class="tag">Tradução: Claudia M. López</span></p>
+    </div>
+    <div><img src="../../PT/img/capa-aventuras-no-tabuleiro.jpg" alt="Capa de Aventuras no tabuleiro"></div>
+  </div>
+  <div class="meta">
+    Documento de trabajo, borrador 1 (17/12/2026). Fuentes: <em>Originales/PT/PORTUGUES V2.pdf</em> (74 págs.) y <em>Originales/PT/PORTADA Y CONTRA PORTADA PTV2.pdf</em>. Los textos de cara al público están en portugués de Brasil y las explicaciones, en español. Lo resaltado en <span class="pend">amarillo</span> son datos o decisiones pendientes.
+  </div>
+</div>
+
+<section>
+  <h2>1. Ficha del libro</h2>
+  <table class="kv">
+    <tr><td>Título</td><td><strong>Aventuras no tabuleiro</strong> · subtítulo: <em>A história de um peão</em></td></tr>
+    <tr><td>Autora</td><td>Enriqueta Muñiz (periodista y escritora; Madrid, 1934 – Buenos Aires, 2013)</td></tr>
+    <tr><td>Prólogo y entrevista</td><td>«Prólogo e 10 Respostas do Grande Mestre Oscar Panno». <span class="pend">El título de Panno aparece de tres formas en el libro</span></td></tr>
+    <tr><td>Ilustraciones / Traducción</td><td>Mariano Prato / Claudia M. López (acreditada en tapa y portadilla)</td></tr>
+    <tr><td>Dirección editorial / Diseño</td><td>Sergio Panno / David Padilla («Design Gráfico e Diagramação»)</td></tr>
+    <tr><td>Extensión</td><td>74 páginas en el PDF de imprenta. La numeración coincide con la edición en español hasta la página 56; el diccionario ocupa una página más</td></tr>
+    <tr><td>Edad sugerida</td><td><strong>5 a 12 anos</strong>, igual que las otras ediciones. Las preguntas a Panno las hicieron escolares «com idades compreendidas entre os sete e os treze anos» (p. 11)</td></tr>
+    <tr><td>Disponibilidad</td><td><span class="pend">No encontramos la edición en ninguna tienda de Amazon.</span> Además, Amazon.com.br no vende libros impresos de KDP. Ver el informe SEO/GEO PT, sección 2</td></tr>
+    <tr><td>Variante del portugués</td><td>Mayormente <strong>portugués de Brasil</strong>, mezclado con formas de Portugal y grafías anteriores al Acuerdo Ortográfico. <span class="pend">Unificar en pt-BR</span> (sección 11)</td></tr>
+    <tr><td>Ecosistema</td><td>www.xadrezcompanno.com (Curso Integral de Xadrez: Básico, Avançado e Estratégia) · www.oscardoxadrez.com (Plataforma de Xadrez Escolar). <span class="pend">Sin enlace a Amazon</span>, a diferencia de las ediciones en español e inglés</td></tr>
+  </table>
+
+  <h3>Estructura del libro en portugués</h3>
+  <table>
+    <tr><th style="width:12%">Pág.</th><th>Sección</th><th style="width:12%">Pág.</th><th>Sección</th></tr>
+    <tr><td>5</td><td>Xadrez em família</td><td>29</td><td>5. O meu xeque ao rei</td></tr>
+    <tr><td>7</td><td>Prólogo</td><td>33</td><td>6. Coroação</td></tr>
+    <tr><td>11</td><td>Dez perguntas ao Grão-Mestre</td><td>36</td><td>7. Jogos e batalhas</td></tr>
+    <tr><td>16</td><td>1. O meu nascimento</td><td>42</td><td>8. Aventuras de um bispo e um cavalo</td></tr>
+    <tr><td>19</td><td>2. Conhecendo o tabuleiro</td><td>48</td><td>9. Mudança de vida</td></tr>
+    <tr><td>22</td><td>3. Capturar e ser capturado</td><td>51</td><td>10. Vestido de preto</td></tr>
+    <tr><td>25</td><td>4. Histórias curiosas</td><td>56 / 57</td><td>FIM / Pequeno Dicionário de Xadrez</td></tr>
+    <tr><td></td><td></td><td>70 / 73</td><td>«¡Vamos a jogar!» <span class="pend">(corregir a «Vamos jogar!»)</span> / Soluções</td></tr>
+  </table>
+  <p class="small muted">Personajes: el peón narrador, <strong>Veia Marrom</strong> (Veta Marrón), <strong>Dedos Pequenos</strong> y <strong>Dedos Grandes</strong>, y <strong>o mestre</strong>.</p>
+</section>
+
+<section>
+  <h2>2. Sinopsis en tres largos (pt-BR)</h2>
+  <h3>Una línea (≈25 palabras)</h3>
+  <div class="box violeta pt">Um peão de madeira conta sua vida no tabuleiro e, aventura após aventura, ensina crianças de 5 a 12 anos a jogar xadrez.</div>
+  <h3>Corta (≈60 palabras)</h3>
+  <div class="box violeta pt"><em>Aventuras no tabuleiro</em> é uma história ilustrada narrada por um peão de madeira. Ele conta como nasceu, conheceu o tabuleiro, aprendeu a se mover, deu seu primeiro xeque, foi promovido e até acabou jogando do outro lado. A cada aventura, as crianças aprendem as regras, a história e a magia do xadrez. Com prólogo e dez respostas do Grande Mestre Oscar Panno.</div>
+  <h3>Larga (≈150 palabras)</h3>
+  <div class="box violeta pt">
+    <p>Como é o xadrez visto por dentro? Em <em>Aventuras no tabuleiro: a história de um peão</em>, a jornalista e escritora Enriqueta Muñiz dá voz à peça mais humilde do jogo.</p>
+    <p>Esculpido em madeira de nogueira, o peão narrador conhece seu grande amigo Veia Marrom e as outras peças. Pelas mãos de Dedos Pequenos, um menino que está aprendendo a jogar, e de Dedos Grandes, seu pai, ele descobre como se arrumam e se movem as peças, o que são o xeque, o roque e o en passant, e por que um simples peão pode ser promovido e mudar o resultado de uma partida. Também conhece as lendas do xadrez, da Índia antiga aos grandes campeões.</p>
+    <p>Com ilustrações coloridas de Mariano Prato, seis partidas e posições famosas com diagramas, um pequeno dicionário e 14 atividades com soluções, é o primeiro livro de xadrez ideal para ler em família ou na escola. Prólogo e dez respostas do Grande Mestre Oscar Panno. Tradução de Claudia M. López.</p>
+  </div>
+</section>
+
+<section>
+  <h2>3. Propuesta de valor y diferenciales</h2>
+  <div class="box crema"><strong>En una frase (pt-BR):</strong> <span class="pt">O primeiro livro de xadrez que as crianças leem como uma história: aprendem as regras seguindo as aventuras de um peão, com o aval do Grande Mestre Oscar Panno.</span></div>
+  <table>
+    <tr><th style="width:28%">Diferencial</th><th>Por qué le importa al comprador en Brasil y Portugal</th></tr>
+    <tr><td><strong>Aprender com uma história</strong></td><td>El ajedrez escolar está extendido en muchas redes de Brasil, y los docentes buscan materiales de lectura que motiven, no solo manuales.</td></tr>
+    <tr><td><strong>Aval de um Grande Mestre</strong></td><td>Panno es una figura histórica del ajedrez sudamericano, conocida en el ambiente ajedrecístico brasileño.</td></tr>
+    <tr><td><strong>Curso completo para iniciantes</strong></td><td>Reglas completas, las dos notaciones, historia y valor de las piezas.</td></tr>
+    <tr><td><strong>Prático</strong></td><td>Seis partidas y posiciones (Mate do Pastor, Mate do Louco, Lucena, Kubbel, Philidor, Réti–Tartakower) y 14 actividades con soluciones, útiles para proyectos de <span class="pt">xadrez na escola</span>.</td></tr>
+    <tr><td><strong>Ilustrado em cores</strong></td><td>Para lectores de 5 a 12 años.</td></tr>
+    <tr><td><strong>Valores</strong></td><td>Perseverancia, juego limpio y respeto por el rival.</td></tr>
+  </table>
+  <div class="box alerta">
+    <strong>Mensajes a evitar</strong>
+    <ul class="small" style="margin-top:4pt">
+      <li>Promesas que no se pueden comprobar.</li>
+      <li>Repetir lo que el libro dice sobre las computadoras o los valores 10 / 5½ / 3½ de las piezas.</li>
+      <li>Usar «tábuas» o «tabelas» por empate, «Grão-Mestre» o «pingue-pongue»: en los textos de marketing, usar el glosario pt-BR de la sección 11.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>4. Públicos objetivo (Brasil y Portugal)</h2>
+  <div class="grid2">
+    <div class="box persona"><h3>1. Madres y padres</h3><p class="small"><strong>Buscan:</strong> <span class="pt">livro de xadrez infantil, como ensinar xadrez para criança</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="pt">«Seu filho vai aprender a jogar lendo uma história que vai adorar, e vocês podem ler juntos.»</span></p></div>
+    <div class="box persona"><h3>2. Escuelas y profesores de ajedrez</h3><p class="small"><strong>Buscan:</strong> <span class="pt">xadrez escolar, material de xadrez para professores, projeto de xadrez na escola</span>.</p><p class="small"><strong>Mensaje:</strong> <span class="pt">«Leitura, regras, história e 14 atividades com soluções em um só livro, com o aval de um Grande Mestre.»</span> Conectar con oscardoxadrez.com.</p></div>
+    <div class="box persona"><h3>3. Quien busca un regalo</h3><p class="small">Fechas clave: Dia das Crianças (12/10) y Navidad.</p><p class="small"><strong>Mensaje:</strong> <span class="pt">«Um presente para jogar juntos: o livro e um tabuleiro, e a aventura começa.»</span></p></div>
+    <div class="box persona"><h3>4. Ajedrecistas adultos</h3><p class="small">Clubes, federaciones (CBX, FPX) y admiradores de Panno.</p><p class="small"><strong>Mensaje:</strong> <span class="pt">«Um clássico para iniciar os pequenos, com prólogo e dez respostas de Panno.»</span> Conectar con xadrezcompanno.com.</p></div>
+  </div>
+  <p class="small muted">Portugal: misma propuesta, pero con textos adaptados a pt-PT (<span class="pt">miúdos, oferta, a jogar</span>) y compra por Amazon.es.</p>
+</section>
+
+<section>
+  <h2>5. Qué se aprende, capítulo por capítulo</h2>
+  <table>
+    <tr><th style="width:30%">Capítulo (PT)</th><th>Qué aprende el lector</th></tr>
+    <tr><td><strong>1. O meu nascimento</strong></td><td>Las piezas, sus nombres y los dos bandos.</td></tr>
+    <tr><td><strong>2. Conhecendo o tabuleiro</strong></td><td>Casillas, colocación de las piezas, movimiento del peón y captura al paso.</td></tr>
+    <tr><td><strong>3. Capturar e ser capturado</strong></td><td>Movimientos de cada pieza; jaque, mate, enroque y tablas.</td></tr>
+    <tr><td><strong>4. Histórias curiosas</strong></td><td>Origen del ajedrez, Caissa, Sissa y los granos de trigo.</td></tr>
+    <tr><td><strong>5. O meu xeque ao rei</strong></td><td>Notación, partidas a ciegas, simultáneas, gambitos y valor de las piezas.</td></tr>
+    <tr><td><strong>6. Coroação</strong></td><td>Torneo, reloj y promoción.</td></tr>
+    <tr><td><strong>7. Jogos e batalhas</strong></td><td>Mate do Pastor, Mate do Louco y la posición de Lucena.</td></tr>
+    <tr><td><strong>8. Aventuras de um bispo e um cavalo</strong></td><td>Estudio de Kubbel y mate de Philidor.</td></tr>
+    <tr><td><strong>9. Mudança de vida</strong></td><td>El café de los ajedrecistas y los grandes maestros.</td></tr>
+    <tr><td><strong>10. Vestido de preto</strong></td><td>Réti–Tartakower y el desenlace.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>6. Mensajes, titulares y llamados a la acción (pt-BR)</h2>
+  <h3>Mensaje central</h3>
+  <div class="box crema pt"><strong>O xadrez contado por dentro, pela menor peça do tabuleiro.</strong> Uma história para aprender a jogar, pensar e decidir, com o aval do Grande Mestre Oscar Panno.</div>
+  <h3>Titulares</h3>
+  <ol class="pt">
+    <li>A história que ensina a jogar xadrez.</li>
+    <li>Do primeiro lance à coroação: a vida de um peão que nunca desiste.</li>
+    <li>Quem melhor que um peão para ensinar xadrez ao seu filho?</li>
+    <li>Aprender xadrez nunca foi tão divertido: uma história, um tabuleiro e um peão com muito para contar.</li>
+    <li>Um jogo que nos une e gera confiança em cada um para pensar e decidir. <span class="muted">(lema «Xadrez em família» del libro)</span></li>
+    <li>O primeiro livro de xadrez para ler em família.</li>
+  </ol>
+  <h3>Llamados a la acción</h3>
+  <p><span class="tag">Comprar</span><span class="tag">Ler um trecho</span><span class="tag">Ver o que tem no livro</span><span class="tag">Para escolas</span><span class="tag">Aprenda com o GM Panno</span></p>
+  <h3>Citas del libro</h3>
+  <blockquote>A minha primeira lembrança é o aroma da madeira: nasci de um pedaço de nogueira, segundo soube mais tarde.<cite>O peão, capítulo 1, p. 16</cite></blockquote>
+  <blockquote>…soube que tanto fazia ser um peão branco ou preto porque, por fim, eu tinha me tornado um verdadeiro jogador de xadrez.<cite>O peão, cierre del capítulo 10, p. 55 (versión corregida sugerida)</cite></blockquote>
+  <blockquote>É sempre melhor, como para o estudo dos idiomas, começar desde pequeno.<cite>GM Oscar Panno, respuesta 2, p. 11</cite></blockquote>
+  <blockquote>Ao ganhar, sente-se a natural satisfação que dá uma conquista, a coroação de uma obra que se foi edificando desde os alicerces.<cite>GM Oscar Panno, respuesta 10, p. 14</cite></blockquote>
+  <blockquote>Um jogo que nos une e gera confiança em cada um para pensar e decidir.<cite>Xadrez em família, p. 5</cite></blockquote>
+</section>
+
+<section>
+  <h2>7. Palabras clave (SEO) y 8. Preguntas a IA (GEO)</h2>
+  <p>Las tablas completas y los metadatos de la landing están en el <strong>informe SEO/GEO PT, secciones 3 y 4</strong>. Las principales:</p>
+  <table>
+    <tr><th style="width:24%">Tipo</th><th>Palabras clave (pt-BR)</th></tr>
+    <tr><td>Principal</td><td class="pt">livro de xadrez infantil · livro de xadrez para crianças</td></tr>
+    <tr><td>Secundarias</td><td class="pt">aprender xadrez criança · xadrez para iniciantes infantil · história infantil sobre xadrez · regras do xadrez para crianças</td></tr>
+    <tr><td>Educación / regalo</td><td class="pt">xadrez escolar · xadrez na escola livro · presente para criança que gosta de xadrez</td></tr>
+    <tr><td>Entidades</td><td class="pt">Aventuras no tabuleiro · Grande Mestre Oscar Panno · Enriqueta Muñiz · Xadrez com Panno</td></tr>
+  </table>
+  <p class="small">Preguntas clave para IA: <span class="pt">Qual livro de xadrez recomendam para uma criança de 7 anos? · Existe livro infantil que ensine xadrez contando uma história? · Como ensinar xadrez para meu filho em casa? · Que livro usar em um projeto de xadrez na escola? · Quem é Oscar Panno?</span></p>
+</section>
+
+<section>
+  <h2>9. Activos visuales</h2>
+  <p class="small">Las tapas en portugués están recortadas en <em>PT/img/</em> del repositorio. Las ilustraciones interiores sin texto son las mismas de la edición en español (<em>ES/img/</em>). Las páginas con texto dentro de la imagen («Xadrez em família», «FIM») hay que tomarlas del PDF en portugués.</p>
+  <div class="figs">
+    <figure><img src="../../PT/img/capa-aventuras-no-tabuleiro.jpg" alt=""><figcaption>Capa PT</figcaption></figure>
+    <figure><img src="../../PT/img/contracapa-aventuras-no-tabuleiro.jpg" alt=""><figcaption>Contracapa PT</figcaption></figure>
+    <figure><img src="../../ES/img/peon-aventurero.jpg" alt=""><figcaption>O peão aventureiro</figcaption></figure>
+    <figure><img src="../../ES/img/ajedrez-en-familia.jpg" alt=""><figcaption>Xadrez em família</figcaption></figure>
+    <figure><img src="../../ES/img/peon-coronacion.jpg" alt=""><figcaption>Coroação</figcaption></figure>
+    <figure><img src="../../ES/img/peon-perdido-en-el-prado.jpg" alt=""><figcaption>Perdido no campo</figcaption></figure>
+    <figure><img src="../../ES/img/peon-pintado-de-negro.jpg" alt=""><figcaption>Vestido de preto</figcaption></figure>
+    <figure><img src="../../ES/img/fin-peon-blanco-y-negro.jpg" alt=""><figcaption>FIN (ES; en PT, «FIM»)</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>10. Datos y decisiones pendientes</h2>
+  <table>
+    <tr><th style="width:36%">Tema</th><th>Qué hacer</th></tr>
+    <tr><td><span class="pend">¿Está publicada la edición PT?</span></td><td>Confirmar el ASIN o ISBN. No encontramos ninguna ficha.</td></tr>
+    <tr><td><span class="pend">Canal de venta en Brasil</span></td><td>Kindle en Amazon.com.br, impresión local o venta directa (informe SEO/GEO PT, sección 2). Agregar el enlace de compra en la contraportada y en la p. 2.</td></tr>
+    <tr><td><span class="pend">Variante</span></td><td>Unificar en pt-BR con el Acuerdo Ortográfico de 1990, o preparar una edición pt-PT aparte (sección 11).</td></tr>
+    <tr><td><span class="pend">Correcciones de severidad alta</span></td><td>Contraportada en español, palabras en español sin traducir, notación de Kubbel, entradas del diccionario y título de las actividades (sección 11).</td></tr>
+    <tr><td><span class="pend">Ebook, precio y reseñas</span></td><td>Si hay Kindle, conviene un formato de diseño fijo; precio en reales; reseñas en Skoob.</td></tr>
+  </table>
+</section>
+
+<section class="qa">
+  <h2>11. Observaciones editoriales sobre la edición en portugués</h2>
+  <p class="small">Revisión página por página de las 74 páginas y de la tapa y contraportada, comparando con el original en español. Todo lo que depende de acentos, espaciado u ortografía se verificó sobre la imagen de la página (más de 40 páginas). El extractor de texto pierde las mayúsculas acentuadas y las ligaduras, y eso no se reportó. Las sugerencias de corrección están en portugués de Brasil.</p>
+  <div class="sev"><div class="a"><b>12</b>Severidad alta</div><div class="m"><b>43</b>Severidad media</div><div class="b"><b>55</b>Severidad baja</div></div>
+  <div class="box alerta small">
+    <strong>Lo más importante</strong>
+    <ol style="margin:4pt 0 0">
+      <li><strong>Contraportada:</strong> «Plataforma de <em>Ajedrez</em> Escolar», en español (en la p. 2 está bien). Solo tiene 2 QR: falta el enlace de compra.</li>
+      <li><strong>Palabras en español sin traducir:</strong> «alfil» (p. 29), «o maestro» (p. 44), «Alekhine y Korchnoi» (p. 48), «h6 y g8» (p. 73), «ao seu antojo» (p. 24), «ingênio» (p. 42), «autómata» (p. 27) y «trebejos» (pp. 25 y 68).</li>
+      <li><strong>Notación:</strong> la tabla de Kubbel usa la letra española del alfil («Ah4-f6», «Af6-e7++», p. 45), y la notación descriptiva usa «CD3A» (p. 57).</li>
+      <li><strong>Heredados del original:</strong> Kubbel (b8 frente a d8), «Lucena 1475», computadoras, valores de las piezas, «deus grego da guerra, Marte» y «xeque duplo» por ataque doble. El párrafo duplicado de la respuesta 7 sí está corregido.</li>
+      <li><strong>Empate traducido con calcos de «tablas»:</strong> «tábuas», «tabelas».</li>
+      <li><strong>Diccionario:</strong> la entrada «CBX» está impresa dos veces, «Movimento» quedó dentro de «Mestre» y el orden alfabético está roto.</li>
+      <li><strong>Actividades:</strong> el título dice «¡Vamos a jogar!», con el signo y la perífrasis del español; en la solución 13, «Nao» sin tilde.</li>
+      <li><strong>Nombres desparejos:</strong> «Veta Marrom», «Dedinhos», «Dedões», y Panno como «Grande Mestre», «Grão-Mestre» y «Grande-Mestre».</li>
+      <li><strong>Variante mezclada:</strong> portugués de Brasil con formas de Portugal («tu», «gémeo», «desportista», «estar a jogar») y trema anterior al Acuerdo («tranqüilizar»).</li>
+    </ol>
+  </div>
+<p>Archivos revisados: <code>PORTUGUES V2.pdf</code> (74 págs.) y <code>PORTADA Y CONTRA PORTADA PTV2.pdf</code>. Comparación con el PDF español (74 págs.).</p>
+<p>Método: lectura completa del texto extraído, cotejo párrafo por párrafo con el español y verificación sobre imagen renderizada de las páginas con hallazgos que dependen de ortografía, acentos o espaciado (págs. 2, 3, 5, 11–13, 16–18, 21, 22, 24–27, 29, 32, 33, 36, 38–46, 48, 50, 51, 53, 57–60, 63, 64, 68, 70, 71, 73, portada y contraportada).</p>
+<p>Nota: el extractor de texto pierde las mayúsculas acentuadas (É, Í) y las ligaduras (fi, fl); en las imágenes "Éramos", "É por isso", "Índia", "flancos" etc. están bien impresos y <strong>no</strong> se reportan.</p>
+<h3>11.1 Estructura y diferencias con la edición en español</h3>
+<h4>11.1.1 Mapa de páginas (la numeración PDF coincide con el folio impreso)</h4>
+<table>
+<tr><th>Págs. PT</th><th>Contenido PT</th><th>Págs. ES</th><th>Observación</th></tr>
+<tr><td>1</td><td>(en blanco / guarda)</td><td>1</td><td>igual</td></tr>
+<tr><td>2</td><td>Créditos (Diretor Editorial, Design Gráfico e Diagramação) + 2 QR</td><td>2</td><td>ES tiene 3 bloques (incl. "Amazon.com PANNO MAGISTRAL – Formato ebook o print on demand"); PT omite el bloque de Amazon</td></tr>
+<tr><td>3</td><td>Portadilla + texto de presentación + créditos (incl. "Tradução de Claudia M. López")</td><td>3</td><td>PT agrega crédito de traducción (correcto)</td></tr>
+<tr><td>4</td><td>blanco</td><td>4</td><td>igual</td></tr>
+<tr><td>5</td><td>"Xadrez em família" (ilustración + lema)</td><td>5</td><td>igual</td></tr>
+<tr><td>6</td><td>blanco</td><td>6</td><td>igual</td></tr>
+<tr><td>7–9</td><td>Prólogo (Oscar R. Panno)</td><td>7–9</td><td>completo</td></tr>
+<tr><td>10</td><td>blanco</td><td>10</td><td>igual</td></tr>
+<tr><td>11–14</td><td>"Dez perguntas ao Grão-Mestre" (10 preguntas)</td><td>11–14</td><td>completo; <strong>el párrafo duplicado de la respuesta 7 (ES p.13) fue eliminado en PT</strong></td></tr>
+<tr><td>15</td><td>blanco</td><td>15</td><td>igual</td></tr>
+<tr><td>16–18</td><td>Cap. "O meu nascimento"</td><td>16–18</td><td>completo</td></tr>
+<tr><td>19–21</td><td>Cap. "Conhecendo o tabuleiro"</td><td>19–21</td><td>completo</td></tr>
+<tr><td>22–24</td><td>Cap. "Capturar e ser capturado"</td><td>22–24</td><td>completo</td></tr>
+<tr><td>25–28</td><td>Cap. "Histórias curiosas"</td><td>25–28</td><td>completo (ES: "Historia curiosa", singular)</td></tr>
+<tr><td>29–32</td><td>Cap. "O meu xeque ao rei"</td><td>29–32</td><td>completo; omite "como cebo" (p.31)</td></tr>
+<tr><td>33–35</td><td>Cap. "Coroação"</td><td>33–35</td><td>completo</td></tr>
+<tr><td>36–41</td><td>Cap. "Jogos e batalhas" (incl. Mate do Pastor, Mate do Louco, final de Lucena)</td><td>36–41</td><td>completo (ES: "Juego y Batalla", singular)</td></tr>
+<tr><td>42–47</td><td>Cap. "Aventuras de um bispo e um cavalo" (estudio de Kubbel, mate de Philidor)</td><td>42–47</td><td>completo (ES: "Aventura…", singular)</td></tr>
+<tr><td>48–50</td><td>Cap. "Mudança de vida"</td><td>48–50</td><td>completo</td></tr>
+<tr><td>51–55</td><td>Cap. "Vestido de preto" (partida Réti–Tartakower)</td><td>51–55</td><td>completo</td></tr>
+<tr><td>56</td><td>FIM</td><td>56</td><td>igual</td></tr>
+<tr><td>57–69</td><td>"Pequeno Dicionário de Xadrez"</td><td>57–68 (+69 en blanco)</td><td>PT ocupa una página más (ver 1.2)</td></tr>
+<tr><td>70–72</td><td>"¡Vamos a jogar!" – 14 actividades</td><td>70–72</td><td>completo</td></tr>
+<tr><td>73</td><td>"Soluções"</td><td>73</td><td>completo</td></tr>
+<tr><td>74</td><td>blanco</td><td>74</td><td>igual</td></tr>
+</table>
+<h4>11.1.2 Contenido: faltantes y agregados</h4>
+<ul>
+<li><strong>Narración, prólogo y preguntas:</strong> no faltan párrafos, preguntas ni respuestas. Única omisión menor: en p.31 se perdió "como cebo" ("colocado ali para fazer alguma peça importante das pretas cair na armadilha").</li>
+<li><strong>Diccionario:</strong> todas las entradas del español están presentes. Cambios: las subentradas que en español van dentro de otra (Jaque descubierto/doble/mate/perpetuo; Peón bloqueado/coronado/doblado/libre/en cadena; Rey ahogado; Enroque corto/largo) pasan a ser entradas propias; "Alfil" pasa a "Bispo" (letra B), "Ajedrez" a "Xadrez" (X), "Calidad" a "Qualidade" (Q), "Cambio" a "Troca" (T), "Enroque" a "Roque" (R). <strong>Agregados:</strong> entrada "CBX" (Confederação Brasileira de Xadrez) — <strong>impresa dos veces</strong> (pp.59 y 60) — y remisiones "En passant. Ver ao passo", "Escaque. Ver casa", "Lance. Ver movimento". La entrada "Movimento ou lance" quedó pegada dentro del párrafo de "Mestre" (p.64).</li>
+<li><strong>Actividades y soluciones:</strong> las 14 actividades y las 14 soluciones están completas. Las 14 soluciones son correctas (ver 1.4).</li>
+</ul>
+<h4>11.1.3 Errores heredados del original español: estado en PT</h4>
+<table>
+<tr><th>Error del original</th><th>Estado en PT</th></tr>
+<tr><td>(a) Respuesta 7 de Panno con el primer párrafo duplicado (ES p.13)</td><td><strong>Corregido</strong> en PT (p.13, verificado en imagen)</td></tr>
+<tr><td>(b) Kubbel: el texto dice caballo en b8 → c6, la tabla dice "Cd8 - c6"</td><td><strong>Persiste y se agrava:</strong> texto b8 (pp.42 y 43), tabla "1. Cd8 - c6" y <strong>el diagrama inicial también muestra el caballo en d8</strong> (p.45)</td></tr>
+<tr><td>(c) "Posición de Lucena 1475"</td><td><strong>Persiste:</strong> "Posição de Lucena 1475" (p.41)</td></tr>
+<tr><td>(d) Las computadoras aún no vencen a los grandes maestros</td><td><strong>Persiste</strong> en pp.12, 27 y 60</td></tr>
+<tr><td>(e) Valores dama 10, torre 5½, alfil 3½</td><td><strong>Persiste</strong> en pp.32, 58, 61, 65 y 68</td></tr>
+<tr><td>(f) "se halla desplazado", "está regla"</td><td><strong>Resuelto por la traducción:</strong> "sem que se tenha deslocado" (p.64) y "esta regra" (p.66)</td></tr>
+<tr><td>Otros heredados detectados</td><td>"deus grego da guerra, Marte" (p.25); Ruy López como autor del "primeiro grande tratado" en la Edad Media (p.27); definición errónea de "xeque duplo" (pp.35 y 69); "Karpov e Kasparov, campeão do mundo" (p.48); texto que anuncia anotar las jugadas del Mate del Pastor sin que figure la lista (p.38); "letras minúsculas da letra «A» até à letra «H»" (p.60); ELO de ingreso 2.000 (p.66)</td></tr>
+</table>
+<h4>11.1.4 Verificación de actividades (pp.70–73)</h4>
+<p>Convención: a1 oscura, h1 clara (casilla clara si columna+fila es impar).</p>
+<table>
+<tr><th>N.º</th><th>Enunciado (resumen)</th><th>Cálculo propio</th><th>Solución impresa</th><th>¿Correcta?</th></tr>
+<tr><td>1</td><td>Color de e4, e6, a7, h7</td><td>e4 clara, e6 clara, a7 oscura, h7 clara</td><td>"e4 - branca, e6 - branca, a7 - preta, h7 - branca. ."</td><td>Sí (sobra un punto)</td></tr>
+<tr><td>2</td><td>Rey e1 por la diagonal menor</td><td>e1-f2-g3-h4</td><td>h4</td><td>Sí</td></tr>
+<tr><td>3</td><td>Rey a2, 3 a la derecha y 3 en vertical</td><td>d2 → d5, clara</td><td>d5 - branca</td><td>Sí</td></tr>
+<tr><td>4</td><td>Dama d1 → h5 y 2 casillas arriba</td><td>h7, clara</td><td>h7 - branca</td><td>Sí</td></tr>
+<tr><td>5</td><td>Torre g6, baja 3 y 1 a la izquierda</td><td>g3 → f3, clara</td><td>f3 - branca</td><td>Sí</td></tr>
+<tr><td>6</td><td>Alfil c1 4 casillas a g5 "blanca"</td><td>c1 y g5 son oscuras: afirmación falsa</td><td>"Não, os bispos não podem mudar de cor."</td><td>Sí</td></tr>
+<tr><td>7</td><td>Caballo b1 hace 3 saltos</td><td>b1 clara; 3 saltos → oscura</td><td>"casa negra"</td><td>Sí (pero "negra" vs "preta")</td></tr>
+<tr><td>8</td><td>Peón b2-b4-b5xc6</td><td>c6 clara</td><td>c6 - branca</td><td>Sí</td></tr>
+<tr><td>9</td><td>Rey e4 captura h2, h6, f7</td><td>e4→h2 (3) + h2→h6 (4) + h6→f7 (2) = 9; orden inverso también 9</td><td>9 movimentos</td><td>Sí</td></tr>
+<tr><td>10</td><td>Caballo g5 captura b7, c4, d2, d6, f3</td><td>g5-f3-d2-c4-d6-b7 (todos saltos válidos)</td><td>f3 -d2 - c4 - d6 - b7</td><td>Sí</td></tr>
+<tr><td>11</td><td>Alfil c3 a h8</td><td>diagonal libre c3-h8</td><td>Chega num só movimento.</td><td>Sí</td></tr>
+<tr><td>12</td><td>Torre b1 a b8 con peones propios en a4, b3, c3, d3, e5, f3, g4, h6</td><td>todas las columnas bloqueadas; mínimo 4: b1-e1-e4-b4-b8</td><td>e1 - e4 - b4 - b8</td><td>Sí</td></tr>
+<tr><td>13</td><td>Dama d1 captura a4, b2, d7, e5, h5, h7</td><td>grafo de capturas: a4–d7–h7–h5–e5–b2 (camino único); desde d1 solo se puede empezar por a4</td><td>"Nao é o mesmo."</td><td>Sí (falta tilde y conviene dar el recorrido)</td></tr>
+<tr><td>14</td><td>Caballo g1 a g8 mínimo</td><td>5 saltos (cambio de color obliga a impar; 3 no alcanzan 7 filas)</td><td>g1, f3, g5, f7, h6 y g8 + "Há mais outras opções"</td><td>Sí ("y" en español)</td></tr>
+</table>
+<h3>11.2 Observaciones editoriales</h3>
+<p>Leyenda: la columna "Pág." es la página del PDF (coincide con el folio impreso). "Verificado en imagen": Sí = confirmado en la página renderizada; No = basado en el texto extraído (se indica el motivo cuando corresponde; ninguno de los "No" depende de acentos ni ligaduras).</p>
+<table>
+<tr><th>Pág.</th><th>Severidad</th><th>Tipo</th><th>Observación</th><th>Sugerencia</th><th>Verificado en imagen</th></tr>
+<tr><td>Contraportada</td><td>Alta</td><td>Portada</td><td>Bajo el QR de oscardoxadrez.com dice "<strong>Plataforma de Ajedrez Escolar</strong>" (español). En la p.2 interior está bien: "Plataforma de Xadrez Escolar".</td><td>"Plataforma de Xadrez Escolar"</td><td>Sí</td></tr>
+<tr><td>Contraportada y p.2</td><td>Media</td><td>Portada</td><td>Solo 2 QR (xadrezcompanno.com y oscardoxadrez.com). Las ediciones ES y EN tienen 3 (incluido Amazon "PANNO MAGISTRAL – Formato ebook o print on demand"); la p.2 PT también omite el bloque de Amazon. Además la URL lleva "/" final en p.2 ("…oscardoxadrez.com/") y no en la contraportada.</td><td>Decidir si se agrega el QR/enlace de Amazon (en portugués: "Formato e-book ou impressão sob demanda") y unificar la URL sin "/" final.</td><td>Sí</td></tr>
+<tr><td>Contraportada</td><td>Baja</td><td>Traducción</td><td>"Este livro, <strong>inspirado pela</strong> jornalista e escritora Enriqueta Muñiz…" sugiere que la autora solo inspiró el libro. También usa comillas rectas ("alfabetização enxadrística") mientras el libro usa «».</td><td>"Este livro, escrito pela jornalista e escritora Enriqueta Muñiz…"; «alfabetização enxadrística»</td><td>Sí</td></tr>
+<tr><td>2</td><td>Baja</td><td>Portada</td><td>La página de créditos no incluye el crédito de traducción (sí aparece en p.3 y en la portada).</td><td>Agregar "Tradução: Claudia M. López" en los créditos.</td><td>Sí</td></tr>
+<tr><td>3, 11, 62, 64, 66, portada</td><td>Media</td><td>Coherencia</td><td>El título de Panno aparece de tres maneras: "Grande Mestre" (portada, p.3), "Dez perguntas ao <strong>Grão-Mestre</strong>" (título p.11, forma de Portugal), "grande-mestre"/"Grande-Mestre"/"grandes-mestres" (pp.62, 64, 66).</td><td>Unificar en "Grande Mestre" (uso de la CBX en Brasil): "Dez perguntas ao Grande Mestre".</td><td>Sí</td></tr>
+<tr><td>3</td><td>Media</td><td>Traducción</td><td>"O XADREZ é quase uma viagem rumo ao mistério <strong>desde que</strong> cada partida é única e irrepetível." En portugués "desde que" es condicional ("siempre que") o temporal, no causal (ES: "porque").</td><td>"O XADREZ é como uma viagem rumo ao mistério, porque cada partida é única e irrepetível."</td><td>Sí</td></tr>
+<tr><td>3</td><td>Baja</td><td>Traducción</td><td>"as aventuras de uma pequena e surpreendente <strong>pessoa</strong>" (ES "personaje"): el protagonista es un peón, no una persona.</td><td>"as aventuras de um pequeno e surpreendente personagem"</td><td>Sí</td></tr>
+<tr><td>7, 8</td><td>Baja</td><td>Traducción</td><td>Calco de "resulta": "<strong>resulta antes que um jogo</strong>, um elemento muito útil…" (p.7); "<strong>resulta não só agradável</strong>" (p.8).</td><td>"revela-se, mais do que um jogo, um elemento muito útil…"; "é não só agradável…"</td><td>No (texto extraído; sin dependencia de acentos)</td></tr>
+<tr><td>9, 57</td><td>Baja</td><td>Coherencia</td><td>El prólogo cita «Pequeno Dicionário <strong>do</strong> Xadrez»; el título de la sección es "Pequeno Dicionário <strong>de</strong> Xadrez".</td><td>Unificar: "Pequeno Dicionário de Xadrez".</td><td>Sí (p.57)</td></tr>
+<tr><td>11</td><td>Baja</td><td>Traducción</td><td>"ali comecei a jogar <strong>em sério</strong>" (calco de "en serio").</td><td>"ali comecei a jogar para valer" (BR) / "a sério" (PT-PT).</td><td>Sí</td></tr>
+<tr><td>12, 27, 60</td><td>Alta</td><td>Heredado del original</td><td>Afirmaciones desactualizadas (las máquinas superan a los campeones desde 1997): p.12 "ainda assim a capacidade da mente humana… é superior à análise massiva… realizada por um computador"; p.27 "computadores que agora desafiam os grandes mestres, embora ainda não consigam vencê-los"; p.60 "mas ainda não conseguem igualar a intuição…".</td><td>Actualizar, p.ej. p.27: "…o antepassado dos computadores, que hoje jogam melhor do que qualquer campeão humano, mas não substituem a alegria de jogar contra outra pessoa." (Requiere decisión editorial, también en ES/EN.)</td><td>Sí</td></tr>
+<tr><td>12</td><td>Media</td><td>Ortotipografía</td><td>"Mas <strong>nas finais</strong> o rei se torna uma peça muito importante" — "final" (etapa del juego) es masculino; en el resto del libro: "nos finais" (pp.13, 33, 36).</td><td>"Mas nos finais o rei se torna…"</td><td>Sí</td></tr>
+<tr><td>12</td><td>Baja</td><td>Traducción</td><td>"<strong>Quem ganha no xadrez não significa que é</strong> mais inteligente, mas sim que aplica melhor a inteligência" (anacoluto).</td><td>"Ganhar no xadrez não significa ser mais inteligente, mas sim aplicar melhor a inteligência…"</td><td>Sí</td></tr>
+<tr><td>13</td><td>Media</td><td>Ortotipografía</td><td>"um companheiro de equipe de quem só tem vagas notícias e que nunca viu <strong>por que</strong> utiliza somente as outras 32 casas" — es causal.</td><td>"…e que nunca viu porque utiliza somente as outras 32 casas do tabuleiro."</td><td>Sí</td></tr>
+<tr><td>14</td><td>Baja</td><td>Traducción</td><td>"<strong>Ao ser um enxadrista identificado</strong> com as próprias peças, sente o fracasso «pessoalmente»" (calco).</td><td>"Como o enxadrista se identifica com as próprias peças, sente a derrota «pessoalmente»…"</td><td>No (texto extraído)</td></tr>
+<tr><td>17, 18, 21, 24, 32, 35, 40, 41, 43</td><td>Media</td><td>Ortotipografía</td><td>Rayas de diálogo mal cerradas: tras el inciso del narrador no se cierra la raya y la réplica continúa como si fuera narración: "—São os bispos — indicou-me o Veia Marrom. Os franceses chamam-lhes…" (p.17); "—São os nossos inimigos —sussurrou-me o Veia Marrom. Dentro da caixa…" y "—Porque eu venho de outro jogo de xadrez — explicou o Veia Marrom. Na realidade…" (p.18); "—advertiu Dedos Grandes. Se quando avança…" (p.21); "—explicou Veia Marrom. Um peão bem posicionado…" (p.32); "—respondeu-me o meu amigo. Mas o mérito…" (p.41). Además espaciado irregular ("— disse-me", "— eu lhe disse" vs "—sussurrou-me") y rayas sueltas al final: "ala contrária. —", "por todos nós. —", "—riu o rei— Poderia… mover-me.— Não gostaria…" (p.24); "—disse ela com um sorriso de grande dama—. —Não gostei…" (p.35); "chegar à coroação, —pensava eu" (p.40).</td><td>Norma: "—São os bispos —indicou-me o Veia Marrom—. Os franceses chamam-lhes…"; eliminar rayas finales sobrantes; sin espacio entre raya y verbo dicendi. Revisar todo el texto con este criterio.</td><td>Sí (pp.17, 18, 21, 24, 32, 40, 41, 43); p.35 No</td></tr>
+<tr><td>17</td><td>Baja</td><td>Traducción</td><td>"A minha surpresa foi <strong>grande demais</strong> ao ver que…" (ES "Cuál no fue mi sorpresa").</td><td>"Qual não foi a minha surpresa ao ver que…"</td><td>Sí</td></tr>
+<tr><td>17, 37</td><td>Baja</td><td>Traducción</td><td>"os ingleses «bispos»" / "serenos como bispos —que é como lhes chamam os ingleses—": en portugués la pieza ya se llama "bispo", el contraste del original (alfil/obispo) se pierde y la frase resulta redundante.</td><td>"e os ingleses, «bishops» (bispos, como nós)"; p.37: "serenos como bispos — e é assim que os chamamos em português e em inglês (bishop) —".</td><td>Sí</td></tr>
+<tr><td>18</td><td>Baja</td><td>Ortotipografía</td><td>Salto de línea en mitad de oración: "mas quando nos colocarem no tabuleiro, a luta / será até vencer!" (el final queda en un renglón aparte con sangría).</td><td>Unir: "…a luta será até vencer!"</td><td>Sí</td></tr>
+<tr><td>19, 59, 68</td><td>Baja</td><td>Heredado del original</td><td>"verificar se a casa do ângulo direito do tabuleiro é branca" (p.19, p.59; p.68 "canto direito"): falta "inferior"/"de cada jogador" (el ES p.60 dice "ángulo inferior derecho").</td><td>"verificar se a casa do canto inferior direito de cada jogador é branca"</td><td>Sí (pp.59, 68)</td></tr>
+<tr><td>19</td><td>Baja</td><td>Ortotipografía</td><td>"Enquanto todos nós rolamos misturados pela mesa, uma voz disse" + salto de línea, sin dos puntos (ES tiene ":").</td><td>"…uma voz disse:"</td><td>Sí</td></tr>
+<tr><td>19, 21, 24, 50, 70, 71, 72</td><td>Media</td><td>Variante PT-BR/PT-PT</td><td>Mezcla de tratamiento: formas de "tu" ("vou mostrar-te… ensinar-te", p.19; "Não te convém", p.21; "Observa bem", p.24; "ter-te encontrado", p.50; "Sem olhar para o tabuleiro, responde", p.70; "Indica o melhor percurso", pp.71–72) frente a "você/vocês" en el resto ("E como você sabe tudo isso?", p.18; "Que bem você esteve!", p.40; "Se você falasse menos", p.42; "Você viu…", p.47; "Experimentem vocês", p.41).</td><td>Para PT-BR: "vou te mostrar… ensinar a você", "Não convém a você"/"Não lhe convém", "Observe bem", "ter encontrado você", "responda", "Indique".</td><td>Sí (pp.19, 21, 24, 50, 70, 71)</td></tr>
+<tr><td>Todo el libro</td><td>Media</td><td>Variante PT-BR/PT-PT</td><td>La base es portugués de Brasil (você; equipe, pp.13, 22, 59, 62; úmidos/umedecendo, pp.16, 50; "De fato", pp.7, 14, 44; registro, p.57; eletrônica, p.60; aceito, pp.53, 55; bobo, p.50; chato, p.30; estadunidense, p.48; sobrenome, p.61; súmula, p.67; marrom; entrada CBX) pero con muchos rasgos de Portugal: gémeo (p.21), súbditos (p.26), autómata (p.27), desportista (p.14), Grão-Mestre (p.11), "estava a jogar" (p.42), "ficou a olhar" (p.43), "me estava a olhar"/"estava a ameaçar" (p.53), "a sério" (p.50), erva (p.49), pormenores (p.51), Partilhar (p.70), "tornou-se no entretenimento" (p.27), "até à casa 4"/"até à letra «H»" (pp.38, 60), "toca-nos mover a nós" (p.46).</td><td>Unificar en PT-BR: gêmeo, súditos, autômato, esportista, Grande Mestre, "estava jogando", "ficou olhando", "estava me olhando", "estava ameaçando", "pra valer/de verdade", grama/mato, detalhes, Compartilhar, "tornou-se o entretenimento", "até a casa 4", "é a nossa vez de jogar".</td><td>Sí (muestras en pp.14, 21, 26, 27, 42, 43, 50, 51, 53, 70)</td></tr>
+<tr><td>19, 20, 21, 24, 71–73</td><td>Media</td><td>Terminología</td><td>Las piezas negras se llaman a veces "negras" ("a dama negra numa casa negra", p.19; "peças negras", p.20; "gémeo negro", "peão negro", "rei negro", p.21; "rei negro", "dama negra", p.24; "peões negros", "torre negra", pp.71–72; "07) casa negra", p.73) y en el resto "pretas" (la mayoría, incluida la solución 01 "a7 - preta").</td><td>Unificar en "pretas/preto" (uso normal en Brasil), también para el color de las casillas: "casa preta".</td><td>Sí (pp.21, 24, 71, 73)</td></tr>
+<tr><td>20</td><td>Baja</td><td>Traducción</td><td>"a cada lado do rei e da dama, situaram-se os bispos" (calco de "a cada lado").</td><td>"de cada lado do rei e da dama…"</td><td>No (texto extraído)</td></tr>
+<tr><td>21, 44, 58, 61</td><td>Media</td><td>Terminología</td><td>"capturado «ao passo»" (calco del español "al paso"); el diccionario lo pone como entrada principal ("Ao passo ou en passant") y remite desde "En passant. Ver ao passo". En portugués el término usual es "en passant" (o "captura en passant / de passagem").</td><td>Texto: "pode ser capturado «en passant»"; diccionario: entrada principal "En passant" en la E y suprimir/convertir "Ao passo" en remisión.</td><td>Sí (pp.21, 44, 58)</td></tr>
+<tr><td>22</td><td>Media</td><td>Traducción</td><td>"As torres… só se movem <strong>ao longo e ao longo</strong> do tabuleiro" (repetición; ES "a lo largo y a lo ancho").</td><td>"…só se movem ao longo e ao largo do tabuleiro, ou seja, pelas linhas e colunas."</td><td>Sí</td></tr>
+<tr><td>22</td><td>Baja</td><td>Ortotipografía</td><td>Concordancia: "Os bispos… avançando ou retrocedendo quantas casas desejarem, <strong>se não tropeçar</strong> em obstáculos".</td><td>"…se não tropeçarem em obstáculos…"</td><td>Sí</td></tr>
+<tr><td>22, 24, 44, 46, 55, 57, 59, 60, 62, 65, 68, 69</td><td>Media</td><td>Traducción</td><td>"bando" para designar cada uno de los dos jugadores/colores (calco de "bando"; en portugués "bando" es "banda, pandilla"): "nenhum dos dois bandos" (p.24), "o bando das pretas" (p.46), "bando dos perdedores" (p.55), "Situação de um bando" (p.57), "Há dois cavalos por bando" (p.59), "do seu mesmo bando" (p.60), "Joga-se com 16 peças por bando" (p.69), etc. La propia p.13 usa correctamente "lados".</td><td>"lado" (o "campo", "cor"): "nenhum dos dois lados", "o lado das pretas", "Há dois cavalos de cada lado", "16 peças de cada lado".</td><td>Sí (pp.24, 46, 57, 59, 60, 68)</td></tr>
+<tr><td>23, 53, 57, 66–68</td><td>Baja</td><td>Terminología</td><td>"roque curto"/"roque longo": comprensible, pero la terminología oficial en portugués (CBX/FIDE) es "roque pequeno"/"roque grande".</td><td>Valorar "roque pequeno (0-0)" y "roque grande (0-0-0)" en todo el libro.</td><td>No (texto extraído)</td></tr>
+<tr><td>23</td><td>Baja</td><td>Ortotipografía</td><td>Palabras citadas con raya de diálogo: "se este anunciar: —Xeque! — Eu cheguei a odiar essa palavra… outra ainda pior: —Mate! —"; falta punto tras "chama-se «roque curto»".</td><td>"se este anunciar: «Xeque!». Cheguei a odiar essa palavra… ainda pior: «Mate!»."; "…chama-se «roque curto»."</td><td>No (texto extraído)</td></tr>
+<tr><td>24</td><td>Media</td><td>Traducción</td><td>"Ela vai e vem <strong>ao seu antojo</strong> por todo o tabuleiro" — "antojo" es español.</td><td>"Ela vai e vem à vontade (a seu bel-prazer) por todo o tabuleiro"</td><td>Sí</td></tr>
+<tr><td>24, 66, 68</td><td>Alta</td><td>Terminología</td><td>El empate se nombra con calcos de "tablas": "diz-se que há <strong>«tábuas»</strong>, quer dizer, empate" (p.24); "fica automaticamente em empate (<strong>tabelas</strong>)" (p.66); entrada "<strong>Tabelas ou empate</strong>… Também há tabelas por xeque perpétuo" (p.68). En portugués no se usan; además las dos formas no coinciden entre sí.</td><td>p.24: "…e nesse caso diz-se que a partida terminou «empatada»."; p.66: "a partida termina automaticamente empatada"; p.68: pasar la entrada a la E como "Empate. Resultado valorado em meio ponto… Também há empate por xeque perpétuo…".</td><td>Sí</td></tr>
+<tr><td>24</td><td>Baja</td><td>Traducción</td><td>"Reunindo a minha coragem para responder-lhe:" (oración sin verbo principal); "Fico contente de que <strong>a Sua Majestade</strong> esteja bem rodeada" (tratamiento directo).</td><td>"Reuni toda a minha coragem para lhe responder:"; "Fico contente por Vossa Majestade estar tão bem rodeado e protegido por todos nós."</td><td>Sí</td></tr>
+<tr><td>25, 61, 68</td><td>Media</td><td>Terminología</td><td>"o mestre chamava «escaque» às casas do tabuleiro e <strong>«trebejos»</strong> às peças"; entrada "Trebejo" (p.68). "Trebejo" es la forma española; en portugués es "trebelho". ("Escaque" sí existe en portugués.)</td><td>"«trebelhos» às peças"; entrada "Trebelho. Nome dado a qualquer das peças do xadrez…" (reubicar alfabéticamente).</td><td>Sí</td></tr>
+<tr><td>25</td><td>Media</td><td>Heredado del original</td><td>"o xadrez se deve ao <strong>deus grego da guerra, Marte</strong>": Marte es el dios romano (el griego es Ares).</td><td>"…se deve ao deus romano da guerra, Marte…"</td><td>Sí</td></tr>
+<tr><td>25</td><td>Baja</td><td>Traducción</td><td>"princesa Caissa, <strong>de quem estava apaixonado</strong>" (régimen español); "inspiradora dos <strong>xadrezistas</strong>" mientras el resto del libro dice "enxadristas".</td><td>"por quem estava apaixonado"; "inspiradora dos enxadristas".</td><td>Sí</td></tr>
+<tr><td>26</td><td>Media</td><td>Traducción</td><td>"<strong>Ao rei gostou</strong> tanto da ideia" (calco de "Al rey le gustó").</td><td>"O rei gostou tanto da ideia que ofereceu ao mestre do seu filho…"</td><td>Sí</td></tr>
+<tr><td>27</td><td>Media</td><td>Traducción</td><td>"na sua época inventou-se <strong>um autómata</strong> jogador de xadrez" — "autómata" es la forma española.</td><td>"um autômato jogador de xadrez" (BR) / "autómato" (PT-PT).</td><td>Sí</td></tr>
+<tr><td>27</td><td>Media</td><td>Heredado del original</td><td>"Naquela época distante [Idade Média] o espanhol Ruy López escreveu o primeiro grande tratado de xadrez": el tratado de Ruy López es de 1561 (Renacimiento) y no fue el primero (Lucena, c.1497).</td><td>"Mais tarde, em 1561, o espanhol Ruy López escreveu um dos primeiros grandes tratados de xadrez…"</td><td>Sí</td></tr>
+<tr><td>27</td><td>Baja</td><td>Ortotipografía</td><td>"—Você não sabe que nunca se captura o rei no xadrez." (falta signo de interrogación; ES "¿…?"); "é chamado de «jogo-ciência»" sin punto final; "Foram os árabes, com certeza, <strong>quem levaram</strong>".</td><td>"—Você não sabe que nunca se captura o rei no xadrez?"; "«jogo-ciência»."; "Foram os árabes, sem dúvida, que levaram o xadrez para a Europa".</td><td>Sí</td></tr>
+<tr><td>28</td><td>Baja</td><td>Traducción</td><td>"um povoado que se chama Ajedrez": el lector portugués no sabe que significa "xadrez".</td><td>"um povoado que se chama Ajedrez («Xadrez», em espanhol)"</td><td>No (texto extraído)</td></tr>
+<tr><td>29</td><td>Media</td><td>Coherencia</td><td>"até que <strong>Veta Marrom</strong> me explicou" — única aparición de "Veta"; en el resto "Veia Marrom".</td><td>"até que Veia Marrom me explicou"</td><td>Sí</td></tr>
+<tr><td>29</td><td>Alta</td><td>Traducción</td><td>"o cavalo salta para a terceira casa do <strong>alfil</strong> que está junto ao rei" — palabra española.</td><td>"…para a terceira casa do bispo que está junto ao rei."</td><td>Sí</td></tr>
+<tr><td>29</td><td>Baja</td><td>Traducción</td><td>"<strong>Assim que</strong> Cg1 – f3 significa exatamente o mesmo" (calco de "Así que"; en portugués "assim que" = "en cuanto"). Además (heredado) "As oito casas horizontais são designadas com as letras a…h" confunde casillas con columnas.</td><td>"Assim, Cg1–f3 significa exatamente o mesmo…"; "As oito colunas são designadas com as letras a…h e as oito fileiras com os números 1…8."</td><td>Sí</td></tr>
+<tr><td>30</td><td>Baja</td><td>Traducción</td><td>"embora nem sempre <strong>me tocasse</strong> ser o primeiro a avançar" (calco); espacio antes de coma en "«escocesa» ,".</td><td>"embora nem sempre me coubesse ser o primeiro…"; "«escocesa»,"</td><td>No (texto extraído)</td></tr>
+<tr><td>31</td><td>Baja</td><td>Traducción</td><td>"Também eu passei por momentos emocionantes <strong>e isolado</strong> no centro do tabuleiro, colocado ali para fazer…" — "e" sobrante y omisión de "como cebo".</td><td>"Também passei momentos emocionantes isolado no centro do tabuleiro, colocado ali como isca para fazer cair na armadilha alguma peça importante das pretas…"</td><td>No (texto extraído)</td></tr>
+<tr><td>32, 58, 61, 65, 68</td><td>Alta</td><td>Heredado del original</td><td>Valores de las piezas no estándar: "a dama vale dez pontos, um bispo três e meio… uma torre cinco e meio" (p.32); repetidos en "Bispo… 3 e ½" (p.58), "Dama… 10" (p.61), "Pontos" (p.65), "Torre… 5 e ½" (p.68). El valor didáctico habitual es dama 9, torre 5, alfil 3, caballo 3, peón 1.</td><td>Decisión editorial (afecta también ES/EN): adoptar 9/5/3/3/1 o aclarar "segundo algumas escolas antigas…".</td><td>Sí (pp.32, 58, 68)</td></tr>
+<tr><td>32</td><td>Media</td><td>Terminología</td><td>"Um peão bem posicionado pode valer mais do que uma figura <strong>«cravo»</strong>" — "cravo" es sustantivo (clavo/clavel); el término es "peça cravada" (ES "clavada").</td><td>"…do que uma peça «cravada», ou seja, que não tem possibilidade de se mover."</td><td>Sí</td></tr>
+<tr><td>32</td><td>Baja</td><td>Traducción</td><td>"E não é a mesma coisa um tabuleiro cheio de peças <strong>que alguém tornou vazio</strong>" (ES "que uno vacío").</td><td>"E não é a mesma coisa um tabuleiro cheio de peças e um tabuleiro vazio"</td><td>Sí</td></tr>
+<tr><td>32, 42, 46</td><td>Baja</td><td>Traducción</td><td>Régimen coloquial "perguntar <strong>para</strong>": "perguntei para Veia Marrom" (pp.32, 46), "perguntar para o nosso bispo" (p.42).</td><td>"perguntei a Veia Marrom", "perguntar ao nosso bispo"</td><td>Sí</td></tr>
+<tr><td>33</td><td>Media</td><td>Coherencia</td><td>"nós só havíamos sido movidos por <strong>Dedinhos, Dedões</strong> e pelos amigos da casa" — los personajes se llaman en todo el libro "Dedos Pequenos" y "Dedos Grandes" (ES: "Dedos Pequeños, Dedos Grandes").</td><td>"…movidos por Dedos Pequenos, Dedos Grandes e pelos amigos da casa…"</td><td>Sí</td></tr>
+<tr><td>33</td><td>Baja</td><td>Traducción</td><td>"Ali também eu me deparei com o relógio: ficava <strong>de lado no tabuleiro</strong>"</td><td>"…ficava ao lado do tabuleiro e tinha dois mostradores."</td><td>Sí</td></tr>
+<tr><td>34</td><td>Baja</td><td>Terminología</td><td>"caía uma <strong>agulha</strong> vermelha no relógio" (calco de "aguja"); en portugués se dice que "cai a bandeira".</td><td>"caía a bandeirinha vermelha do relógio daquele que…"</td><td>No (texto extraído)</td></tr>
+<tr><td>35, 69</td><td>Media</td><td>Heredado del original</td><td>p.35: "aquele <strong>xeque duplo</strong> que o cavalo preto nos deu ao rei e a mim" — un caballo que ataca rey y dama es un "garfo"/"ataque duplo"; p.69 define "Xeque duplo… quando uma peça ataca simultaneamente o rei e outra figura", definición incorrecta (xeque duplo = xeque dado por duas peças ao mesmo tempo, como en p.55).</td><td>p.35: "aquele garfo que o cavalo preto deu ao rei e a mim"; p.69: "Xeque duplo. Xeque dado simultaneamente por duas peças, normalmente através de um xeque descoberto. Garfo (ou ataque duplo): quando uma peça ataca ao mesmo tempo o rei e outra peça."</td><td>No (texto extraído; sin dependencia de acentos)</td></tr>
+<tr><td>36</td><td>Media</td><td>Traducción</td><td>"Geralmente, ela só pode <strong>ser incomodada</strong> no caso de jogadas importantes" — contrasentido: el ES "sólo se molesta para jugadas importantes" significa que la dama solo se toma la molestia de moverse para jugadas importantes.</td><td>"Geralmente, ela só se dá ao trabalho de se mover em jogadas importantes e nunca se arrisca."</td><td>Sí</td></tr>
+<tr><td>36</td><td>Baja</td><td>Ortotipografía</td><td>"deixando que os outros <strong>encarreguem-se</strong> de defendê-lo" (próclisis obligatoria tras "que"); falta espacio en "fugir.Quando".</td><td>"deixando que os outros se encarreguem de defendê-lo"; "fugir. Quando"</td><td>Sí</td></tr>
+<tr><td>37</td><td>Baja</td><td>Ortotipografía</td><td>"a batalha mais curta… <strong>ganhada</strong> precisamente por um bispo e a dama".</td><td>"…ganha precisamente por um bispo e pela dama."</td><td>No (texto extraído)</td></tr>
+<tr><td>38</td><td>Media</td><td>Heredado del original</td><td>"Aqui eu anoto «profissionalmente» as jogadas, (assinalando as casas de partida e de chegada…)" pero no se imprime ninguna lista de jugadas (ni del Mate do Pastor ni del Mate do Louco; solo diagramas). Coma sobrante antes del paréntesis.</td><td>Agregar las tablas: Pastor "1. e2-e4 e7-e5 2. Bf1-c4 Cb8-c6 3. Dd1-f3 Cc6-d4 4. Df3xf7++"; Louco "1. f2-f3 e7-e5 2. g2-g4 Dd8-h4++". "…as jogadas (assinalando…)".</td><td>Sí</td></tr>
+<tr><td>38</td><td>Baja</td><td>Ortotipografía</td><td>"Com espanto escutei dizer: —Xeque-mate!." (raya y punto sobrante).</td><td>"Com espanto ouvi dizer: «Xeque-mate!»."</td><td>Sí</td></tr>
+<tr><td>38, 45, 47, 63</td><td>Baja</td><td>Coherencia</td><td>Nombres de mates no uniformes: "«mate do pastor»", "«mate do louco»" (p.38) vs "Mate do Pastor e Mate do Louco" (p.63); "«mate Philidor»" (p.45) vs "mate de Philidor" (p.47) vs "Mate de Philidor" (p.63).</td><td>Unificar: "Mate do Pastor", "Mate do Louco", "mate de Philidor" (o "mate sufocado de Philidor").</td><td>Sí</td></tr>
+<tr><td>39, 63</td><td>Media</td><td>Traducción</td><td>Falso amigo "despejar" (en portugués = verter, desalojar): "após entrar no meio do jogo o terreno <strong>se vai despejando</strong>" (p.39); "Gambito… com o objetivo de <strong>despejar o terreno</strong>" (p.63).</td><td>p.39: "Depois, quando no meio-jogo o terreno vai ficando livre, às vezes…"; p.63: "…com o objetivo de abrir o jogo / ganhar terreno para que o adversário…"</td><td>Sí</td></tr>
+<tr><td>39</td><td>Baja</td><td>Traducción</td><td>"Houve uma vez, que lembro especialmente, <strong>na que</strong> Veia Marrom foi o protagonista" (calco de "en la que").</td><td>"Houve uma vez, de que me lembro especialmente, em que Veia Marrom foi o protagonista."</td><td>Sí</td></tr>
+<tr><td>40</td><td>Baja</td><td>Ortotipografía</td><td>"o nosso rei deixou o caminho livre <strong>à</strong> Veia Marrom" — crase incorrecta: Veia Marrom es masculino ("o Veia Marrom", "ele"). Uso del artículo irregular en todo el texto ("o Veia Marrom" / "Veia Marrom").</td><td>"…deixou o caminho livre a Veia Marrom" (o "ao Veia Marrom", y unificar el uso del artículo).</td><td>Sí</td></tr>
+<tr><td>41</td><td>Media</td><td>Heredado del original</td><td>"Posição de Lucena <strong>1475</strong>": el tratado de Lucena es de c.1497. Además la maniobra presentada (Te5, Te7, Td7+) no es la técnica clásica de "construir a ponte" que suele llamarse "posição de Lucena".</td><td>"Posição de Lucena (c. 1497)" o "Final de torre e peão (tipo Lucena)".</td><td>Sí</td></tr>
+<tr><td>41</td><td>Media</td><td>Ortotipografía</td><td>Encabezado de tabla "<strong>Final Desenvolvimento</strong>" (palabra sobrante) entre "Posição Inicial" y "Posição Final".</td><td>"Desenvolvimento"</td><td>Sí</td></tr>
+<tr><td>42</td><td>Media</td><td>Traducción</td><td>"Vamos ver como <strong>o ingênio</strong> e o bom aproveitamento de uma posição…" — "ingenio" es español.</td><td>"…como o engenho e o bom aproveitamento…"</td><td>Sí</td></tr>
+<tr><td>42</td><td>Baja</td><td>Terminología</td><td>"Este é um <strong>problema</strong> muito conhecido que ganhou um prêmio em 1922" — lo de Kubbel es un estudio (la terminología distingue "problema" y "estudo"). Heredado.</td><td>"Este é um estudo muito conhecido, premiado em 1922."</td><td>Sí</td></tr>
+<tr><td>42, 43, 45</td><td>Alta</td><td>Heredado del original</td><td>Estudio de Kubbel: el texto dice que el caballo se coloca "na casa <strong>b8</strong>" (p.42) y que el maestro lo lleva "da casa <strong>b8</strong> para a c6" (p.43), pero la tabla dice "1. <strong>Cd8</strong> - c6" y <strong>el diagrama "Posição Inicia" muestra el caballo en d8</strong> (p.45).</td><td>Unificar texto, diagrama y tabla en la misma casilla (Cb8 o Cd8, según la fuente del estudio).</td><td>Sí</td></tr>
+<tr><td>43, 53</td><td>Media</td><td>Ortotipografía</td><td>Trema abolido por el Acuerdo Ortográfico de 1990 (vigente en Brasil y Portugal): "para o <strong>tranqüilizar</strong>" (p.43), "muito <strong>tranqüilamente</strong>" (p.53).</td><td>"tranquilizar", "tranquilamente"</td><td>Sí</td></tr>
+<tr><td>43</td><td>Baja</td><td>Ortotipografía</td><td>"—Se ele conseguir chegar, perderemos —<strong>Sussurrei</strong> a Veia Marrom." (mayúscula tras raya); también "—Tentei consolá-lo".</td><td>"—sussurrei a Veia Marrom."; "—tentei consolá-lo."</td><td>Sí</td></tr>
+<tr><td>44</td><td>Alta</td><td>Traducción</td><td>"Foi então <strong>quando o maestro</strong> me pegou" — "maestro" es español (en todo el libro: "mestre"); "Foi então quando" es calco.</td><td>"Foi então que o mestre me pegou e me fez avançar um único passinho"</td><td>Sí</td></tr>
+<tr><td>44</td><td>Baja</td><td>Traducción</td><td>"—Estamos fritos —<strong>disse a Veia Marrom</strong>" (ambiguo: parece que habla Veia Marrom; el ES dice "le dije"); "mas logo <strong>voltou-me</strong> a inquietação" (próclisis tras "logo").</td><td>"—Estamos fritos —disse eu a Veia Marrom…"; "mas logo me voltou a inquietação"</td><td>Sí</td></tr>
+<tr><td>45</td><td>Alta</td><td>Notación</td><td>Tabla del estudio de Kubbel con la letra española del alfil: "2. <strong>Ah4</strong> - f6" y "6. <strong>Af6</strong> - e7 ++" (el texto de p.43 usa correctamente "Bf6").</td><td>"2. Bh4 - f6" y "6. Bf6 - e7 ++"</td><td>Sí</td></tr>
+<tr><td>45</td><td>Media</td><td>Ortotipografía</td><td>Encabezado "<strong>Posição Inicia</strong>" (falta la "l").</td><td>"Posição Inicial"</td><td>Sí</td></tr>
+<tr><td>45</td><td>Media</td><td>Ortotipografía</td><td>"Veia Marrom esperava-o <strong>,</strong> e eu tinha o gosto de <strong>defendê-ló</strong>" — espacio antes de la coma y acento erróneo.</td><td>"Veia Marrom esperava-o, e eu tinha o gosto de defendê-lo."</td><td>Sí</td></tr>
+<tr><td>45</td><td>Media</td><td>Traducción</td><td>"—<strong>Vou mostrar você</strong> agora um bonito «mate Philidor»" (construcción agramatical); "E <strong>nessa oportunidade</strong>, o herói é o cavalo" (calco).</td><td>"—Agora vou te mostrar (vou lhe mostrar) um bonito mate de Philidor…"; "E desta vez o herói é o cavalo."</td><td>Sí</td></tr>
+<tr><td>46</td><td>Media</td><td>Traducción</td><td>"ao ver que as forças estavam equilibradas, <strong>ainda melhor o bando das pretas estava</strong>, já que tinha uma torre contra o nosso cavalo" (frase incomprensible).</td><td>"…ao ver que as forças estavam equilibradas, ou até favoráveis às pretas, que tinham uma torre contra o nosso cavalo."</td><td>Sí</td></tr>
+<tr><td>46</td><td>Baja</td><td>Ortotipografía</td><td>"a dama <strong>teria a comido</strong>" (colocación del pronombre).</td><td>"a dama a teria comido" (BR) / "tê-la-ia comido" (PT-PT)</td><td>Sí</td></tr>
+<tr><td>48</td><td>Alta</td><td>Traducción</td><td>"os russos Alekhine <strong>y</strong> Korchnoi" — conjunción española.</td><td>"os russos Alekhine e Korchnoi"</td><td>Sí</td></tr>
+<tr><td>48, 65</td><td>Media</td><td>Terminología</td><td>"frequentemente partidas rápidas de <strong>pingue-pongue</strong>" (p.48): para un lector lusófono es el tenis de mesa; la jerga rioplatense "ping-pong" (partidas relámpago) no existe en portugués. Diccionario: "Pingue-pongue. Também chamado blitz." (p.65).</td><td>p.48: "frequentemente partidas relâmpago (blitz)"; diccionario: entrada "Blitz (ou xadrez relâmpago)" en la B.</td><td>Sí (p.48)</td></tr>
+<tr><td>48</td><td>Baja</td><td>Heredado del original</td><td>"as partidas de Karpov e Kasparov, <strong>campeão</strong> do mundo".</td><td>"…de Karpov e Kasparov, campeões do mundo."</td><td>Sí</td></tr>
+<tr><td>49</td><td>Media</td><td>Ortotipografía</td><td>"vi com espanto que <strong>não ninguém</strong> me procurava" (palabra sobrante); "Veia Marrom, que era<strong>,</strong> o meu querido amigo" (coma sobrante; ES "mi más querido amigo").</td><td>"…vi com espanto que ninguém me procurava."; "…Veia Marrom, que era o meu amigo mais querido."</td><td>No (texto extraído)</td></tr>
+<tr><td>50</td><td>Media</td><td>Ortotipografía</td><td>Varios errores en la misma página: "<strong>Assim que estiver</strong> bem seco, fui metido numa caixa" (tiempo verbal); "—<strong>Óh</strong>, um peão de xadrez!, e senti-me"; "—Por fim uma peça a sério!, —gritavam. —Estávamos fartos de jogar com uma ficha de damas!." (puntuación); "Justamente faltava-me um peão preto!" aparece en párrafo aparte, sin raya, como si lo dijera el narrador (es la misma voz).</td><td>"Assim que fiquei bem seco, fui metido…"; "—Oh, um peão de xadrez! —, e senti-me…"; "—Por fim uma peça de verdade! —gritavam—. Estávamos fartos de jogar com uma ficha de damas!"; "—Que sorte ter encontrado você, peãozinho! Justamente me faltava um peão preto!"</td><td>Sí</td></tr>
+<tr><td>51</td><td>Baja</td><td>Traducción</td><td>"Mas já não <strong>nos tocava às pretas</strong> começar a partida" (calco); "tive de ficar a um canto da mesa, <strong>desde onde</strong> segui…".</td><td>"Mas já não cabia a nós, as pretas, começar a partida"; "…de onde segui todos os detalhes da partida".</td><td>Sí</td></tr>
+<tr><td>52</td><td>Baja</td><td>Ortotipografía</td><td>"entre os grandes mestres <strong>como Reti</strong> (que conduzia as brancas) e Tartakower" — sobra "como"; el apellido lleva tilde (Réti).</td><td>"entre os grandes mestres Réti (que conduzia as brancas) e Tartakower"</td><td>No (texto extraído)</td></tr>
+<tr><td>53</td><td>Media</td><td>Traducción</td><td>"<strong>A gente concorda com que</strong> eu desafiei audazmente o peão branco" — mala interpretación de "Hemos quedado en que…" (= "decíamos que…").</td><td>"Como eu dizia, desafiei audazmente o peão branco, mas este nem piou…"</td><td>Sí</td></tr>
+<tr><td>53</td><td>Media</td><td>Notación</td><td>Jugada duplicada: "preferiram mover o cavalo da dama: <strong>b1 - c3. Cb1 - c3.</strong>"</td><td>"…o cavalo da dama: Cb1 - c3."</td><td>Sí</td></tr>
+<tr><td>53</td><td>Baja</td><td>Ortotipografía</td><td>"Então, <strong>foi sim, que</strong> eu dei um passo na diagonal"; falta signo antes de la jugada: "estava a ameaçar o nosso cavalo Da5 x e5"; comillas inglesas en "três “0”" (el libro usa «»).</td><td>"Então, sim, dei um passo na diagonal…"; "…ameaçava o nosso cavalo: Da5 x e5."; "três «0»".</td><td>Sí</td></tr>
+<tr><td>55</td><td>Baja</td><td>Traducción</td><td>"Você acha?" (ES "¿Qué tal?"); "meu coração de madeira <strong>se estremecia</strong>"; "soube que <strong>me era igual</strong> ser um peão branco ou preto" (calco de "me daba igual").</td><td>"Que tal?"; "estremecia"; "soube que tanto fazia ser um peão branco ou preto…"</td><td>No (texto extraído)</td></tr>
+<tr><td>57–58</td><td>Media</td><td>Diccionario</td><td>Orden alfabético roto en la A: "Afogado, Anotação, Ao passo, Às cegas, Abertura, Ativar".</td><td>"Abertura, Afogado, Anotação, Ao passo [o remisión a En passant], Às cegas, Ativar".</td><td>Sí</td></tr>
+<tr><td>57</td><td>Media</td><td>Notación</td><td>Ejemplo de notación descriptiva con letra española: "1. P4R – <strong>CD3A</strong> (… cavalo preto da dama vai para a casa 3 do bispo)" — "A" = alfil.</td><td>"1. P4R – C3BD" (Cavalo 3 Bispo da Dama), coherente con «Cavalo 3 Bispo Rei» de p.29.</td><td>Sí</td></tr>
+<tr><td>57</td><td>Baja</td><td>Ortotipografía</td><td>"se for xeque-mate, escreve-se o mesmo sinal <strong>dupla</strong>: ++".</td><td>"…escreve-se o mesmo sinal duas vezes: ++."</td><td>Sí</td></tr>
+<tr><td>58</td><td>Media</td><td>Diccionario</td><td>Entrada "Bispo": "cujo nome deriva do termo árabe <strong>il</strong> (elefante)" — en la página impresa falta la "f" de "fil" (también en ES); además la explicación del nombre español resulta oscura para el lector lusófono.</td><td>"…cujo nome em espanhol, alfil, deriva do árabe al-fil (elefante)…"</td><td>Sí</td></tr>
+<tr><td>59</td><td>Media</td><td>Diccionario</td><td>Orden alfabético roto en la C: "Cavalo" aparece antes de "Campeonato", "Capturar" y "Casa".</td><td>"Campeonato, Capturar, Casa ou Escaque, Cavalo, CBX, Coluna…"</td><td>Sí</td></tr>
+<tr><td>59–60</td><td>Alta</td><td>Diccionario</td><td>Entrada <strong>"CBX" impresa dos veces</strong>: al pie de la p.59 y al comienzo de la p.60, con el mismo texto.</td><td>Eliminar la repetición de la p.60.</td><td>Sí</td></tr>
+<tr><td>59</td><td>Baja</td><td>Ortotipografía</td><td>"Antes de <strong>dispor das</strong> peças" (régimen).</td><td>"Antes de dispor as peças"</td><td>Sí</td></tr>
+<tr><td>60</td><td>Baja</td><td>Heredado del original</td><td>"Nomeiam-se com letras minúsculas da letra <strong>«A»</strong> até à letra <strong>«H»</strong>" (mayúsculas tras decir "minúsculas").</td><td>"…com letras minúsculas, de «a» a «h»…"</td><td>Sí</td></tr>
+<tr><td>62</td><td>Baja</td><td>Diccionario</td><td>Entrada "FADA" (Federação Argentina de Xadrez) poco relevante para lectores brasileños/portugueses (ya se agregó "CBX").</td><td>Mantener por el origen argentino de Panno, o reemplazar por/añadir "FPX – Federação Portuguesa de Xadrez" si se distribuye en Portugal.</td><td>No (texto extraído)</td></tr>
+<tr><td>62–63</td><td>Baja</td><td>Diccionario</td><td>"Fileira" (filas numeradas 1–8) y "Linha" ("Fila horizontal… cujas 8 casas se designam com as letras a…h") definen lo mismo de forma distinta.</td><td>"Linha. O mesmo que fileira (ver Fileira). Sétima linha: …"</td><td>Sí (p.63)</td></tr>
+<tr><td>63</td><td>Baja</td><td>Diccionario</td><td>"Jogada. Conjunto de duas <strong>jogadas/lances</strong>" (barra y término circular).</td><td>"Jogada. Conjunto de dois lances que se anota com um único número…"</td><td>Sí</td></tr>
+<tr><td>64</td><td>Media</td><td>Diccionario</td><td>La entrada "<strong>Movimento ou lance.</strong>" quedó dentro del párrafo de "Mestre" (sin salto de línea ni negrita: "…Mestre Internacional e Grande-Mestre. Movimento ou lance. Movimento de uma peça…"), aunque "Lance. Ver movimento." remite a ella.</td><td>Separar en párrafo propio con el lema en negrita: "<strong>Movimento ou lance.</strong> Movimento de uma peça…".</td><td>Sí</td></tr>
+<tr><td>66</td><td>Baja</td><td>Heredado del original</td><td>"um simples aficionado entra no ranking com 2.000 pontos ELO" (dato desactualizado: el piso FIDE actual es mucho más bajo).</td><td>"…enquanto um jogador iniciante pode entrar no ranking com bem menos pontos."</td><td>No (texto extraído)</td></tr>
+<tr><td>68</td><td>Baja</td><td>Ortotipografía</td><td>"do «roque longo»<strong>'</strong>. Ver Roque." (apóstrofo sobrante); "Peça chave" sin guion; "Troca. <strong>Operação de troca</strong> em que…" (definición circular).</td><td>"«roque longo». Ver Roque."; "Peça-chave"; "Troca. Operação em que se cede uma peça para ganhar outra…".</td><td>Sí</td></tr>
+<tr><td>69</td><td>Baja</td><td>Diccionario</td><td>Entrada "Xadrez": "de onde deriva o termo espanhol ajedrez (échecs…, chess…)" — no menciona el portugués.</td><td>"…de onde derivam o português xadrez e o espanhol ajedrez…"</td><td>No (texto extraído)</td></tr>
+<tr><td>70</td><td>Alta</td><td>Actividades</td><td>Título "<strong>¡Vamos a jogar!</strong>": signo de apertura español "¡" y perífrasis española "vamos a + infinitivo".</td><td>"Vamos jogar!"</td><td>Sí</td></tr>
+<tr><td>70</td><td>Baja</td><td>Actividades</td><td>"Cor <strong>de</strong> casa e4 / e6 / a7 / h7" (falta artículo); numeración duplicada "1) • 1. Sem olhar…" y "3) • 3.O rei parte…" (y falta espacio en "3.O"). Subtítulo "Partilhar" (PT-PT).</td><td>"Cor da casa e4…"; eliminar "1." y "3."; "Atividades de Xadrez para Realizar e Compartilhar com as Crianças" (si se adopta PT-BR).</td><td>Sí</td></tr>
+<tr><td>72</td><td>Baja</td><td>Actividades</td><td>"deve chegar <strong>na</strong> menor quantidade de movimentos à casa h8" / "chegar na menor quantidade de movimentos de g1 a g8" (régimen coloquial).</td><td>"deve chegar à casa h8 com o menor número possível de movimentos"</td><td>No (texto extraído)</td></tr>
+<tr><td>73</td><td>Alta</td><td>Actividades</td><td>Soluciones: "14) g1, f3, g5, f7, h6 <strong>y</strong> g8," (conjunción española y coma final); "13) <strong>Nao</strong> é o mesmo." (sin tilde); "01) … h7 - branca. <strong>.</strong>" (punto doble); "Há <strong>mais outras</strong> opções" (redundante).</td><td>"14) g1, f3, g5, f7, h6 e g8. Há outras opções com o mesmo número de lances."; "13) Não é o mesmo."; "01) … h7 - branca."</td><td>Sí</td></tr>
+<tr><td>73</td><td>Baja</td><td>Actividades</td><td>Las soluciones son correctas pero la 13 y la 9 no muestran el razonamiento (útil para padres/docentes).</td><td>13) "Não é o mesmo: só começando por a4 a dama pode capturar todos (d1-a4, a4-d7, d7-h7, h7-h5, h5-e5, e5-b2)." 9) "9 movimentos (p.ex. e4-f3-g2-h2, h3-h4-h5-h6, g7-f7)".</td><td>Sí</td></tr>
+</table>
+<h4>11.2.1 Recomendación de variante</h4>
+<p>El texto es <strong>mayoritariamente portugués de Brasil</strong> (tratamiento "você", "equipe", "úmido", "de fato", "registro", "eletrônica", "aceito", "bobo", "marrom", "estadunidense", "súmula", gerundio, entrada CBX en el diccionario), con una <strong>mezcla notable de portugués europeo</strong> (formas de "tu", "gémeo", "súbditos", "autómata", "desportista", "Grão-Mestre", "estar a + infinitivo", "a sério", "erva", "pormenores", "Partilhar", "até à"). Además conserva grafías anteriores al Acuerdo Ortográfico (trema en "tranqüilizar/tranqüilamente").</p>
+<p><strong>Recomendación:</strong> unificar en <strong>PT-BR con la ortografía del Acuerdo de 1990</strong> (coherente con la entrada CBX, el nombre "Veia Marrom" —en Portugal sería "castanho"— y el mayor mercado). Si se quisiera una edición para Portugal, conviene una versión adaptada aparte (equipa, húmido, facto, registo, castanho, "estar a jogar", etc.).</p>
+<h4>11.2.2 Glosario de unificación sugerido (PT-BR)</h4>
+<table>
+<tr><th>Usar</th><th>Evitar</th></tr>
+<tr><td>pretas / preto (piezas y casas)</td><td>negras / negro</td></tr>
+<tr><td>lado (de cada jogador)</td><td>bando</td></tr>
+<tr><td>empate, empatada</td><td>tábuas, tabelas</td></tr>
+<tr><td>en passant</td><td>ao passo</td></tr>
+<tr><td>bispo, mestre, engenho, autômato, trebelho</td><td>alfil, maestro, ingênio, autómata, trebejo</td></tr>
+<tr><td>peça cravada</td><td>figura «cravo»</td></tr>
+<tr><td>garfo / ataque duplo (una pieza ataca dos)</td><td>xeque duplo (para ese caso)</td></tr>
+<tr><td>roque pequeno / roque grande (opcional)</td><td>roque curto / roque longo</td></tr>
+<tr><td>Grande Mestre</td><td>Grão-Mestre, Grande-Mestre</td></tr>
+<tr><td>Dedos Pequenos, Dedos Grandes, Veia Marrom</td><td>Dedinhos, Dedões, Veta Marrom</td></tr>
+<tr><td>partida relâmpago (blitz)</td><td>pingue-pongue</td></tr>
+<tr><td>Notación: R, D, T, B, C</td><td>A (alfil), CD3A</td></tr>
+</table>
+</section>
+
+</body>
+</html>

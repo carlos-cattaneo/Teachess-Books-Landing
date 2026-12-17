@@ -53,6 +53,8 @@
     <tr><td><code>Herramientas/configurar-dominio.ps1</code></td><td>Cambia el dominio en todas las URLs absolutas de una landing (<code>-Idioma ES</code>, <code>EN</code> o <code>PT</code>)</td></tr>
     <tr><td colspan="2"><strong>Fuera del repositorio, en <code>C:\Proyectos\Teachess</code></strong></td></tr>
     <tr><td><a href="../material-marketing-ES.pdf"><code>material-marketing-ES.pdf</code></a></td><td>Material de marketing: resumen, públicos, mensajes, SEO/GEO, pendientes y erratas del libro</td></tr>
+    <tr><td><a href="../material-marketing-EN.pdf"><code>material-marketing-EN.pdf</code></a>, <a href="../material-marketing-PT.pdf"><code>material-marketing-PT.pdf</code></a></td><td>Material de marketing EN y PT, con la revisión editorial completa de cada edición (sección 11)</td></tr>
+    <tr><td><a href="../informe-SEO-GEO-EN.pdf"><code>informe-SEO-GEO-EN.pdf</code></a>, <a href="../informe-SEO-GEO-PT.pdf"><code>informe-SEO-GEO-PT.pdf</code></a></td><td>Informes SEO/GEO por mercado: EE. UU. y Reino Unido; Brasil y Portugal</td></tr>
     <tr><td><a href="../informe-SEO-GEO-ES.pdf"><code>informe-SEO-GEO-ES.pdf</code></a></td><td>Informe: teoría SEO/GEO, qué hace la landing, acciones fuera de la página, publicación en GitHub y Visual Studio</td></tr>
     <tr><td colspan="2"><strong>En Google Drive, en <code>G:\Mi unidad\4. Proyectos de Software\Teachess\Libros\Originales</code></strong></td></tr>
     <tr><td><code>ES</code>, <code>EN</code>, <code>PT</code></td><td>PDF del libro y de portada y contraportada en cada idioma</td></tr>
@@ -74,15 +76,17 @@
     <li><strong>Revisión conjunta</strong> <span class="estado curso">En curso</span><br>Tono, textos, diseño, dominio final y ebook. Edad recomendada: resuelto, 5 a 12 años, como en Amazon.</li>
   </ol>
 
-  <h2>Fase 2: Inglés y portugués <span class="estado pendiente">Después de aprobar ES</span></h2>
+  <h2>Fase 2: Inglés y portugués <span class="estado curso">Etapa 1 hecha · etapa 2 pendiente</span></h2>
   <ol class="fases" style="--inicio: 5">
-    <li>Recorrer <code>Originales/EN/INGLES.pdf</code> y <code>Originales/PT/PORTUGUES V2.pdf</code> con sus portadas, y registrar las diferencias con la versión en español.</li>
-    <li>Adaptar, no traducir literalmente: palabras clave y preguntas propias de cada mercado (EE. UU./Reino Unido y Brasil/Portugal).</li>
-    <li>Generar los informes de EN y PT (fuentes en <code>Informes/_fuente/</code> con sufijo <code>-EN</code> y <code>-PT</code>; PDF en <code>C:\Proyectos\Teachess</code>) y sus landings independientes en las carpetas <code>EN/</code> y <code>PT/</code> del repositorio. En las tres, activar los <code>hreflang</code> y los enlaces «ACTIVAR» con la URL completa de las otras dos, y sumarlos a cada <code>sitemap.xml</code>.</li>
+    <li><strong>Relevamiento y revisión editorial</strong> <span class="estado hecho">Hecho</span><br>Recorrido página por página de <code>Originales/EN/INGLES.pdf</code> (73 págs.) y <code>Originales/PT/PORTUGUES V2.pdf</code> (74 págs.) y sus tapas, comparados con el español. Resultado: 92 observaciones en EN (15 de severidad alta) y 110 en PT (12 de severidad alta).</li>
+    <li><strong>Material de marketing EN y PT</strong> <span class="estado hecho">Hecho</span><br><a href="../material-marketing-EN.pdf"><code>material-marketing-EN.pdf</code></a> · <a href="../material-marketing-PT.pdf"><code>material-marketing-PT.pdf</code></a>. Textos de cara al público en inglés y en portugués de Brasil. La sección 11 tiene las observaciones editoriales completas.</li>
+    <li><strong>Informes SEO/GEO EN y PT</strong> <span class="estado hecho">Hecho</span><br><a href="../informe-SEO-GEO-EN.pdf"><code>informe-SEO-GEO-EN.pdf</code></a> · <a href="../informe-SEO-GEO-PT.pdf"><code>informe-SEO-GEO-PT.pdf</code></a>. Mercado, palabras clave, preguntas a IA, estado en Amazon, sitios propios y acciones fuera de la página.</li>
+    <li><strong>Decisiones antes de la etapa 2</strong> <span class="estado pendiente">Pendiente</span><br>Corregir los errores de severidad alta y volver a subir los libros. EN: crédito de traducción y edad en Amazon. PT: confirmar si está publicada, el canal de venta en Brasil (Amazon.com.br no vende impresos de KDP) y la variante pt-BR.</li>
+    <li><strong>Etapa 2: landings EN y PT</strong> <span class="estado pendiente">Pendiente</span><br>Sitios independientes en <code>EN/</code> y <code>PT/</code> (las tapas ya están en <code>EN/img/</code> y <code>PT/img/</code>). En las tres landings, activar los <code>hreflang</code> y los enlaces «ACTIVAR» con la URL completa de las otras dos, y sumarlos a cada <code>sitemap.xml</code>.</li>
   </ol>
 
   <h2>Fase 3: Publicación y fuera de la página <span class="estado pendiente">Pendiente</span></h2>
-  <ol class="fases" style="--inicio: 8">
+  <ol class="fases" style="--inicio: 10">
     <li>Publicar con GitHub Pages. ES: el flujo de GitHub Actions (<code>.github/workflows/pages-es.yml</code>, ya en el repositorio) publica <code>ES/</code>, que ya está en línea en <a href="https://carlos-cattaneo.github.io/Teachess-Books-Landing/">https://carlos-cattaneo.github.io/Teachess-Books-Landing/</a>. Más adelante se puede pasar a un dominio propio (por ejemplo, libro.ajedrezconpanno.com). EN y PT: un repositorio o servicio por sitio, con dominios a definir. Ver el informe SEO/GEO, Parte D.</li>
     <li>Configurar Search Console y Bing Webmaster Tools y validar el sitio.</li>
     <li>Acciones fuera de la página (informe SEO/GEO, Parte C):
